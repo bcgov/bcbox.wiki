@@ -1,0 +1,28 @@
+Product Roadmap for BCBox:
+
+## v0.1.0 - MVP: Basic Bucket and Object Management
+
+* [x] Login and connect to a bucket
+* [x] Bucket list
+* [x] Object list
+* [x] Bucket permission management
+* [ ] Upload including multi-file
+* [x] Download single file
+* [ ] Delete a file
+* [ ] Object permission management
+* [ ] File sharing capabilities - public toggle, generate URL and QR
+* [ ] Object properties list
+* [ ] Configure a bucket (bucket admins)
+* [ ] Add a User (for use by permission management screens)
+* [ ] Basic search by filename??
+
+## v1.0.0 - Post-MVP: High priority features
+
+* [ ] Add metadata/add tags
+* [ ] Remove tags
+* [ ] Filter and search based on metadata and tags
+* [ ] Publish on CSST catalogue with basic analytics/observability
+* [ ] Publish COMS API v1.0
+* [ ] Other mandatory bucket administration features.....
+
+## Ongoing Support - Features based on further feedback
