@@ -23,6 +23,7 @@ Product Roadmap for BCBox:
 * [ ] Filter and search based on metadata and tags
 * [ ] Publish on CSST catalogue with basic analytics/observability
 * [ ] Publish COMS API v1.0
+* [ ] Version management
 * [ ] Other mandatory bucket administration features.....
 
 ## Ongoing Support - Features based on further feedback
