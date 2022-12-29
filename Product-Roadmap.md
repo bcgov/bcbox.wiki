@@ -10,11 +10,12 @@ Product Roadmap for BCBox:
 * [x] Download single file
 * [ ] Delete a file
 * [ ] Object permission management
-* [ ] File sharing capabilities - public toggle, generate URL and QR
+* [ ] File sharing capabilities - public toggle, generate QR and URL (direct through COMS or through BCBox)
 * [ ] Object properties list
 * [ ] Configure a bucket (bucket admins)
-* [ ] Add a User (for use by permission management screens)
-* [ ] Basic search by filename??
+* [ ] Add a User (for use by bucket or object permission management screens)
+* [ ] Basic search by filename
+* [ ] Publish COMS v0.4
 
 ## v1.0.0 - Post-MVP: High priority features
 
@@ -25,5 +26,6 @@ Product Roadmap for BCBox:
 * [ ] Publish COMS API v1.0
 * [ ] Version management
 * [ ] Other mandatory bucket administration features.....
+* [ ] Manage and share files as a bundle
 
 ## Ongoing Support - Features based on further feedback
