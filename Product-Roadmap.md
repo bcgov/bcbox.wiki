@@ -15,8 +15,8 @@ Product Roadmap for BCBox:
 * [ ] Configure a bucket (bucket admins)
 * [ ] Add a User (for use by bucket or object permission management screens)
 * [ ] Basic search by filename
-*** [ ] Publish COMS v0.4**
-*** [ ] Release BCBox MVP**
+* [ ] **Publish COMS v0.4**
+* [ ] **Release BCBox MVP**
 
 ## v1.0.0 - Post-MVP: High priority features
 
