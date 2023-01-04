@@ -6,16 +6,17 @@ Product Roadmap for BCBox:
 * [x] Bucket list
 * [x] Object list
 * [x] Bucket permission management
-* [ ] Upload including multi-file
+* [x] Upload including multi-file
 * [x] Download single file
-* [ ] Delete a file
+* [x] Delete a file
 * [ ] Object permission management
 * [ ] File sharing capabilities - public toggle, generate QR and URL (direct through COMS or through BCBox)
 * [ ] Object properties list
 * [ ] Configure a bucket (bucket admins)
 * [ ] Add a User (for use by bucket or object permission management screens)
 * [ ] Basic search by filename
-* [ ] Publish COMS v0.4
+*** [ ] Publish COMS v0.4**
+*** [ ] Release BCBox MVP**
 
 ## v1.0.0 - Post-MVP: High priority features
 
