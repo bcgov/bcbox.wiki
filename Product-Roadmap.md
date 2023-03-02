@@ -15,21 +15,21 @@ Product Roadmap for BCBox:
 * [x] Configure a bucket (bucket admins)
 * [x] Add a User (for use by bucket or object permission management screens) - idir and bceid authentication remaining work
 * [ ] BCeID management
-* [ ] QA and tech debt review
+* [ ] QA and tech debt review and cleanup
 * [ ] **Release BCBox Pilot v0.1** 
 * [ ] **Publish COMS v0.4 and gate to BCBox**
 
 ## v0.2 - MVP: High priority features
 
+* [ ] Update and version
 * [ ] Basic filter and search
 * [ ] Design guidelines and accessibility alignment
 * [ ] Add metadata/add tags
 * [ ] Remove tags
 * [ ] Publish on CSST catalogue with basic analytics/observability; sufficient good documentation
-* [ ] Update and version
 * [ ] STRA/vanity URL etc.
-* [ ] Tech Debt addressed; unit tests in place
-* [ ] **Publish COMS v0.5**
+* [ ] Remaining Tech Debt addressed; unit tests in place
+* [ ] **Publish COMS v0.5 including documentation**
 * [ ] **Release BCBox MVP v0.2** including Catalogue entry and home page
 
 ## Next
