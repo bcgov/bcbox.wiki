@@ -14,29 +14,33 @@ Product Roadmap for BCBox:
 * [x] Object properties list
 * [x] Configure a bucket (bucket admins)
 * [x] Add a User (for use by bucket or object permission management screens) - idir and bceid authentication remaining work
-* [ ] BCeID management
+* [x] BCeID management
 * [ ] QA and tech debt review and cleanup
-* [ ] **Release BCBox Pilot v0.1** 
-* [ ] **Publish COMS v0.4 and gate to BCBox**
+* [ ] **Release BCBox Pilot v0.1 to Test** 
+* [ ] **Publish COMS v0.4 also attached to BCBox**
 
-## v0.2 - MVP: High priority features
+## v0.2 - MVP to Production: High priority basic and share features
 
-* [ ] Update and version
+* [ ] Design guidelines/style adjustments and accessibility alignment
+* [ ] Implement proper toast notifications
+* [ ] Publish on CSST catalogue with basic analytics/observability; sufficient good documentation
+* [ ] BCeID information added to communications materials/catalogue/home page and sent to IDIM
+* [ ] Remaining Tech Debt addressed; unit tests in place
+* [ ] **Release BCBox MVP v0.2** including Catalogue entry and home page
+
+## v0.3 - Version management; basic search; basic observability
+ 
+* [ ] Update and version management
 * [ ] Basic filter and search
-* [ ] Design guidelines and accessibility alignment
+* [ ] Snowplow PoC for observability
+
+## v0.4 - Metadata and tagging 
 * [ ] Add metadata/add tags
 * [ ] Remove tags
-* [ ] Publish on CSST catalogue with basic analytics/observability; sufficient good documentation
-* [ ] STRA/vanity URL etc.
-* [ ] Remaining Tech Debt addressed; unit tests in place
-* [ ] **Publish COMS v0.5 including documentation**
-* [ ] **Release BCBox MVP v0.2** including Catalogue entry and home page
 
 ## Next
 
 * [ ] Filter and search based on metadata and tags
-* [ ] Publish COMS API v1.0
-* [ ] Version management
 * [ ] Other mandatory bucket administration features.....
 * [ ] Manage and share files as a bundle
 
