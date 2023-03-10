@@ -17,31 +17,36 @@ Product Roadmap for BCBox:
 * [x] BCeID management
 * [ ] QA and tech debt review and cleanup
 * [ ] **Release BCBox Pilot v0.1 to Test** 
-* [ ] **Publish COMS v0.4 also attached to BCBox**
+* [ ] **Publish COMS v0.4 and API Spec**
 
-## v0.2 - MVP to Production: High priority basic and share features
+## v0.2 - MVP to Production: High priority basic and share features only
 
 * [ ] Design guidelines/style adjustments and accessibility alignment
 * [ ] Implement proper toast notifications
-* [ ] Publish on CSST catalogue with basic analytics/observability; sufficient good documentation
-* [ ] BCeID information added to communications materials/catalogue/home page and sent to IDIM
-* [ ] Remaining Tech Debt addressed; unit tests in place
-* [ ] **Release BCBox MVP v0.2** including Catalogue entry and home page
+* [ ] First sufficient good documentation
+* [ ] Delete bug fixed
+* [ ] Home page designed/implemented
+* [ ] BCeID information added to communications materials/home page and sent to IDIM; initial marketing
+* [ ] Validate new bucket credentials
+* [ ] Any pressing remaining Tech Debt addressed; MVP unit tests in place
+* [ ] **Release BCBox MVP v0.2 to Production** 
 
 ## v0.3 - Version management; basic search; basic observability
  
-* [ ] Update and version management
+* [ ] Update an existing object and version management
 * [ ] Basic filter and search
 * [ ] Snowplow PoC for observability
+* [ ] Prepare our catalogue page and update IDIM
+* [ ] **Release BCBox v0.3 to Production** 
 
 ## v0.4 - Metadata and tagging 
 * [ ] Add metadata/add tags
 * [ ] Remove tags
+* [ ] Filter and search based on metadata and tags
 
 ## Next
 
-* [ ] Filter and search based on metadata and tags
-* [ ] Other mandatory bucket administration features.....
 * [ ] Manage and share files as a bundle
+* [ ] Temporary timed storage
 
 ## Ongoing Support - Features based on further feedback
