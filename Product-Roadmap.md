@@ -15,16 +15,16 @@ Product Roadmap for BCBox:
 * [x] Configure a bucket (bucket admins)
 * [x] Add a User (for use by bucket or object permission management screens) - idir and bceid authentication remaining work
 * [x] BCeID management
-* [ ] QA and tech debt review and cleanup
-* [ ] **Release BCBox Pilot v0.1 to Test** 
-* [ ] **Publish COMS v0.4 and API Spec**
+* [x] **Release BCBox Pilot v0.1 to Test** 
+* [ ] Thorough QA and tech debt review and cleanup
+* [ ] **Publish COMS v0.4 and API Spec to Prod**
 
 ## v0.2 - MVP to Production: High priority basic and share features only
 
 * [ ] Design guidelines/style adjustments and accessibility alignment
 * [ ] Implement proper toast notifications
 * [ ] First sufficient good documentation
-* [ ] Delete bug fixed
+* [ ] All initial bugs fixed
 * [ ] Home page designed/implemented
 * [ ] BCeID information added to communications materials/home page and sent to IDIM; initial marketing
 * [ ] Validate new bucket credentials
