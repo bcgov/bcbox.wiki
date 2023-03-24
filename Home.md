@@ -30,10 +30,11 @@ Unlike S3 Browser, our product is a website, appropriate for general users, and 
 ---
 Open any modern internet browser and type in the following URL [_production_link_](https://bcbox-dev-master.apps.silver.devops.gov.bc.ca/) on the browser’s address bar. The log-in page will be displayed.
 To access the BCBox application, click on the Log in, the right hand side of the screen. 
+To log out, click on the link to “Sign out” located at the upper right corner of the page. 
 
 <img width="850" alt="Log in hand" src="https://user-images.githubusercontent.com/117310853/227601039-32555c29-22fb-4a67-b50d-6ab03dfe8612.png">
 
-### Log-in page
+### Log-in Page
 ---
 To log-in, click on the “IDIR“, “Basic BCeID“ or “Business BCeID“ button and enter the username and password.
 
@@ -65,30 +66,42 @@ To add a new bucket click on "Configure new bucket". Once the button has been cl
 
 ### Bucket Details
 ---
-Bucket details view provides you with a general properties of the bucket – bucket name, bucket id, managed by.
+Bucket details view provides you with a general properties of the bucket – bucket name, bucket id and managed by.
 
 <img width="850" alt="Bucket details" src="https://user-images.githubusercontent.com/117310853/227595452-a5bcf8fb-dcbe-49bf-8bac-6aa4057d7748.png">
 
 ### Bucket Permissions
 ---
+
+Permission model contains 5 discrete permission codes. Each of the codes represents a different set of permissions and actions that are allowed to be performed on the resource. For the most part, the permissions follow general CRUD principles and should be relatively self-explanatory.
+
+| PermCode | Permission | Description |
+| --- | --- | --- |
+| `CREATE` | Create | Grants resource creation permission. Normally only the owner will have this permission assigned. |
+| `READ` | Read | Grants resource read permission. Ignored when in public mode for only objects. |
+| `UPDATE` | Update | Grants resource update permission. Allows user to upload a new version and/or edit metadata/tags for the object, or to edit bucket details. |
+| `DELETE` | Delete | Grants resource deletion permission. Allows user to delete objects and versions. |
+| `MANAGE` | Manage | Grants resource permission management. Allows the user to add/remove these permissions to other users. |
+
+
+The Bucket Permissions dialog allows administrator to manage bucket permissions. By checking/unchecking the "Read", "Update", "Delete", and/or "Manage" permissions, will add or remove bucket permissions to the selected user.
+
 <img width="650" alt="Bucket permissions" src="https://user-images.githubusercontent.com/117310853/227595487-83f95230-c77a-48c5-92da-01398a37e2a4.png">
 
-************
-
-### My Files/Objects
+## My Files/Objects
  
 <img width="850" alt="Files" src="https://user-images.githubusercontent.com/117310853/227595513-df4e59f5-2320-4b1a-9b71-b72706080c86.png">
 
 #### File Details
-<img width="850" alt="File details" src="https://user-images.githubusercontent.com/117310853/227595709-f94f8ea3-cdf0-4c93-9869-1e313f927c86.png">
+<img width="650" alt="File details" src="https://user-images.githubusercontent.com/117310853/227595709-f94f8ea3-cdf0-4c93-9869-1e313f927c86.png">
 
 #### Object Permissions
-<img width="850" alt="Object Permissions" src="https://user-images.githubusercontent.com/117310853/227595753-9da8a3d3-4faf-4085-9a53-ac330bad1967.png">
+<img width="650" alt="Object Permissions" src="https://user-images.githubusercontent.com/117310853/227595753-9da8a3d3-4faf-4085-9a53-ac330bad1967.png">
 
 #### File Upload
-<img width="850" alt="File upload - complete" src="https://user-images.githubusercontent.com/117310853/227595847-cfcfb907-b546-4c56-9187-b089c5f79e9a.png">
+<img width="650" alt="File upload - complete" src="https://user-images.githubusercontent.com/117310853/227595847-cfcfb907-b546-4c56-9187-b089c5f79e9a.png">
 
 #### File Sharing
-<img width="850" alt="File sharing" src="https://user-images.githubusercontent.com/117310853/227595785-924dbf93-5271-402c-a9be-00c3f0562de4.png">
+<img width="650" alt="File sharing" src="https://user-images.githubusercontent.com/117310853/227595785-924dbf93-5271-402c-a9be-00c3f0562de4.png">
 
 
