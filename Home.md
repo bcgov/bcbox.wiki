@@ -30,7 +30,7 @@ Unlike S3 Browser, our product is a website, appropriate for general users, and 
 ---
 Open any modern internet browser and type in the following URL [_production_link_](https://bcbox-dev-master.apps.silver.devops.gov.bc.ca/) on the browser’s address bar. The log-in page will be displayed.
 To access the BCBox application, click on the Log in, the right hand side of the screen. 
-To log out, click on the link to “Sign out” located at the upper right corner of the page. 
+To log out, click on the link to “Log out” located at the upper right corner of the page. 
 
 <img width="850" alt="Log in hand" src="https://user-images.githubusercontent.com/117310853/227601039-32555c29-22fb-4a67-b50d-6ab03dfe8612.png">
 
@@ -60,7 +60,7 @@ To add a new bucket click on "Configure new bucket". Once the button has been cl
 - **Endpoint (mandatory)** - the URL of the object storage server.
 - **Access key identifier / Username (mandatory)** - user/account identifier or username.
 - **Secret access key (mandatory)** - a password used to access the bucket.
-- **Key (optional)** - an optional path prefix within a bucket. The path will be created if it doesn't already exist.
+- **Key (optional)** - an optional path prefix within a bucket (the path will be created if it doesn't already exist).
 
 <img width="650" alt="Configure bucket" src="https://user-images.githubusercontent.com/117310853/227595415-03c58e47-47fc-428e-b303-aeb3c599278e.png">
 
@@ -77,7 +77,7 @@ Permission model contains 5 discrete permission codes. Each of the codes represe
 
 | PermCode | Permission | Description |
 | --- | --- | --- |
-| `CREATE` | Create | Grants resource creation permission. Normally only the owner will have this permission assigned. |
+| `UPLOAD` | Create | Grants resource creation permission. Normally only the owner will have this permission assigned. |
 | `READ` | Read | Grants resource read permission. Ignored when in public mode for only objects. |
 | `UPDATE` | Update | Grants resource update permission. Allows user to upload a new version and/or edit metadata/tags for the object, or to edit bucket details. |
 | `DELETE` | Delete | Grants resource deletion permission. Allows user to delete objects and versions. |
