@@ -84,7 +84,11 @@ Permission model contains 5 discrete permission codes. Each of the codes represe
 | `MANAGE` | Manage | Grants resource permission management. Allows the user to add/remove these permissions to other users. |
 
 
-The Bucket Permissions dialog allows administrator to manage bucket permissions. By checking/unchecking the "Read", "Update", "Delete", and/or "Manage" permissions, will add or remove bucket permissions to the selected user.
+The Bucket Permissions dialog allows the bucket administrator to manage bucket permissions - add or remove additional users/viewers to the bucket. To add an user click on the "Add user" button, search for an IDIR/BCeID user by typing in the user's email address. Select one from dropbox and click "Add".
+
+Once the user added check/uncheck the "Read", "Update", "Delete", and/or "Manage" permissions checkboxes to add or remove bucket permissions to the added user.
+
+To delete the users' permissions, click on the x-person icon. Only user-added permissions can be deleted. When deleting user-defined permissions, each of the permission will be deleted but not and the user itself.
 
 <img width="650" alt="Bucket permissions" src="https://user-images.githubusercontent.com/117310853/227595487-83f95230-c77a-48c5-92da-01398a37e2a4.png">
 
