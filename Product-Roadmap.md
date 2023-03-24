@@ -17,25 +17,26 @@ Product Roadmap for BCBox:
 * [x] BCeID management
 * [x] **Release BCBox Pilot v0.1 to Test** 
 * [ ] Thorough QA and tech debt review and cleanup
-* [ ] **Publish COMS v0.4 and API Spec to Prod**
+* [x] **Publish COMS v0.4 and API Spec to Prod**
 
 ## v0.2 - MVP to Production: High priority basic and share features only
 
 * [ ] Design guidelines/style adjustments and accessibility alignment
-* [ ] Implement proper toast notifications
 * [ ] First sufficient good documentation
-* [ ] All initial bugs fixed
+* [ ] All initial identified bugs from Pilot fixed (including soft-delete and timeouts)
+* [ ] Enforce a Read permission with other permissions
 * [ ] Home page designed/implemented
 * [ ] BCeID information added to communications materials/home page and sent to IDIM; initial marketing
 * [ ] Validate new bucket credentials
-* [ ] Any pressing remaining Tech Debt addressed; MVP unit tests in place
+* [ ] Provide basic filename search of objects/files
+* [ ] Any pressing remaining Tech Debt addressed (including performance improvements); MVP unit tests in place
+* [ ] Prepare SSL certificates and backup container
 * [ ] **Release BCBox MVP v0.2 to Production** 
 
-## v0.3 - Version management; basic search; basic observability
+## v0.3 - Version management;  basic observability
  
 * [ ] Update an existing object and version management
-* [ ] Basic filter and search
-* [ ] Snowplow PoC for observability
+* [ ] Metabase/OpenSearch for observability
 * [ ] Prepare our catalogue page and update IDIM
 * [ ] **Release BCBox v0.3 to Production** 
 
