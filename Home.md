@@ -12,7 +12,6 @@
   - [Files](#files)
     - [File Details](#file-details)
     - [Object Permissions](#object-permissions)
-    - [File Upload](#file-upload)
     - [File Sharing](#file-sharing)
 
 ## General information
