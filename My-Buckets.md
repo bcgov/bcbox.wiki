@@ -6,8 +6,6 @@ Clicking on the "My Buckets" will bring up a page with existing buckets or new b
 
 ## Configure New Bucket
 
----
-
 To add a new bucket click on "Configure new bucket". Once the button has been clicked, the dialog will be displayed, requiring you to fill in the bucket configuration information.
 
 - **Bucket Name (mandatory)** - your custom display name for the bucket.
@@ -21,14 +19,11 @@ To add a new bucket click on "Configure new bucket". Once the button has been cl
 
 ## Bucket Details
 
----
 Bucket details view provides you with a general properties of the bucket – bucket name, bucket id and managed by.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/bucket_details.png)
 
 ## Bucket Permissions
-
----
 
 Permission model contains 5 discrete permission codes. Each of the codes represents a different set of permissions and actions that are allowed to be performed on the resource. For the most part, the permissions follow general CRUD principles and should be relatively self-explanatory.
 
