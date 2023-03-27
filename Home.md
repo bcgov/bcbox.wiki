@@ -100,13 +100,13 @@ To add a new object click on "Upload". A file upload dialog will show up. You ca
 <img width="850" alt="Files" src="https://user-images.githubusercontent.com/117310853/227595513-df4e59f5-2320-4b1a-9b71-b72706080c86.png">
 
 #### File Details
-
+---
 A file details include properties and metadata required for file storage such as object id, update date, and other relevant information. On the right-hand side you may proceed to share, download, set object permissions, or delete the file.
 
 <img width="650" alt="File details" src="https://user-images.githubusercontent.com/117310853/227595709-f94f8ea3-cdf0-4c93-9869-1e313f927c86.png">
 
 #### Object Permissions
-
+---
 To grant access rights to the file/object click on the object permissions button. The object permissions dialog will appear and display two features, "Add user" and user-object table.
 
 To add or remove an user click on the "Add user" button, search for the user whose account should be added. Type in an email address of IDIR/BCeID user and select one from dropbox then click "Add". To add a permission(s) to added user, click on the specific "Read", "Update", "Delete", and/or "Manage" checkbox.
