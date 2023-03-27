@@ -1,5 +1,3 @@
-# How to access or logout
-
 Open any modern internet browser and type in the following URL [_production_link_] on the browser’s address bar. The log-in page will be displayed.
 To access the BCBox application, click on the Log in, the right hand side of the screen.
 To log out, click on the link to “Log out” located at the upper right corner of the page.
