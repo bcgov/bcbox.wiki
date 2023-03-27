@@ -6,14 +6,12 @@ To add a new object click on "Upload". A file upload dialog will show up. You ca
 
 ## File Details
 
----
 A file details include properties and metadata required for file storage such as object id, update date, and other relevant information. On the right-hand side you may proceed to share, download, set object permissions, or delete the file.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/file_details.png)
 
 ## Object Permissions
 
----
 To grant access rights to the file/object click on the object permissions button. The object permissions dialog will appear and display two features, "Add user" and user-permissions table.
 
 To add or remove an user click on the "Add user" button, search for the user whose account should be added. Type in an email address of IDIR/BCeID user and select one from dropbox then click "Add". To add a permission(s) to added user, click on the specific "Read", "Update", "Delete", and/or "Manage" checkbox.
@@ -23,8 +21,6 @@ To delete the users' permissions, click on the x-person icon. Only user-added pe
 ![HTML Tag: div, CSS Class: alert alert-primary](images/object_permissions.png)
 
 ## File Sharing
-
----
 
 If you want to share a file with someone else, you have to give them the correct URL address and/or a QR code. To share to a BCBox user, you must first apply permissions to them. To share publicly or with a direct file link, you must set the file to public in the object list. Click on "Copy link" to get the public link, or email them the QR code. The user who will access the file when entered the provided URL into a browser will see the shared file and be able to perform the file operations.
 
