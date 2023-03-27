@@ -1,5 +1,3 @@
-# Files
-
 Files/Objects are the elementary entities stored in S3. You can upload objects of up to 5 GB in size in a single operation. You can upload any object type.
 
 To add a new object click on "Upload". A file upload dialog will show up. You can either drag&drop a file from your local system or click on "Choose" to select and upload a file you want to store. Once file chosen, click on "Start upload". The green status bar "Complete" will confirm the file was successfully saved and now added file should be displayed in the files table.
