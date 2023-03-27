@@ -1,5 +1,3 @@
-# My Buckets
-
 Once logged in, the initial screen will be displayed, which shows the button “My Buckets”.
 
 Clicking on the "My Buckets" will bring up a page with existing buckets or new buckets to be configured.
