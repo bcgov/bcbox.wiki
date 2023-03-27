@@ -1,5 +1,3 @@
-# General information
-
 - BCBox is for internal users, who need to share with external users, the BC Box is a Canadian website that allows low-cost, simple, publicly usable, and intractable storage with self-serve permission management.  
 - Unlike Dropbox and major cloud storage providers, our product is compliant with government standards of data sovereignty.  
 Unlike S3 Browser, our product is a website, appropriate for general users, and allows permissions settings for authenticated users.  
