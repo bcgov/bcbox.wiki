@@ -9,7 +9,7 @@
   - [My Buckets](#my-buckets)
     - [Configure New Bucket](#configure-new-bucket) 
     - [Bucket Permissions](#bucket-permissions)  
-  - [My Files/Objects](#my-files-objects)
+  - [Files](#files)
     - [File Details](#file-details)
     - [Object Permissions](#object-permissions)
     - [File Upload](#file-upload)
@@ -83,7 +83,6 @@ Permission model contains 5 discrete permission codes. Each of the codes represe
 | `DELETE` | Delete | Grants resource deletion permission. Allows user to delete objects and versions. |
 | `MANAGE` | Manage | Grants resource permission management. Allows the user to add/remove these permissions to other users. |
 
-
 The Bucket Permissions dialog allows the bucket administrator to manage bucket permissions - add or remove additional users/viewers to the bucket. To add an user click on the "Add user" button, search for an IDIR/BCeID user by typing in the user's email address. Select one from dropbox and click "Add".
 
 Once the user added check/uncheck the "Read", "Update", "Delete", and/or "Manage" permissions checkboxes to add or remove bucket permissions to the added user.
@@ -92,18 +91,29 @@ To delete the users' permissions, click on the x-person icon. Only user-added pe
 
 <img width="650" alt="Bucket permissions" src="https://user-images.githubusercontent.com/117310853/227595487-83f95230-c77a-48c5-92da-01398a37e2a4.png">
 
-## My Files/Objects
+## Files
  
+Files/Objects are the elementary entities stored in S3. You can upload objects of up to 5 GB in size in a single operation. You can upload any object type. 
+
+To add a new object click on "Upload". A file upload dialog will show up. You can either drag&drop a file from your local system or click on "Choose" to select and upload a file you want to store. Once file chosen, click on "Start upload". The green status bar "Complete" will confirm the file was successfully saved and now added file should be displayed in the files table. 
+
 <img width="850" alt="Files" src="https://user-images.githubusercontent.com/117310853/227595513-df4e59f5-2320-4b1a-9b71-b72706080c86.png">
 
 #### File Details
+
+A file details include properties and metadata required for file storage such as object id, update date, and other relevant information. On the right-hand side you may proceed to share, download, set object permissions, or delete the file.
+
 <img width="650" alt="File details" src="https://user-images.githubusercontent.com/117310853/227595709-f94f8ea3-cdf0-4c93-9869-1e313f927c86.png">
 
 #### Object Permissions
-<img width="650" alt="Object Permissions" src="https://user-images.githubusercontent.com/117310853/227595753-9da8a3d3-4faf-4085-9a53-ac330bad1967.png">
 
-#### File Upload
-<img width="650" alt="File upload - complete" src="https://user-images.githubusercontent.com/117310853/227595847-cfcfb907-b546-4c56-9187-b089c5f79e9a.png">
+To grant access rights to the file/object click on the object permissions button. The object permissions dialog will appear and display two features, "Add user" and user-object table.
+
+To add or remove an user click on the "Add user" button, search for the user whose account should be added. Type in an email address of IDIR/BCeID user and select one from dropbox then click "Add". To add a permission(s) to added user, click on the specific "Read", "Update", "Delete", and/or "Manage" checkbox.
+
+To delete the users' permissions, click on the x-person icon. Only user-added permissions can be deleted. When deleting user-defined permissions, each of the permission will be deleted but not and the user itself.
+
+<img width="650" alt="Object Permissions" src="https://user-images.githubusercontent.com/117310853/227595753-9da8a3d3-4faf-4085-9a53-ac330bad1967.png">
 
 #### File Sharing
 <img width="650" alt="File sharing" src="https://user-images.githubusercontent.com/117310853/227595785-924dbf93-5271-402c-a9be-00c3f0562de4.png">
