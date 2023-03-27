@@ -4,8 +4,8 @@
 
 - [General information](#general-information)
 - [User Manual](#user-manual)
-  - [How to access/logout](#access-logout)
-  - [Log-in page](#login)  
+  - [How to access or logout](#how-to-access-or-logout)
+  - [Log in page](#log-in-page)  
   - [My Buckets](#my-buckets)
     - [Configure New Bucket](#configure-new-bucket) 
     - [Bucket Permissions](#bucket-permissions)  
@@ -26,15 +26,15 @@ Unlike S3 Browser, our product is a website, appropriate for general users, and 
 
 ## User Manual
 
-### How to access/logout
+### How to access or logout
 ---
-Open any modern internet browser and type in the following URL [_production_link_](https://bcbox-dev-master.apps.silver.devops.gov.bc.ca/) on the browser’s address bar. The log-in page will be displayed.
+Open any modern internet browser and type in the following URL [_production_link_] on the browser’s address bar. The log-in page will be displayed.
 To access the BCBox application, click on the Log in, the right hand side of the screen. 
 To log out, click on the link to “Log out” located at the upper right corner of the page. 
 
 <img width="850" alt="Log in hand" src="https://user-images.githubusercontent.com/117310853/227601039-32555c29-22fb-4a67-b50d-6ab03dfe8612.png">
 
-### Log-in Page
+### Log in page
 ---
 To log-in, click on the “IDIR“, “Basic BCeID“ or “Business BCeID“ button and enter the username and password.
 
