@@ -28,5 +28,5 @@ If you want to share a file with someone else, you have to give them the correct
 
 ## Multiple File Download
 
-Note: until we get to better multi-file operations further down the roadmap, the issue can be resolved by updating your browser settings to allow popups - as a browser will (per user settings) block multiple popup opening due to the redirect unless you allow for the site.
+Note: until we get to get better multi-file operations further down the roadmap, the issue can be resolved by updating your browser settings to allow popups - as a browser will (per user settings) block multiple popup opening due to the redirect unless you allow for the site.
 
