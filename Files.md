@@ -25,3 +25,8 @@ To delete the users' permissions, click on the x-person icon. Only user-added pe
 If you want to share a file with someone else, you have to give them the correct URL address and/or a QR code. To share to a BCBox user, you must first apply permissions to them. To share publicly or with a direct file link, you must set the file to public in the object list. Click on "Copy link" to get the public link, or email them the QR code. The user who will access the file when entered the provided URL into a browser will see the shared file and be able to perform the file operations.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/file_sharing.png)
+
+## Multiple File Download
+
+Note: until we get to better multi-file operations further down the roadmap, the issue can be resolved by updating your browser settings to allow popups - as a browser will (per user settings) block multiple popup opening due to the redirect unless you allow for the site.
+
