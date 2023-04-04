@@ -6,7 +6,6 @@ To log out, click on the link to “Log out” located at the upper right corner
 
 ## Log in page
 
----
 To log-in, click on the “IDIR“, “Basic BCeID“ or “Business BCeID“ button and enter the username and password.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/login.png)
