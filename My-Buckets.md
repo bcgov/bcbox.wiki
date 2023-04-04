@@ -1,10 +1,23 @@
+# My Buckets
+
+This page outlines the features of My Buckets.
+
+## Table of Contents
+
+- [See buckets](#see-buckets)
+- [Configure new bucket](#configure-new-bucket)
+- [Bucket details](#bucket-details)
+- [Bucket permissions](#bucket-permissions)
+
+## See buckets
+
 Once logged in, the initial screen will be displayed, which shows the button “My Buckets”.
 
-Clicking on the "My Buckets" will bring up a page with existing buckets or new buckets to be configured.
+Clicking on the "My Buckets" will bring up a page displaying existing buckets and the option to configure a new bucket.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/my_buckets.png)
 
-## Configure New Bucket
+## Configure new bucket
 
 To add a new bucket click on "Configure new bucket". Once the button has been clicked, the dialog will be displayed, requiring you to fill in the bucket configuration information.
 
@@ -17,13 +30,13 @@ To add a new bucket click on "Configure new bucket". Once the button has been cl
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/configure_bucket.png)
 
-## Bucket Details
+## Bucket details
 
 Bucket details view provides you with a general properties of the bucket – bucket name, bucket id and managed by.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/bucket_details.png)
 
-## Bucket Permissions
+## Bucket permissions
 
 Permission model contains 5 discrete permission codes. Each of the codes represents a different set of permissions and actions that are allowed to be performed on the resource. For the most part, the permissions follow general CRUD principles and should be relatively self-explanatory.
 
