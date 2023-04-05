@@ -1,53 +1,59 @@
-Product Roadmap for BCBox:
+# Product Roadmap
 
-## v0.1.0 - Basic Bucket and Object Management - Pilot
+## v0.1.0 - Pilot - Basic Bucket and Object Management
 
-* [x] Login and connect to a bucket 
-* [x] Bucket list
-* [x] Object list
-* [x] Bucket permission management
-* [x] Upload including multi-file
-* [x] Download single file
-* [x] Delete a file
-* [x] Object permission management
-* [x] File sharing capabilities - public toggle, generate QR and URL (direct through COMS or through BCBox)
-* [x] Object properties list
-* [x] Configure a bucket (bucket admins)
-* [x] Add a User (for use by bucket or object permission management screens) - idir and bceid authentication remaining work
-* [x] BCeID management
-* [x] **Release BCBox Pilot v0.1 to Test** 
-* [ ] Thorough QA and tech debt review and cleanup
-* [x] **Publish COMS v0.4 and API Spec to Prod**
+* [x] OIDC Authentication support
+  * [x] IDIR and (nominal) Basic BCeID authentication support
+* [x] Basic Bucket support
+  * [x] Permission and user management
+  * [x] List buckets
+  * [x] Add any S3 compatible bucket
+  * [x] Edit/configure buckets
+* [x] Basic Object support
+  * [x] Permission and user management
+  * [x] List objects
+  * [x] Multi-object upload support
+  * [x] Object details support
+  * [x] Download single object
+  * [x] Soft delete object support
+* [x] Object sharing support
+  * [x] Public toggle
+  * [x] QR code and static URL support (both COMS or BCBox targetse)
+* [x] Thorough QA and tech debt review
+* [x] Implements COMS v0.4.0 level functionality
 
-## v0.2 - MVP to Production: High priority basic and share features only
+## v0.2.0 - MVP - High priority basic and share features only
 
-* [ ] Design guidelines/style adjustments and accessibility alignment
-* [ ] First sufficient good documentation
-* [ ] All initial identified bugs from Pilot fixed (including soft-delete and timeouts)
-* [ ] Enforce a Read permission with other permissions
-* [ ] Home page designed/implemented
-* [ ] BCeID information added to communications materials/home page and sent to IDIM; initial marketing
-* [ ] Validate new bucket credentials
-* [ ] Provide basic filename search of objects/files
-* [ ] Any pressing remaining Tech Debt addressed (including performance improvements); MVP unit tests in place
-* [ ] Prepare SSL certificates and backup container
-* [ ] **Release BCBox MVP v0.2 to Production** 
+* [x] Validate incoming bucket credentials
+* [x] Basic object filename search support
+* [ ] Improve BCBox documentation
+  * [x] Implement landing home page
+  * [x] BCeID communications and materials reviewed by IDIM
+  * [ ] Workable user manual and installation documentation
+* [ ] UI Design/Accessibility guideline alignment
+* [ ] Thorough QA and tech debt cleanup
+  * [ ] Enforce Read permission bindings in permission modal
+  * [ ] 50% code coverage on unit tests
+* [x] Implements COMS v0.4.1 level functionality
 
-## v0.3 - Version management;  basic observability
- 
+## v0.3.0 - Version Management
+
+* [ ] Basic object versioning support
+  * [ ] Update existing objects with new versions
+  * [ ] Download specific object version
+  * [ ] Set specific version as latest
 * [ ] Update an existing object and version management
-* [ ] Metabase/OpenSearch for observability
-* [ ] Prepare our catalogue page and update IDIM
-* [ ] **Release BCBox v0.3 to Production** 
+* [x] Implements COMS v0.4.1 level functionality
 
-## v0.4 - Metadata and tagging 
-* [ ] Add metadata/add tags
-* [ ] Remove tags
-* [ ] Filter and search based on metadata and tags
+## v0.4.0 - Metadata and Tagging
 
-## Next
+* [ ] Basic Metadata and Tagging support
+  * [ ] Add metadata/tags to objects and versions
+  * [ ] Ad-hoc metadata/tag editing
+  * [ ] Privacy-masked reverse-search discoverability support
+* [ ] Implements COMS v0.5.0 level functionality
+
+## TBD - Ongoing Support - Features based on further feedback
 
 * [ ] Manage and share files as a bundle
 * [ ] Temporary timed storage
-
-## Ongoing Support - Features based on further feedback
