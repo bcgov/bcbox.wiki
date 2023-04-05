@@ -4,12 +4,12 @@
 
 * [x] OIDC Authentication support
   * [x] IDIR and (nominal) Basic BCeID authentication support
-* [x] Basic Bucket support
+* [x] Basic Bucket lifecycle support
   * [x] Permission and user management
   * [x] List buckets
   * [x] Add any S3 compatible bucket
   * [x] Edit/configure buckets
-* [x] Basic Object support
+* [x] Basic Object lifecycle support
   * [x] Permission and user management
   * [x] List objects
   * [x] Multi-object upload support
@@ -18,7 +18,7 @@
   * [x] Soft delete object support
 * [x] Object sharing support
   * [x] Public toggle
-  * [x] QR code and static URL support (both COMS or BCBox targetse)
+  * [x] QR code and static URL support (both COMS and BCBox targets)
 * [x] Thorough QA and tech debt review
 * [x] Implements COMS v0.4.0 level functionality
 
