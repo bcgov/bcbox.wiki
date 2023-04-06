@@ -23,4 +23,4 @@
     - [Share](Files#share)
     - [Permissions](Files#permissions)
     - [Details pane](Files#details-pane)
-    - [Full details page](Files#details-page)
+    - [Full details page](Files#full-details-page)
