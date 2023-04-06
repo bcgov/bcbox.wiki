@@ -1,4 +1,4 @@
-# Log in / out
+# Log in or out
 
 BCBox requires you to log in to access any features other than receiving a publicly shared file.
 
