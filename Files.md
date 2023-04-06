@@ -1,32 +1,116 @@
-Files/Objects are the elementary entities stored in S3. You can upload objects of up to 5 GB in size in a single operation. You can upload any object type.
+# Files
 
-To add a new object click on "Upload". A file upload dialog will show up. You can either drag&drop a file from your local system or click on "Choose" to select and upload a file you want to store. Once file chosen, click on "Start upload". The green status bar "Complete" will confirm the file was successfully saved and now added file should be displayed in the files table.
+Files (or Objects) are the elementary entities stored in S3. You can upload objects of up to 5 GB in size in a single operation. You can upload any object type.
+
+## Table of Contents
+
+- [Navigation](#navigation)
+- [Upload](#upload)
+- [Download](#download)
+- [Delete](#delete)
+- [Sort](#sort)
+- [Search](#search)
+- [Share](#share)
+- [Permissions](#permissions)
+- [Details pane](#details-pane)
+- [Full details page](#full-details-page)
+
+## Navigation
+
+To navigate the page, use the dropdown at the bottom of the list of buckets to select how many files you want to see on the screen, or the left and right arrows to navigate between pages of files. This is only applicable if many files are being displayed.
+
+## Upload
+
+To add a new object click on "Upload". A file upload dialog will show up. You can either drag & drop a file from your local system or click on "Choose" to select and upload one or more files. Once ready, click on "Start upload". The green status bar will change from "Pending" to "Complete" to confirm the file was successfully saved and now added file should be displayed in the files table.
+
+You can click "Close" to close the file upload dialog. Until you do this, the rest of the Files page is deactivated and greyed-out.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/files.png)
 
-## File Details
+## Download
 
-A file details include properties and metadata required for file storage such as object id, update date, and other relevant information. On the right-hand side you may proceed to share, download, set object permissions, or delete the file.
+To download an individual file, click the down-arrow icon to the right of a file. This icon also appears on the [full details page](#full-details-page).
 
-![HTML Tag: div, CSS Class: alert alert-primary](images/file_details.png)
+The "Download" button at the top of the Files page will download any files selected by checkboxes on the left. Select any checkboxes along the left of the screen to indicate which files you want to download, or the top checkbox to select all files. Click "Download".
 
-## Object Permissions
+For multiple file downloads, try updating your browser settings to allow popups - as a browser will (per user settings) block multiple popup opening due to the redirect unless you allow for the site.
 
-To grant access rights to the file/object click on the object permissions button. The object permissions dialog will appear and display two features, "Add user" and user-permissions table.
+## Delete
 
-To add or remove an user click on the "Add user" button, search for the user whose account should be added. Type in an email address of IDIR/BCeID user and select one from dropbox then click "Add". To add a permission(s) to added user, click on the specific "Read", "Update", "Delete", and/or "Manage" checkbox.
+To delete an individual file, click the garbage can icon to the right of a file. A dialog box will appear asking you to confirm the action. This icon also appears on the [full details page](#full-details-page).
 
-To delete the users' permissions, click on the x-person icon. Only user-added permissions can be deleted. When deleting user-defined permissions, each of the permission will be deleted but not and the user itself.
+The "Delete" button at the top of the Files page will delete any files selected by checkboxes on the left. Select any checkboxes along the left of the screen to indicate which files you want to download, or the top checkbox to select all files. Click "Delete". A dialog box will appear asking you to confirm the action. 
 
-![HTML Tag: div, CSS Class: alert alert-primary](images/object_permissions.png)
+## Sort
 
-## File Sharing
+To sort any column alphabetically, click the up/down icon next to the column name. By default, files are listed alphabetically by name. An up arrow indicates sorting alphabetically. If you click again, a down arrow indicates sorting in reverse alphabetical order. If sorting by date, an up arrow indicates oldest-to-newest, and a down arrow indicates newest-to-oldest.
 
-If you want to share a file with someone else, you have to give them the correct URL address and/or a QR code. To share to a BCBox user, you must first apply permissions to them. To share publicly or with a direct file link, you must set the file to public in the object list. Click on "Copy link" to get the public link, or email them the QR code. The user who will access the file when entered the provided URL into a browser will see the shared file and be able to perform the file operations.
+## Search
+
+Enter a search term in the top right search field. The list will be filtered according to the terms of the search.
+
+## Share
+
+A public toggle is shown on the file list that indicates a file is capable of being shared with the public. Be aware that this exposes the file to anyone, use this feature at your own risk and according to the terms of BCBox.
+
+Click the "Share" icon to access a share file dialog. The "Share" icon appears as three dots connected by lines. 
+
+To share to another BCBox user, make sure they have logged into BCBox in advance so they recognized as a valid user. Apply [permissions](#permissions) so they are capable of accessing the file. Then click the "Share" icon and copy the BCBox share link or send the QR code.
+
+To share to the public, first toggle the file as public as described, then click the "Share" icon and copy the direct public file link or send the QR code.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/file_sharing.png)
 
-## Multiple File Download (WIP)
+## Permissions
 
-Note: until we get to get better multi-file operations further down the roadmap, the issue can be resolved by updating your browser settings to allow popups - as a browser will (per user settings) block multiple popup opening due to the redirect unless you allow for the site.
+To grant access rights to the file/object click on the object permissions button, which looks like three people. The object permissions dialog will appear and display two features, "Add user" and a permissions table.
+
+| PermCode | Permission | Description |
+| --- | --- | --- |
+| `READ` | Read | Grants resource read permission. Ignored when in public mode for only objects. |
+| `UPDATE` | Update | Grants resource update permission. Allows user to upload a new version and/or edit metadata/tags for the object. |
+| `DELETE` | Delete | Grants resource deletion permission. Allows user to delete objects and versions. |
+| `MANAGE` | Manage | Grants resource permission management. Allows the user to add/remove these permissions to other users. |
+
+To add an user, click on the "Add user" button, search for an IDIR/BCeID user by typing in the user's email address. Select one from dropbox and click "Add".
+
+Once the user is added, check/uncheck the "Read", "Update", "Delete", and/or "Manage" permissions checkboxes to add or remove bucket permissions to the added user.
+
+To delete the users' permissions, click on the "Remove" icon which appears as a person and X. Only user-added permissions can be deleted. When deleting user-defined permissions, each of the permission will be deleted but not the user itself.
+
+![HTML Tag: div, CSS Class: alert alert-primary](images/object_permissions.png)
+
+## Details pane
+
+To access file details, click the file details oction, which looks like the letter "i" within a circle. This opens a file details pane on the right side of the screen.
+
+The file details pane displays some basic properties and metadata. If you want to see more information, click the "View all details" button at the bottom-left of the file details pane.
+
+You can close the file details pane by clicking the "X" at the top right. 
+
+## Full details page
+
+To access the file details page, first access the file details pane and click the "View all details" button at the bottom-left. 
+
+The file details page includes file properties:
+
+- **Name** - The filename, including file extension
+- **Bucket** - The bucket the file is contained within (hyperlink)
+- **Bucket ID** - The unique identifier of the bucket.
+- **Object ID** - The unique identifier of the object.
+- **Created by** - The person who created the file in BCBox.
+- **Creation date** - The date and time of creation in BCBox.
+- **Updated date** - The date and time the file was last updated in BCBox.
+
+The file details page also includes all permissions information and metadata associated with the file.
+
+Four actions can be accessed from the file details page:
+* [Share](#share)
+* [Download](#download)
+* [Permissions](#permissions)
+* [Delete](#delete)
+
+![HTML Tag: div, CSS Class: alert alert-primary](images/file_details.png)
+
+
 
