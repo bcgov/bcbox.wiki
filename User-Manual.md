@@ -1,26 +1,26 @@
 # User Manual
 
-This page collects the topics of the BCBox User Manual. The intended audience is for any BCBox user using credentials to access and use the BCBox interface, or for anyone interested in learning more about BCBox.
+This page collects the topics of the BCBox User Manual. The intended audience is for any BCBox user using credentials to access and use the BCBox interface, or for anyone interested in learning more about how BCBox works.
 
 ## Table of Contents
 
-- [Log in / out](Log-in-or-out)
+- [Log in or out](Log-in-or-out)
   - [Home](Log-in-or-out#home)
   - [Log in](Log-in-or-out#log-in)
-  - [Log out](#log-out)
+  - [Log out](Log-in-or-out#log-out)
 - [My Buckets](My-Buckets)
-  - [Navigation](#navigation)
-  - [Configure bucket](#configure-new-bucket)
-  - [Bucket permissions](#bucket-permissions)
-  - [Bucket details](#bucket-details)
+  - [Navigation](My-Buckets#navigation)
+  - [Configure bucket](My-Buckets#configure-new-bucket)
+  - [Bucket permissions](My-Buckets#bucket-permissions)
+  - [Bucket details](My-Buckets#bucket-details)
 - [Files](Files)
-  - [Navigation](#navigation)
-  - [Upload](#upload)
-  - [Download](#download)
-  - [Delete](#delete)
-  - [Sort](#sort)
-  - [Search](#search)
-  - [Share](#share)
-  - [Permissions](#permissions)
-  - [Details pane](#details-pane)
-  - [Full details page](#details-page)
+  - [Navigation](Files#navigation)
+  - [Upload](Files#upload)
+  - [Download](Files#download)
+  - [Delete](Files#delete)
+  - [Sort](Files#sort)
+  - [Search](Files#search)
+  - [Share](Files#share)
+  - [Permissions](Files#permissions)
+  - [Details pane](Files#details-pane)
+  - [Full details page](Files#details-page)
