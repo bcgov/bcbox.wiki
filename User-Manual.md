@@ -5,7 +5,7 @@ This page collects the topics of the BCBox User Manual. The intended audience is
 ## Table of Contents
 
 - [Log in / out](Log-in-or-out)
-  - [Home](#home)
+  - [Home](Log-in-or-out#home)
   - [Log in](#log-in)
   - [Log out](#log-out)
 - [My Buckets](My-Buckets)
