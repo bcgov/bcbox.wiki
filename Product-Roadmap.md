@@ -30,10 +30,11 @@
   * [x] Implement landing home page
   * [x] BCeID communications and materials reviewed by IDIM
   * [ ] Workable user manual and installation documentation
-* [ ] UI Design/Accessibility guideline alignment
+* [x] UI Design/Accessibility guideline alignment
 * [ ] Thorough QA and tech debt cleanup
-  * [ ] Enforce Read permission bindings in permission modal
-  * [ ] 50% code coverage on unit tests
+  * [x] Enforce Read permission bindings in permission modal
+  * [ ] 50% code coverage on Store unit tests
+  * [ ] Performance review
 * [x] Implements COMS v0.4.1 level functionality
 
 ## v0.3.0 - Version Management
