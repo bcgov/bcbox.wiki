@@ -35,7 +35,7 @@
   * [x] Enforce Read permission bindings in permission modal
   * [ ] 50% code coverage on Store unit tests
   * [ ] Performance review
-* [x] Implements COMS v0.4.1 level functionality
+* [ ] Implements COMS v0.4.1 level functionality
 
 ## v0.3.0 - Version Management
 
