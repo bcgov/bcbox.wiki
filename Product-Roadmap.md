@@ -44,6 +44,8 @@
   * [ ] Download specific object version
   * [ ] Set specific version as latest
 * [ ] Update an existing object and version management
+* [ ] Handle navigation away from long uploads
+* [ ] Clean up experience when adding multiple users in permission management at once
 * [x] Implements COMS v0.4.1 level functionality
 
 ## v0.4.0 - Metadata and Tagging
