@@ -63,7 +63,7 @@ To share to the public, first toggle the file as public as described, then click
 
 ## Permissions
 
-To grant access rights to the file/object click on the object permissions button, which looks like three people. The object permissions dialog will appear and display two features, "Add user" and a permissions table.
+To grant access rights to the file/object click on the object permissions button (which looks like the outlines of three people). The object permissions dialog will appear and display two features, "Add user" and a permissions table. You can only add permissions to users that have already logged into BCBox in advance.
 
 | PermCode | Permission | Description |
 | --- | --- | --- |
