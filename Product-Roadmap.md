@@ -26,16 +26,16 @@
 
 * [x] Validate incoming bucket credentials
 * [x] Basic object filename search support
-* [ ] Improve BCBox documentation
+* [x] Improve BCBox documentation
   * [x] Implement landing home page
   * [x] BCeID communications and materials reviewed by IDIM
-  * [ ] Workable user manual and installation documentation
+  * [x] Workable user manual and installation documentation
 * [x] UI Design/Accessibility guideline alignment
-* [ ] Thorough QA and tech debt cleanup
+* [x] Thorough QA and tech debt cleanup
   * [x] Enforce Read permission bindings in permission modal
-  * [ ] 50% code coverage on Store unit tests
-  * [ ] Performance review
-* [ ] Implements COMS v0.4.1 level functionality
+  * [x] 50% code coverage on Store unit tests
+  * [x] Performance review
+* [x] Implements COMS v0.4.1 level functionality
 
 ## v0.3.0 - Version Management
 
