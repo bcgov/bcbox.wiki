@@ -1,6 +1,6 @@
 # Log in or out
 
-BCBox requires you to log in to access any features other than receiving a publicly shared file.
+BCBox requires you to log in to access any features other than receiving a publicly shared file. Also, you must log in to BCBox at least once before you can be given bucket or object permissions.
 
 ## Table of Contents
 
