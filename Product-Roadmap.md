@@ -22,7 +22,7 @@
 * [x] Thorough QA and tech debt review
 * [x] Implements COMS v0.4.0 level functionality
 
-## v0.2.0 - MVP - High priority basic and share features only
+## v0.2.0 - MVP - Core Basic Object Management and Sharing
 
 * [x] Validate incoming bucket credentials
 * [x] Basic object filename search support
