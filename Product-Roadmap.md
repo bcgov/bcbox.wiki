@@ -39,6 +39,7 @@
 
 ## v0.3.0 - Version Management
 
+* [ ] Clean up notification pop-up success/failure messages (toast notifications)
 * [ ] Basic object versioning support
   * [ ] Update existing objects with new versions
   * [ ] Download specific object version
