@@ -2,7 +2,7 @@
 
 - [Home](Home)
 - [General Information](General-Information)
-  - [Product Roadmap](Product-Roadmap)
+- [Product Roadmap](Product-Roadmap)
 - [User Manual](User-Manual)
   - [Log in or out](Log-in-or-out)
     - [Home](Log-in-or-out#home)
