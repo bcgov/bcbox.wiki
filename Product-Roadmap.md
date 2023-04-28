@@ -37,6 +37,11 @@
   * [x] Performance review
 * [x] Implements COMS v0.4.1 level functionality
 
+## v0.2.1 - COMS Metadata Alignment
+
+* [x] Align with coms-* metadata key change
+* [x] Implements COMS v0.4.2 level functionality
+
 ## v0.3.0 - Version Management
 
 * [ ] Clean up notification pop-up success/failure messages (toast notifications)
@@ -47,7 +52,7 @@
 * [ ] Update an existing object and version management
 * [ ] Handle navigation away from long uploads
 * [ ] Clean up experience when adding multiple users in permission management at once
-* [x] Implements COMS v0.4.1 level functionality
+* [x] Implements COMS v0.4.2 level functionality
 
 ## v0.4.0 - Metadata and Tagging
 
