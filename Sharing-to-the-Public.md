@@ -3,7 +3,7 @@
     * Unsure of who has control? Consult [Intellectual Property](https://www2.gov.bc.ca/gov/content?id=64730D822C374D7C94DBF69CCA1F97CC)​
 * Is the data being shared intended to be reproduced, published or redistributed by others? ​
     * All material under Control of the Province is under [Crown Copyright](https://www2.gov.bc.ca/gov/content?id=1AAACC9C65754E4D89A118B875E0FBDA) and can be infringements against if used for any of the above purposes
-    * If not under the [Open Government  – British Columbia](https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61)[Licence](https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61), people must get permission to use for those purposes
+    * If not under the [Open Government  – British Columbia License](https://www2.gov.bc.ca/gov/content?id=A519A56BC2BF44E4A008B33FCF527F61), people must get permission to use for those purposes
         * Intellectual Property has a request form that will cost requestors $ to get permission ​
         * For datasets that are OGL-BC, which is highly recommended for public data that meets the requirements: you must follow the requirements and get approvals to do so, publish a record in the BC Data Catalogue and the data must be in an open format
 * Does the data contain any personal information? ​
