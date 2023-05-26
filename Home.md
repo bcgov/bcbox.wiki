@@ -6,6 +6,7 @@ A web-based application for storing and sharing files using [Common Object Manag
 
 - [Home](Home)
 - [General Information](General-Information)
+  - [Sharing to the Public](Sharing-to-the-Public)
   - [Product Roadmap](Product-Roadmap)
 - [User Manual](User-Manual)
   - [Log in or out](Log-in-or-out)
