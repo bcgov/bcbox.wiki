@@ -21,4 +21,4 @@ A web-based application for storing and sharing files using [Common Object Manag
 * Community help: [Rocket.Chat](https://chat.developer.gov.bc.ca/channel/nr-common-services-showcase)
 * Help with getting or using buckets: [NRIDS Optimization](https://apps.nrs.gov.bc.ca/int/jira/servicedesk/customer/portal/1/create/701) (Natural Resource ministries) or your ministry's service desk
 * Privacy: Contact your [Ministry Privacy Officer](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/privacy/resources/privacy-officers)
-* BCeID usage: [Provincial Identity Information Management Program]<IDIM.Consulting@gov.bc.ca>
+* BCeID usage: [Provincial Identity Information Management Program](mailto:IDIM.Consulting@gov.bc.ca)
