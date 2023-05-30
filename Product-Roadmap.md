@@ -44,18 +44,18 @@
 
 ## v0.3.0 - Version Management
 
-* [ ] Clean up notification pop-up success/failure messages (toast notifications)
-* [ ] Basic object versioning support
-  * [ ] Update existing objects with new versions
-  * [ ] Download specific object version
-  * [ ] Set specific version as latest
-* [ ] Update an existing object and version management
-* [ ] Handle navigation away from long uploads
-* [ ] Clean up experience when adding multiple users in permission management at once
-* [x] Implements COMS v0.4.2 level functionality
+* [x] Clean up notification pop-up success/failure messages (toast notifications)
+* [x] Basic object versioning support
+  * [x] Update existing objects with new versions
+  * [x] Download specific object version
+* [x] Update an existing object and version management
+* [x] Handle navigation away from long uploads
+* [x] Clean up experience when adding multiple users in permission management at once
+* [x] Implements COMS v0.5.0 level functionality
 
 ## v0.4.0 - Metadata and Tagging
 
+* [ ] Set specific object version as latest
 * [ ] Basic Metadata and Tagging support
   * [ ] Add metadata/tags to objects and versions
   * [ ] Ad-hoc metadata/tag editing
