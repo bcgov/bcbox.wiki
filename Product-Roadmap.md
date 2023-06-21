@@ -60,10 +60,11 @@
   * [ ] Add metadata/tags to objects and versions
   * [ ] Ad-hoc metadata/tag editing
   * [ ] Privacy-masked reverse-search discoverability support
-* [ ] Provide custom metadata template (BCGov standards)
+* [ ] Metadata and tag filtering in object list
 * [ ] Implements COMS v0.5.0 level functionality
 
 ## TBD - Ongoing Support - Features based on further feedback
 
 * [ ] Manage and share files as a bundle
+* [ ] Provide custom metadata template (BCGov standards)
 * [ ] Temporary timed storage
