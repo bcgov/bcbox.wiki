@@ -55,12 +55,13 @@
 
 ## v0.4.0 - Metadata and Tagging
 
-* [ ] Set specific object version as latest
 * [ ] Basic Metadata and Tagging support
-  * [ ] Add metadata/tags to objects and versions
-  * [ ] Ad-hoc metadata/tag editing
+  * [x] Add metadata/tags to objects and versions
+  * [x] Ad-hoc metadata/tag editing
   * [ ] Privacy-masked reverse-search discoverability support
 * [ ] Metadata and tag filtering in object list
+* [ ] Allow bucket managers to delete buckets from database
+* [ ] Set specific object version as latest
 * [ ] Implements COMS v0.5.0 level functionality
 
 ## TBD - Ongoing Support - Features based on further feedback
