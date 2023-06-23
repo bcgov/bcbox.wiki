@@ -64,8 +64,34 @@
 * [ ] Set specific object version as latest
 * [ ] Implements COMS v0.5.0 level functionality
 
-## TBD - Ongoing Support - Features based on further feedback
+## TBD - Feature ideas subject to further feedback
 
-* [ ] Manage and share files as a bundle
+* [ ] Manage and share files as a bundle:
+* [ ] Bulk upload of a large number of files at once
+* [ ] Download many files at once
+* [ ] Apply permissions to many files at once - multi-file permissions
+* [ ] Work with objects in a group - multi-file tagging
+
 * [ ] Provide custom metadata template (BCGov standards)
 * [ ] Temporary timed storage
+* [ ] Investigate process for requesting and granting access to BCBox
+* [ ] Guarantee categorization of an object on upload
+* [ ] Upload visual indicator to show that upload is in progress for each file
+* [ ] Log any sharing that is happening on an object
+* [ ] Usage/Download statistics on objects
+* [ ] Hard delete
+* [ ] Access to private objects without a BCeID
+* [ ] Apply record management tags on objects
+* [ ] Provide a dropdown option for applying tags to an object
+* [ ] Add users to a bucket in bulk
+* [ ] Further access control capabilities -  Role-based_Group Permissions
+* [ ] Object lock on files
+* [ ] Get metadata on objects into the BC Data Catalogue
+* [ ] Auditing capabilities on files for bucket admins
+* [ ] Set a default download location
+* [ ] Find deleted documents
+* [ ] Highlight recent uploads to the object list of BCBox
+* [ ] Use spell check or soundex on tags to avoid duplication
+* [ ] Provide statistics on tags that are in play
+* [ ] Records management connect to ERDMS
+
