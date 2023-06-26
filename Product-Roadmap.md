@@ -60,7 +60,7 @@
   * [x] Ad-hoc metadata/tag editing
   * [ ] Privacy-masked reverse-search discoverability support
   * [ ] Metadata and tag filtering in object list
-* [ ] Allow bucket managers to delete buckets from database
+* [x] Allow bucket managers to delete buckets from database
 * [ ] Set specific object version as latest
 * [ ] Implements COMS v0.5.0 level functionality
 
