@@ -59,10 +59,16 @@
   * [x] Add metadata/tags to objects and versions
   * [x] Ad-hoc metadata/tag editing
   * [ ] Privacy-masked reverse-search discoverability support
-* [ ] Metadata and tag filtering in object list
+  * [ ] Metadata and tag filtering in object list
 * [ ] Allow bucket managers to delete buckets from database
 * [ ] Set specific object version as latest
 * [ ] Implements COMS v0.5.0 level functionality
+
+## v0.5.0 - Synchronization support
+
+* [ ] Implements COMS v0.6.0 level functionality 
+* [ ] Button to initiate synchronization
+* [ ] TBD from usability research results
 
 ## TBD - Feature ideas subject to further feedback
 
