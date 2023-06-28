@@ -110,6 +110,10 @@ Four actions can be accessed from the file details page:
 * [Permissions](#permissions)
 * [Delete](#delete)
 
+You can also upload a new version of an existing object and manage those versions through this screen.   Use the "Upload new version" button or click on the link of a specific version to act on that version.
+
+Use the "Edit metadata" or "Edit tags" buttons to add or update metadata or tag key/value pairs to categorize your object or one of its versions.  Additions or changes to metadata will automatically create a new version of your object after you accept a warning.
+
 ![HTML Tag: div, CSS Class: alert alert-primary](images/file_details.png)
 
 
