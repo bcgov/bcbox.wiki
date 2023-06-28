@@ -10,7 +10,7 @@ Files (or Objects) are the elementary entities stored in S3. You can upload obje
 - [Delete](#delete)
 - [Sort](#sort)
 - [Search](#search)
-- [Share](#share)
+- [Share and public toggling](#share)
 - [Permissions](#permissions)
 - [Details pane](#details-pane)
 - [Full details page](#full-details-page)
@@ -49,9 +49,9 @@ To sort any column alphabetically, click the up/down icon next to the column nam
 
 Enter a search term in the top right search field. The list will be filtered according to the terms of the search.
 
-## Share
+## Share (and Public toggling)
 
-A public toggle is shown on the file list that indicates a file is capable of being shared with the public. Be aware that this exposes the file to anyone, use this feature at your own risk and according to the terms of BCBox.
+A public toggle is shown on the file list that indicates a file is capable of being shared with the public. Be aware that this exposes the file to anyone, use this feature at your own risk and according to the terms of BCBox.  You will require the MANAGE permission on the bucket or the object to be able to set this toggle.
 
 Click the "Share" icon to access a share file dialog. The "Share" icon appears as three dots connected by lines. 
 
