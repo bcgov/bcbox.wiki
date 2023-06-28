@@ -70,7 +70,7 @@ To grant access rights to the file/object click on the object permissions button
 | `READ` | Read | Grants resource read permission. Ignored when in public mode for only objects. |
 | `UPDATE` | Update | Grants resource update permission. Allows user to upload a new version and/or edit metadata/tags for the object. |
 | `DELETE` | Delete | Grants resource deletion permission. Allows user to delete objects and versions. |
-| `MANAGE` | Manage | Grants resource permission management. Allows the user to add/remove these permissions to other users. |
+| `MANAGE` | Manage | Grants resource permission management. Allows the user to add/remove these permissions to other users.  Allows you to set the public toggle. |
 
 To add an user, click on the "Add user" button, search for an IDIR/BCeID user by typing in the user's email address. Select one from dropbox and click "Add".
 
