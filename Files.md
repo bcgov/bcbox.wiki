@@ -21,7 +21,7 @@ To navigate the page, use the dropdown at the bottom of the list of buckets to s
 
 ## Upload
 
-To add a new object click on "Upload". A file upload dialog will show up. You can either drag & drop a file from your local system or click on "Choose" to select and upload one or more files. Once ready, click on "Start upload". The green status bar will change from "Pending" to "Complete" to confirm the file was successfully saved and now added file should be displayed in the files table.
+To add a new object click on "Upload". A file upload dialog will show up. You can either drag & drop a file from your local system or click on "Choose" to select and upload one or more files. At this point, you have the option of using the pencil icon beside the file in "Pending" status to add metadata and tags to your file before it is uploaded.  Once ready, click on "Start upload". The green status bar will change from "Pending" to "Complete" to confirm the file was successfully saved and now added file should be displayed in the files table.
 
 You can click "Close" to close the file upload dialog. Until you do this, the rest of the Files page is deactivated and greyed-out.
 
