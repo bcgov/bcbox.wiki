@@ -64,7 +64,7 @@
 * [ ] Set specific object version as latest
 * [ ] Implements COMS v0.5.0 level functionality
 
-## v0.5.0 - Synchronization support
+## v0.5.0 - Synchronization support and usability improvements
 
 * [ ] Implements COMS v0.6.0 level functionality 
 * [ ] Button to initiate synchronization
