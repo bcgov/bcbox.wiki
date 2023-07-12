@@ -68,7 +68,10 @@
 
 * [ ] Implements COMS v0.6.0 level functionality 
 * [ ] Button to initiate synchronization
-* [ ] TBD from usability research results
+* [ ] Additional accessibility requirements
+* [ ] Share files as a bundle
+* [ ] Simplify the "bucket configuration" process
+* [ ] TBD from usability research results - prepare plans for easier flow for granting bucket access, prepare options for "hierarchy" of files
 
 ## TBD - Feature ideas subject to further feedback
 
