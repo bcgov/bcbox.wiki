@@ -69,21 +69,18 @@
 * [ ] Implements COMS v0.6.0 level functionality 
 * [ ] Button to initiate synchronization
 * [ ] Additional accessibility requirements
-* [ ] Share files as a bundle
+* [ ] Share files as a bundle/ download many
 * [ ] Simplify the "bucket configuration" process
-* [ ] TBD from usability research results - prepare plans for easier flow for granting bucket access, prepare options for "hierarchy" of files
+* [ ] Investigate process for requesting and granting access to BCBox
+* [ ] TBD from usability research results - prepare options for "hierarchy" of files
 
 ## TBD - Feature ideas subject to further feedback
 
-* [ ] Manage and share files as a bundle:
-* [ ] Bulk upload of a large number of files at once
-* [ ] Download many files at once
+* [ ] Manage files as a bundle:
 * [ ] Apply permissions to many files at once - multi-file permissions
 * [ ] Work with objects in a group - multi-file tagging
-
 * [ ] Provide custom metadata template (BCGov standards)
 * [ ] Temporary timed storage
-* [ ] Investigate process for requesting and granting access to BCBox
 * [ ] Guarantee categorization of an object on upload
 * [ ] Upload visual indicator to show that upload is in progress for each file
 * [ ] Log any sharing that is happening on an object
@@ -91,13 +88,11 @@
 * [ ] Hard delete
 * [ ] Access to private objects without a BCeID
 * [ ] Apply record management tags on objects
-* [ ] Provide a dropdown option for applying tags to an object
 * [ ] Add users to a bucket in bulk
 * [ ] Further access control capabilities -  Role-based_Group Permissions
 * [ ] Object lock on files
 * [ ] Get metadata on objects into the BC Data Catalogue
 * [ ] Auditing capabilities on files for bucket admins
-* [ ] Set a default download location
 * [ ] Find deleted documents
 * [ ] Highlight recent uploads to the object list of BCBox
 * [ ] Use spell check or soundex on tags to avoid duplication
