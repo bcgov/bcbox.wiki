@@ -61,7 +61,6 @@
   * [x] Privacy-masked reverse-search discoverability support
   * [x] Metadata and tag filtering in object list
 * [x] Allow bucket managers to delete buckets from database
-* [ ] Set specific object version as latest
 * [ ] Implements COMS v0.5.0 level functionality
 
 ## v0.5.0 - Synchronization support and usability improvements
@@ -76,6 +75,7 @@
 
 ## TBD - Feature ideas subject to further feedback
 
+* [ ] Set specific object version as latest
 * [ ] Manage files as a bundle:
 * [ ] Apply permissions to many files at once - multi-file permissions
 * [ ] Work with objects in a group - multi-file tagging
