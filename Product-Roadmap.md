@@ -65,7 +65,7 @@
 
 ## v0.5.0 - Synchronization support and usability improvements
 
-* [ ] Implements COMS v0.6.0 level functionality 
+* [ ] Implements COMS v0.7.0 level functionality 
 * [ ] Button to initiate synchronization
 * [ ] Additional accessibility requirements
 * [ ] Share files as a bundle/ download many
