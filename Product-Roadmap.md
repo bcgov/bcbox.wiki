@@ -61,7 +61,7 @@
   * [x] Privacy-masked reverse-search discoverability support
   * [x] Metadata and tag filtering in object list
 * [x] Allow bucket managers to delete buckets from database
-* [ ] Implements COMS v0.6.0 level functionality
+* [x] Implements COMS v0.6.0 level functionality
 
 ## v0.5.0 - Synchronization support and usability improvements
 
