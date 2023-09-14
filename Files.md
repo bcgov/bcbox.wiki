@@ -13,7 +13,7 @@ Files (or Objects) are the elementary entities stored in S3.  You can upload any
 - [Share and public toggling](#share)
 - [Permissions](#permissions)
 - [Details pane](#details-pane)
-- [Full details page](#full-details-page)
+- [Full details page and Metadata and Tags](#full-details-page)
 
 ## Navigation
 
