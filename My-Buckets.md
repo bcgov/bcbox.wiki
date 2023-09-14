@@ -21,16 +21,16 @@ To navigate the page, use the dropdown at the bottom of the list of buckets to s
 
 ## Configure bucket
 
-To add a new bucket, click on "Configure new bucket". Once the button has been clicked, the dialog will be displayed, requiring you to fill in the bucket configuration information. Need a bucket? Contact [NRIDS Optimization](mailto:NRIDS.Optimize@gov.bc.ca) (Natural Resource ministries) or your ministry's service desk.
+To add a new bucket, click on "Connect bucket to BCBox". Once the button has been clicked, the dialog will be displayed, requiring you to fill in the bucket configuration information. Need a bucket? Contact [NRIDS Optimization](mailto:NRIDS.Optimize@gov.bc.ca) (Natural Resource ministries) or your ministry's service desk.
 
 - **Bucket Name (mandatory)** - your custom display name for the bucket.
 - **Bucket (mandatory)** - your storage provider's bucket identifier.
 - **Endpoint (mandatory)** - the URL of the object storage server.
-- **Access key identifier / Username (mandatory)** - user/account identifier or username.
+- **Access key identifier / User account (mandatory)** - user/account identifier or username.
 - **Secret access key (mandatory)** - a password used to access the bucket.
-- **Key (optional)** - an optional path prefix within a bucket (the path will be created if it doesn't already exist).
+- **Bucket sub-path (optional)** - an optional path prefix within a bucket (the path will be created if it doesn't already exist).
 
-You can also configure an existing bucket by clicking the gear-shaped action button next to an existing bucket, which will open the same dialog.
+You can also re-configure an existing bucket by clicking the gear-shaped action button next to an existing bucket, which will open the same dialog.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/configure_bucket.png)
 
@@ -46,7 +46,7 @@ The permission model contains 5 discrete permission codes. Each of the codes rep
 | `DELETE` | Delete | Grants resource deletion permission. Allows user to delete objects and versions. |
 | `MANAGE` | Manage | Grants resource permission management. Allows the user to add/remove these permissions to other users. |
 
-The Bucket Permissions dialog allows the bucket administrator to manage bucket permissions - add or remove additional users/viewers to the bucket. To add an user click on the "Add user" button, search for an IDIR/BCeID user by typing in the user's email address. Select one from dropbox and click "Add".
+The Bucket Permissions dialog (found by clicking the "people" action icon) allows the bucket administrator to manage bucket permissions - add or remove additional users/viewers to the bucket. To add an user click on the "Add user" button, search for an IDIR/BCeID user by typing in the user's email address. Select one from dropbox and click "Add".
 
 Once the user added check/uncheck the "Read", "Update", "Delete", and/or "Manage" permissions checkboxes to add or remove bucket permissions to the added user.
 
