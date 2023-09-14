@@ -1,6 +1,6 @@
 # Files
 
-Files (or Objects) are the elementary entities stored in S3. You can upload objects of up to 5 GB in size in a single operation. You can upload any object type.
+Files (or Objects) are the elementary entities stored in S3.  You can upload any object type.
 
 ## Table of Contents
 
@@ -17,7 +17,7 @@ Files (or Objects) are the elementary entities stored in S3. You can upload obje
 
 ## Navigation
 
-To navigate the page, use the dropdown at the bottom of the list of buckets to select how many files you want to see on the screen, or the left and right arrows to navigate between pages of files. This is only applicable if many files are being displayed.
+To get to the files in a bucket, click the name of your bucket from My Buckets.  To navigate the page, use the dropdown at the bottom of the list of files to select how many files you want to see on the screen, or the left and right arrows to navigate between pages of files. This is only applicable if many files are being displayed.
 
 ## Upload
 
@@ -47,7 +47,7 @@ To sort any column alphabetically, click the up/down icon next to the column nam
 
 ## Search
 
-Enter a search term in the top right search field. The list will be filtered according to the terms of the search.
+Enter a search term in the top right search field. The list will be filtered according to the terms of the search.  You can also search by specific metadata or tag that you have applied to your files by choosing from the dropdown lists in the search bar.  The action icon on the far right of the search bar is a refresh button to ensure you have the most recent set of files visible.
 
 ## Share (and Public toggling)
 
@@ -82,13 +82,13 @@ To delete the users' permissions, click on the "Remove" icon which appears as a 
 
 ## Details pane
 
-To access file details, click the file details oction, which looks like the letter "i" within a circle. This opens a file details pane on the right side of the screen.
+To access file details, click the file details action, which looks like the letter "i" within a circle. This opens a file details pane on the right side of the screen.
 
 The file details pane displays some basic properties and metadata. If you want to see more information, click the "View all details" button at the bottom-left of the file details pane.
 
 You can close the file details pane by clicking the "X" at the top right. 
 
-## Full details page
+## Full details page and Metadata and Tags
 
 To access the file details page, first access the file details pane and click the "View all details" button at the bottom-left. 
 
@@ -102,7 +102,7 @@ The file details page includes file properties:
 - **Creation date** - The date and time of creation in BCBox.
 - **Updated date** - The date and time the file was last updated in BCBox.
 
-The file details page also includes all permissions information and metadata associated with the file.
+The file details page also includes all permissions information and metadata and tags associated with the file.
 
 Four actions can be accessed from the file details page:
 * [Share](#share)
@@ -112,7 +112,7 @@ Four actions can be accessed from the file details page:
 
 You can also upload a new version of an existing object and manage those versions through this screen.   Use the "Upload new version" button or click on the link of a specific version to act on that version.
 
-Use the "Edit metadata" or "Edit tags" buttons to add or update metadata or tag key/value pairs to categorize your object or one of its versions.  Additions or changes to metadata will automatically create a new version of your object after you accept a warning.
+Use the "Edit metadata" or "Edit tags" buttons to add or update metadata or tag key/value pairs to categorize your object or one of its versions.  Additions or changes to metadata will automatically create a new version of your object after you accept a warning.  Tags do not generate a new version.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/file_details.png)
 
