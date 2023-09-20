@@ -13,6 +13,7 @@
     - [Navigation](My-Buckets#navigation)
     - [Configure bucket](My-Buckets#configure-new-bucket)
     - [Bucket permissions](My-Buckets#bucket-permissions)
+    - [Synchronize bucket](My-Buckets#synchronize-bucket)
     - [Bucket details](My-Buckets#bucket-details)
   - [Files](Files)
     - [Navigation](Files#navigation)
@@ -24,4 +25,5 @@
     - [Share](Files#Share-and-Public-toggling)
     - [Permissions](Files#permissions)
     - [Details pane](Files#details-pane)
+    - [Synchronize](Files#synchronize)
     - [Full details page and Metadata and Tags](Files#Full-details-page-and-Metadata-and-Tags)

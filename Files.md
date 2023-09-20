@@ -13,6 +13,7 @@ Files (or Objects) are the elementary entities stored in S3.  You can upload any
 - [Share and Public toggling](#Share-and-Public-toggling)
 - [Permissions](#permissions)
 - [Details pane](#details-pane)
+- [Synchronize](#synchronize)
 - [Full details page and Metadata and Tags](#Full-details-page-and-Metadata-and-Tags)
 
 ## Navigation
@@ -88,6 +89,18 @@ The file details pane displays some basic properties and metadata. If you want t
 
 You can close the file details pane by clicking the "X" at the top right. 
 
+## Synchronize
+
+Similar to [syncing a bucket](my-buckets#sync-bucket), individual files can also be synced to BCBox whenever changes are made to them.
+
+To do so, click on the sync action button ("circular double arrows" icon), and click "submit sync request". 
+
+![HTML Tag: div, CSS Class: alert alert-primary](images/sync-file.png)
+
+At this time, syncing is not automatic, so you'll have to manually do so (either by [syncing the bucket](my-buckets#sync-bucket) it's in, or the file itself as described here) whenever a file is updated outside BCBox. This includes changes to its metadata or tags.
+
+Syncing does not happen right away; how long it takes will depend on various factors such as server load. Once a sync request is processed, all changes will be visible in BCBox.
+
 ## Full details page and Metadata and Tags
 
 To access the file details page, first access the file details pane and click the "View all details" button at the bottom-left. 
@@ -115,6 +128,5 @@ You can also upload a new version of an existing object and manage those version
 Use the "Edit metadata" or "Edit tags" buttons to add or update metadata or tag key/value pairs to categorize your object or one of its versions.  Additions or changes to metadata will automatically create a new version of your object after you accept a warning.  Tags do not generate a new version.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/file_details.png)
-
 
 

@@ -12,6 +12,7 @@ This page collects the topics of the BCBox User Manual. The intended audience is
   - [Navigation](My-Buckets#navigation)
   - [Configure bucket](My-Buckets#configure-new-bucket)
   - [Bucket permissions](My-Buckets#bucket-permissions)
+  - [Synchronize bucket](My-Buckets#synchronize-bucket)
   - [Bucket details](My-Buckets#bucket-details)
 - [Files](Files)
   - [Navigation](Files#navigation)

@@ -7,6 +7,7 @@ This page outlines the features of My Buckets. Buckets are S3 object storage con
 - [Navigation](#navigation)
 - [Configure bucket](#configure-new-bucket)
 - [Bucket permissions](#bucket-permissions)
+- [Synchronize bucket](#synchronize-bucket)
 - [Bucket details](#bucket-details)
 
 ## Navigation
@@ -53,6 +54,20 @@ Once the user added check/uncheck the "Read", "Update", "Delete", and/or "Manage
 To delete the users' permissions, click on the x-person icon. Only user-added permissions can be deleted. When deleting user-defined permissions, each of the permission will be deleted but not the user itself.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/bucket_permissions.png)
+
+## Synchronize bucket
+
+If changes were made to the bucket externally (such as with external tools like GeoDrive, S3 Browser, Cyberduck, etc.), syncing will be required in order to bring those changes over to BCBox.
+
+To do so, click on the sync action button ("circular double arrows" icon), and click "submit sync request". 
+
+![HTML Tag: div, CSS Class: alert alert-primary](images/sync-bucket.png)
+
+When new files and versions in your bucket are synced into BCBox, they will show the date that they were synced as their creation date rather than the actual date they were created in object storage.
+
+At this time, syncing is not automatic, so you'll have to manually do so every time files are added, updated, or deleted from the bucket outside BCBox.
+
+Syncing does not happen right away; how long it takes will depend on various factors such as server load and the number of files updated. Once a sync request is processed, all changes will be visible in BCBox.
 
 ## Bucket details
 
