@@ -65,12 +65,12 @@
 
 ## v0.5.0 - Synchronization support and usability improvements
 
-* [ ] Implements COMS v0.7.0 level functionality 
-* [ ] Button to initiate synchronization
-* [ ] Additional accessibility requirements
-* [ ] Share files as a bundle/ download many
-* [ ] Simplify the "bucket configuration" process
-* [ ] Investigate process for requesting and granting access to BCBox
+* [x] Implements COMS v0.7.0 level functionality 
+* [x] Button to initiate synchronization
+* [ ] Additional accessibility requirements and minor UI improvements
+* [x] Simplify the "bucket configuration" process
+* [ ] Address reported bugs
+* [ ] TBD Investigate process for requesting and granting access to BCBox
 * [ ] TBD from usability research results - prepare options for "hierarchy" of files
 
 ## TBD - Feature ideas subject to further feedback
