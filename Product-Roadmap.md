@@ -70,11 +70,14 @@
 * [ ] Additional accessibility requirements and minor UI improvements
 * [x] Simplify the "bucket configuration" process
 * [ ] Address reported bugs
-* [ ] TBD Investigate process for requesting and granting access to BCBox
-* [ ] TBD from usability research results - prepare options for "hierarchy" of files
+* [x] From usability research results - prepare options for "hierarchy" of files (for next release)
+
+## v0.6.0 - "Folder" hierarchy
+* [ ] TBD
 
 ## TBD - Feature ideas subject to further feedback
 
+* [ ] TBD Investigate process for requesting and granting access to BCBox
 * [ ] Set specific object version as latest
 * [ ] Manage files as a bundle:
 * [ ] Apply permissions to many files at once - multi-file permissions
