@@ -76,7 +76,7 @@
 * [ ] Tree View implemented
 * [ ] API endpoint added and integrated to BCBox to allow copy of bucket connection information
 
-## TBD - Feature ideas subject to further feedback
+## TBD - Feature ideas only - subject to further feedback
 
 * [ ] TBD Investigate process for requesting and granting access to BCBox
 * [ ] Set specific object version as latest
