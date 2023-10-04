@@ -72,8 +72,9 @@
 * [ ] Address reported bugs
 * [x] From usability research results - prepare options for "hierarchy" of files (for next release)
 
-## v0.6.0 - "Folder" hierarchy
-* [ ] TBD
+## v0.6.0 - Nested Buckets
+* [ ] Tree View implemented
+* [ ] API endpoint added and integrated to BCBox to allow copy of bucket connection information
 
 ## TBD - Feature ideas subject to further feedback
 
