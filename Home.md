@@ -12,6 +12,7 @@ A web-based application for storing and sharing files using [Common Object Manag
   - [Log in or out](Log-in-or-out)
   - [My Buckets](My-buckets)
   - [Files](Files)
+- [Regression testing](regression-testing)
   
 
 ### Contacts

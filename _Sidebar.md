@@ -27,3 +27,4 @@
     - [Details pane](Files#details-pane)
     - [Synchronize](Files#synchronize)
     - [Full details page and Metadata and Tags](Files#Full-details-page-and-Metadata-and-Tags)
+- [Regression testing](regression-testing)
