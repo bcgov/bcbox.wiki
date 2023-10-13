@@ -14,7 +14,7 @@ Files (or Objects) are the elementary entities stored in S3.  You can upload any
 - [Permissions](#permissions)
 - [Details pane](#details-pane)
 - [Synchronize](#synchronize)
-- [Full details page and Metadata and Tags](#Full-details-page-and-Metadata-and-Tags)
+- [Full details Versioning and Metadata and Tags](#Full-details-page-and-Metadata-and-Tags)
 
 ## Navigation
 
@@ -101,7 +101,7 @@ At this time, syncing is not automatic, so you'll have to manually do so (either
 
 Syncing does not happen right away; how long it takes will depend on various factors such as server load. Once a sync request is processed, all changes will be visible in BCBox.
 
-## Full details page and Metadata and Tags
+## Full details Versioning and Metadata and Tags
 
 To access the file details page, first access the file details pane and click the "View all details" button at the bottom-left. 
 
