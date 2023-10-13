@@ -14,7 +14,7 @@ Files (or Objects) are the elementary entities stored in S3.  You can upload any
 - [Permissions](#permissions)
 - [Details pane](#details-pane)
 - [Synchronize](#synchronize)
-- [Full details Versioning and Metadata and Tags](#Full-details-page-and-Metadata-and-Tags)
+- [Full details Versioning and Metadata and Tags](#Full-details-Versioning-and-Metadata-and-Tags)
 
 ## Navigation
 
