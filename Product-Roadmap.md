@@ -69,7 +69,7 @@
 * [x] Button to initiate synchronization
 * [ ] Additional accessibility requirements and minor UI improvements
 * [x] Simplify the "bucket configuration" process
-* [ ] Address reported bugs
+* [x] Address reported bugs
 * [x] From usability research results - prepare options for "hierarchy" of files (for next release)
 
 ## v0.6.0 - Nested Buckets
