@@ -63,17 +63,19 @@
 * [x] Allow bucket managers to delete buckets from database
 * [x] Implements COMS v0.6.0 level functionality
 
-## v0.5.0 - Synchronization support and usability improvements
+## v0.5.0 - Synchronization and Usability Improvements
 
-* [x] Implements COMS v0.7.0 level functionality 
-* [x] Button to initiate synchronization
-* [ ] Additional accessibility requirements and minor UI improvements
-* [x] Simplify the "bucket configuration" process
-* [x] Address reported bugs
-* [x] From usability research results - prepare options for "hierarchy" of files (for next release)
+* [x] Implements COMS v0.7.0 level functionality
+* [x] Buttons to initiate synchronization
+* [x] Simplify bucket configuration process
+* [x] Additional accessibility requirements and minor UI improvements
+
+From usability research results: prepare options for "hierarchy" of files (for next release)
 
 ## v0.6.0 - Nested Buckets
-* [ ] Tree View implemented
+
+* [ ] Bucket Tree View support
+* [ ] Soft deleted file representation
 * [ ] API endpoint added and integrated to BCBox to allow copy of bucket connection information
 
 ## TBD - Feature ideas only - subject to further feedback
@@ -102,4 +104,3 @@
 * [ ] Use spell check or soundex on tags to avoid duplication
 * [ ] Provide statistics on tags that are in play
 * [ ] Records management connect to ERDMS
-
