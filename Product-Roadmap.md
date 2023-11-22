@@ -74,7 +74,7 @@ From usability research results: prepare options for "hierarchy" of files (for n
 
 ## v0.6.0 - Nested Buckets
 
-* [ ] Bucket Tree View support
+* [x] Bucket Tree View support
 * [ ] Ability to add a folder from MyBuckets
 * [ ] API endpoint added and integrated to BCBox to allow copy of bucket connection information
 
