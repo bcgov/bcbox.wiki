@@ -24,4 +24,4 @@ This page collects the topics of the BCBox User Manual. The intended audience is
   - [Share](Files#share)
   - [Permissions](Files#permissions)
   - [Details pane](Files#details-pane)
-  - [Full details page](Files##Full-details-Versioning-and-Metadata-and-Tags)
+  - [Full details page including Versioning, Metadata and Tagging](Files##Full-details-Versioning-and-Metadata-and-Tags)
