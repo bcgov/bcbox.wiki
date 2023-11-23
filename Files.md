@@ -18,7 +18,7 @@ Files (or Objects) are the elementary entities stored in S3.  You can upload any
 
 ## Navigation
 
-To get to the files in a bucket, click the name of your bucket from My Buckets.  To navigate the page, use the dropdown at the bottom of the list of files to select how many files you want to see on the screen, or the left and right arrows to navigate between pages of files. This is only applicable if many files are being displayed.
+To get to the files in a bucket, click the name of your bucket from My Buckets.  To navigate the page, use the dropdown at the bottom of the list of files to select how many files you want to see on the screen, or the left and right arrows to navigate between pages of files. This is only applicable if many files are being displayed.  You can also expanded nested buckets that may exist if you see a ">" to the left of the bucket name to drill down to and work with a nested bucket.
 
 ## Upload
 
