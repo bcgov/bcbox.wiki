@@ -24,7 +24,7 @@ To get to the files in a bucket, click the name of your bucket from My Buckets. 
 
 To add a new object click on "Upload". A file upload dialog will show up. You can either drag & drop a file from your local system or click on "Choose" to select and upload one or more files. At this point, you have the option of using the pencil icon beside the file in "Pending" status to add metadata and tags to your file before it is uploaded.  Once ready, click on "Start upload". The green status bar will change from "Pending" to "Complete" to confirm the file was successfully saved and now added file should be displayed in the files table.
 
-You can click "Close" to close the file upload dialog. Until you do this, the rest of the Files page is deactivated and greyed-out.
+You can click "Close" to close the file upload dialog. Until you do this, the rest of the Files page is deactivated and greyed-out.  If you are wanting to upload a new version of the same file, see the Versioning section of this Guide.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/files.png)
 
