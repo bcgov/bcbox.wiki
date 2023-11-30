@@ -57,7 +57,7 @@ To delete the users' permissions, click on the x-person icon. Only user-added pe
 
 ## Synchronize bucket
 
-If changes were made to the bucket externally (such as with external tools like GeoDrive, S3 Browser, Cyberduck, etc.), syncing will be required in order to bring those changes over to BCBox.
+If changes were made to the bucket externally (such as with external tools like [GeoDrive] (https://apps.nrs.gov.bc.ca/int/confluence/display/GEODRIVE/Manuals+and+Diagrams), S3 Browser, Cyberduck, etc.), syncing will be required in order to bring those changes over to BCBox.
 
 To do so, click on the sync action button ("circular double arrows" icon), and click "submit sync request". 
 
