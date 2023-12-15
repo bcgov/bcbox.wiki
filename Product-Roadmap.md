@@ -65,18 +65,18 @@
 
 ## v0.5.0 - Synchronization and Usability Improvements
 
-* [x] Implements COMS v0.7.0 level functionality
 * [x] Buttons to initiate synchronization
 * [x] Simplify bucket configuration process
 * [x] Additional accessibility requirements and minor UI improvements
+* [x] Implements COMS v0.7.0 level functionality
 
 From usability research results: prepare options for "hierarchy" of files (for next release)
 
 ## v0.6.0 - Nested Buckets
 
 * [x] Bucket Tree View support
-* [ ] Ability to add a folder from MyBuckets
-* [ ] API endpoint added and integrated to BCBox to allow copy of bucket connection information
+* [x] Create buckets below another bucket on MyBuckets View
+* [x] Improve general usability
 
 ## v0.7.0 - TBD
 
