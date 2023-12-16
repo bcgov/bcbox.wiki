@@ -76,7 +76,7 @@ From usability research results: prepare options for "hierarchy" of files (for n
 
 * [x] Bucket tree view to mirror a folder hierarchy
 * [x] Easier workflow to create nested buckets
-* Various Usability improvements:
+* [x] Various Usability improvements:
   * [x] better warning messages
   * [x] Add multiple users' permissions with fewer clicks
   * [x] CSS inheritance fixes and a better layout on smaller screens
