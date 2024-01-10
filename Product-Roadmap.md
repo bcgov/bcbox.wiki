@@ -81,9 +81,11 @@ From usability research results: prepare options for "hierarchy" of files (for n
   * [x] Add multiple users' permissions with fewer clicks
   * [x] CSS inheritance fixes and a better layout on smaller screens
 
-## v0.7.0 - TBD
+## v0.7.0 - Pagination, Last Sync Date and Magic Invite
 
-* [ ] Soft deleted file representation
+* [ ] Complete COMS Pagination on BCBox
+* [ ] Provide visibility into last synchronization date
+* [ ] Investigate Magic Invite
 
 ## TBD - Feature ideas only - subject to further feedback
 
