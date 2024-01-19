@@ -85,31 +85,15 @@ From usability research results: prepare options for "hierarchy" of files (for n
 
 * [ ] Complete COMS Pagination on BCBox
 * [ ] Provide visibility into last synchronization date
-* [ ] Investigate Magic Invite
+* [ ] Investigate Magic Invite; Investigate process for requesting and granting access to BCBox
 
 ## TBD - Feature ideas only - subject to further feedback
 
-* [ ] TBD Investigate process for requesting and granting access to BCBox
-* [ ] Set specific object version as latest
-* [ ] Manage files as a bundle:
+* [ ] Manage/Share files as a bundle better
+* [ ] Reuse filenames that were previously deleted
 * [ ] Apply permissions to many files at once - multi-file permissions
 * [ ] Work with objects in a group - multi-file tagging
 * [ ] Provide custom metadata template (BCGov standards)
-* [ ] Temporary timed storage
-* [ ] Guarantee categorization of an object on upload
-* [ ] Upload visual indicator to show that upload is in progress for each file
-* [ ] Log any sharing that is happening on an object
-* [ ] Usage/Download statistics on objects
-* [ ] Hard delete
-* [ ] Access to private objects without a BCeID
-* [ ] Apply record management tags on objects
+* [ ] Hard delete; improve deleted file behavior
 * [ ] Add users to a bucket in bulk
-* [ ] Further access control capabilities -  Role-based_Group Permissions
-* [ ] Object lock on files
-* [ ] Get metadata on objects into the BC Data Catalogue
-* [ ] Auditing capabilities on files for bucket admins
-* [ ] Find deleted documents
-* [ ] Highlight recent uploads to the object list of BCBox
-* [ ] Use spell check or soundex on tags to avoid duplication
-* [ ] Provide statistics on tags that are in play
-* [ ] Records management connect to ERDMS
+
