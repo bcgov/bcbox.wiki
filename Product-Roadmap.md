@@ -85,15 +85,19 @@ From usability research results: prepare options for "hierarchy" of files (for n
 
 * [ ] Complete COMS Pagination on BCBox
 * [ ] Provide visibility into last synchronization date
-* [ ] Investigate Magic Invite; Investigate process for requesting and granting access to BCBox
+* [ ] Investigate Magic Invite; Investigate and improve process for requesting and granting access to BCBox
 
 ## TBD - Feature ideas only - subject to further feedback
 
+Higher interest:
 * [ ] Manage/Share files as a bundle better
 * [ ] Reuse filenames that were previously deleted
 * [ ] Apply permissions to many files at once - multi-file permissions
-* [ ] Work with objects in a group - multi-file tagging
-* [ ] Provide custom metadata template (BCGov standards)
-* [ ] Hard delete; improve deleted file behavior
 * [ ] Add users to a bucket in bulk
 
+Unknown interest:
+* [ ] Improve transition behavior
+* [ ] Provide custom metadata template (BCGov standards)
+* [ ] Hard delete; improve deleted file behavior
+* [ ] Work with objects in a group - multi-file tagging
+* [ ] Public user access to File Details
