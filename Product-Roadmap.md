@@ -83,8 +83,8 @@ From usability research results: prepare options for "hierarchy" of files (for n
 
 ## v0.7.0 - Pagination, Last Sync Date and Magic Invite
 
-* [ ] Complete COMS Pagination on BCBox
-* [ ] Provide visibility into last synchronization date
+* [ ] Complete COMS Pagination on BCBox and store refactor
+* [ ] Provide visibility into last synchronization date and last version modified date
 * [ ] Investigate Magic Invite; Investigate and improve process for requesting and granting access to BCBox
 
 ## TBD - Feature ideas only - subject to further feedback
