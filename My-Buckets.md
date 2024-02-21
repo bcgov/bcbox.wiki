@@ -14,7 +14,7 @@ This page outlines the features of My Buckets. Buckets are S3 object storage con
 
 Once logged in, the initial screen will be displayed, which shows the button “My Buckets” on the top navigation bar.
 
-Clicking on "My Buckets" will bring up a page displaying existing buckets and the option to configure a new bucket.
+Clicking on "My Buckets" will bring up a page displaying existing buckets and the option to configure a new bucket.  (Should you encounter an error on this screen, it is a browser issue...simply click the Home tab and then the My Buckets tab to fix it OR use your browser's refresh button)
 
 To navigate the page, use the dropdown at the bottom of the list of buckets to select how many buckets you want to see on the screen, or the left and right arrows to navigate between pages of buckets. This is only applicable if many buckets are being displayed.
 
