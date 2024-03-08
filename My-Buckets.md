@@ -6,6 +6,7 @@ This page outlines the features of My Buckets. Buckets are S3 object storage con
 
 - [Navigation](#navigation)
 - [Configure bucket](#configure-new-bucket)
+- [Configure a folder](#configure-new-folder)
 - [Bucket permissions](#bucket-permissions)
 - [Synchronize bucket](#synchronize-bucket)
 - [Bucket details](#bucket-details)
@@ -34,6 +35,11 @@ To add a new bucket, click on "Connect bucket to BCBox". Once the button has bee
 You can also re-configure an existing bucket by clicking the gear-shaped action button next to an existing bucket, which will open the same dialog.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/configure_bucket.png)
+
+## Configure a folder
+
+Folders are really just another configuration within your existing bucket pointing to a specific sub-folder within your bucket. To add a folder, click on the folder-with-plus-sign icon.  Enter the folder sub-path.  This is the exact name it will be known of in the folder structure in S3.  Enter the same or a different Folder display name.  This name is how you would like it to be displayed within BCBox.
+You can add files to these "folders" in the same way you would add them to a "bucket".
 
 ## Bucket permissions
 
