@@ -5,8 +5,8 @@ This page outlines the features of My Buckets. Buckets are S3 object storage con
 ## Table of Contents
 
 - [Navigation](#navigation)
-- [Configure bucket](#configure-new-bucket)
-- [Configure a folder](#configure-new-folder)
+- [Configure bucket](#configure-bucket)
+- [Configure a folder](#configure-a-folder)
 - [Bucket permissions](#bucket-permissions)
 - [Synchronize bucket](#synchronize-bucket)
 - [Bucket details](#bucket-details)
