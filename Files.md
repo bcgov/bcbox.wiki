@@ -56,7 +56,7 @@ A public toggle is shown on the file list that indicates a file is capable of be
 
 Click the "Share" icon to access a share file dialog. The "Share" icon appears as three dots connected by lines. 
 
-To share to another BCBox user, make sure they have logged into BCBox in advance so they recognized as a valid user. Apply [permissions](#permissions) so they are capable of accessing the file. Then click the "Share" icon and copy the BCBox share link or send the QR code.  Alternatively, choose the Invite tab and generate an invite link that you can send to the user you wish to share with which will take them directly to the File Details page for the object so that they can get right to downloading.  Be aware that each invite link generated can only be used once by one person.  Generate another link if you wish to invite more than one person.
+To share to another BCBox user, make sure they have logged into BCBox in advance so they recognized as a valid user. Apply [permissions](#permissions) so they are capable of accessing the file. Then click the "Share" icon and copy the BCBox share link or send the QR code.   Alternatively, choose the Invite tab and generate an invite link that you can send to the user you wish to share with which will take them directly to the File Details page for the object so that they can get right to downloading.  They will then be granted READ access to the object permanently.  Be aware that each invite link generated can only be used once by one person.  Generate another link if you wish to invite more than one person.
 
 To share to the public, first toggle the file as public as described, then click the "Share" icon and copy the direct public file link or send the QR code.
 
