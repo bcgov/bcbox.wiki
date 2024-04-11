@@ -87,7 +87,7 @@ From usability research results: prepare options for "hierarchy" of files (for n
 * [x] Provide visibility into last synchronization date and last version modified date
 * [x] Implement Magic Invite flow for deferred resource access granting
 
-## v0.8.0 - Invite Links, Pagination and Synchronization Dates
+## v0.8.0 - Invite Links improvements; bulk operations
 
 * [ ] Additional accessibility improvements (tabbing)
 * [ ] Add users to a bucket in bulk
