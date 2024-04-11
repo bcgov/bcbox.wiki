@@ -87,17 +87,25 @@ From usability research results: prepare options for "hierarchy" of files (for n
 * [x] Provide visibility into last synchronization date and last version modified date
 * [x] Implement Magic Invite flow for deferred resource access granting
 
+## v0.8.0 - Invite Links, Pagination and Synchronization Dates
+
+* [ ] Additional accessibility improvements (tabbing)
+* [ ] Add users to a bucket in bulk
+* [ ] Add additional permissions to Magic Invite
+* [ ] Bucket/folder terminology improvements
+* [ ] Improve transition behavior
+* [ ] Emails from Magic Invite
+* [ ] Apply permissions to many files at once - multi-file permissions
+* [ ] Manage/Share files as a bundle better (public) (Public user access to File Details?)
+
 ## TBD - Feature ideas only - subject to further feedback
 
 Higher interest:
-* [ ] Manage/Share files as a bundle better
-* [ ] Reuse filenames that were previously deleted
-* [ ] Apply permissions to many files at once - multi-file permissions
-* [ ] Add users to a bucket in bulk
+
+* [ ] Reuse filenames that were previously deleted - requires dealing with hard delete
+* [ ] Hard delete; improve deleted file behavior?
 
 Unknown interest:
-* [ ] Improve transition behavior
+
 * [ ] Provide custom metadata template (BCGov standards)
-* [ ] Hard delete; improve deleted file behavior
 * [ ] Work with objects in a group - multi-file tagging
-* [ ] Public user access to File Details
