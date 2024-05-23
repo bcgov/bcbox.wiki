@@ -10,10 +10,10 @@ A web-based application for storing and sharing files using [Common Object Manag
   - [Product Roadmap](Product-Roadmap)
 - [User Manual](User-Manual)
   - [Log in or out](Log-in-or-out)
-  - [My Buckets](My-buckets)
+  - [My Folders](My-Folders)
   - [Files](Files)
 - [Regression testing](regression-testing)
-  
+
 
 ### Contacts
 
