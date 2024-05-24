@@ -12,7 +12,7 @@ This page collects the topics of the BCBox User Manual. The intended audience is
   - [Navigation](My-Folders#navigation)
   - [Configure folder](My-Folders#configure-folder)
   - [Configure a subfolder](My-Folders#configure-a-subfolder)
-  - [Bucket permissions](My-Folders#bucket-permissions)
+  - [Folder permissions](My-Folders#folder-permissions)
   - [Synchronize storage location](My-Folders#synchronize-storage-location)
   - [Folder details](My-Folders#folder-details)
 - [Files](Files)

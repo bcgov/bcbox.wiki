@@ -7,7 +7,7 @@ This page outlines the features of My Folders. Folders can either be S3 object s
 - [Navigation](#navigation)
 - [Configure folder](#configure-folder)
 - [Configure a subfolder](#configure-a-subfolder)
-- [Bucket permissions](#bucket-permissions)
+- [Folder permissions](#folder-permissions)
 - [Synchronize storage location](#synchronize-storage-location)
 - [Folder details](#folder-details)
 
@@ -57,7 +57,7 @@ If the added subfolder already contains files, they will not appear until they a
 Subfolder permissions are not inherited from their parent; they are managed separately. This allows you to customize access to different parts of a storage location.
 
 
-## Bucket permissions
+## Folder permissions
 
 The permission model contains 5 discrete permission codes. Each of the codes represents a different set of permissions and actions that are allowed to be performed on the resource, which can be a file or folder. For the most part, the permissions follow general CRUD principles and should be relatively self-explanatory.
 
