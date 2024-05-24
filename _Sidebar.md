@@ -14,7 +14,7 @@
     - [Configure folder](My-Folders#configure-folder)
     - [Configure a subfolder](My-Folders#configure-a-subfolder)
     - [Bucket permissions](My-Folders#bucket-permissions)
-    - [Synchronize bucket](My-Folders#synchronize-bucket)
+    - [Synchronize storage location](My-Folders#synchronize-storage-location)
     - [Folder details](My-Folders#folder-details)
   - [Files](Files)
     - [Navigation](Files#navigation)

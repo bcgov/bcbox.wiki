@@ -8,7 +8,7 @@ This page outlines the features of My Folders. Folders can either be S3 object s
 - [Configure folder](#configure-folder)
 - [Configure a subfolder](#configure-a-subfolder)
 - [Bucket permissions](#bucket-permissions)
-- [Synchronize bucket](#synchronize-bucket)
+- [Synchronize storage location](#synchronize-storage-location)
 - [Folder details](#folder-details)
 
 ## Navigation
@@ -77,17 +77,17 @@ To delete the users' permissions, click on the x-person icon. Only user-added pe
 
 ![](images/folder_permissions.png)
 
-## Synchronize bucket
+## Synchronize storage location
 
-If changes were made to the bucket externally (for example, with external tools like [GeoDrive](https://apps.nrs.gov.bc.ca/int/confluence/display/GEODRIVE/Manuals+and+Diagrams) , S3 Browser, Cyberduck, etc.), syncing will be required in order to bring those changes over to BCBox.
+If changes were made to the storage location externally (for example, with external tools like [GeoDrive](https://apps.nrs.gov.bc.ca/int/confluence/display/GEODRIVE/Manuals+and+Diagrams) , S3 Browser, Cyberduck, etc.), syncing will be required in order to bring those changes over to BCBox.
 
 To do so, click on the sync action button ("circular double arrows" icon), and click "submit sync request".
 
-![HTML Tag: div, CSS Class: alert alert-primary](images/sync-bucket.png)
+![](images/sync-storage-location.png)
 
-When new files and versions in your bucket are synced into BCBox, they will show the date that they were synced as their creation date rather than the actual date they were created in object storage.
+When new files and versions in your storage location are synced into BCBox, they will show the date that they were synced as their creation date rather than the actual date they were created in object storage.
 
-At this time, syncing is not automatic, so you'll have to manually do so every time files are added, updated, or deleted from the bucket outside BCBox.
+At this time, syncing is not automatic, so you'll have to manually do so every time files are added, updated, or deleted from the storage location outside BCBox.
 
 Syncing does not happen right away; how long it takes will depend on various factors such as server load and the number of files updated. Once a sync request is processed, all changes will be visible in BCBox.
 
