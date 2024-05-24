@@ -43,8 +43,12 @@ You can also re-configure an existing folder by clicking the gear-shaped action 
 By default, BCBox does not work with subfolders inside an underlying storage location. They must be first added to BCBox.
 
 To add a subfolder, click on the folder-with-plus-sign icon and fill in the fields:
-* **Folder sub-path** - the path to the subfolder being added (if it is nested inside multiple subfolders, each should be separated by a `/`)
-* **Folder display name** - the name to display inside BCBox (t does not need to match the actual folder name)
+* **Folder sub-path** - the name of the subfolder being added
+* **Folder display name** - the name to display inside BCBox (it does not need to match the actual folder name)
+
+Subfolders cannot be nested further than the current folder. You can add the subfolder `some/folder/` under `some/`, but not `some/folder/deeper`. 
+
+If you want to add a folder that's more deeply nested, you'll either have to create a separate folder for every level (in the above example, a subfolder for `some/folder/` before you can add `/some/folder/deeper` underneath this "middle" subfolder), or add a new storage location source that points directly to `some/folder/deeper`. 
 
 ![](images/add-subfolder.png)
 
