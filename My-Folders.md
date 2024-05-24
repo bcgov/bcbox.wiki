@@ -19,7 +19,7 @@ Clicking on "My Folders" will bring up a page displaying existing folders and th
 
 To navigate the page, use the dropdown at the bottom of the list of buckets to select how many buckets you want to see on the screen, or the left and right arrows to navigate between pages of buckets. This is only applicable if many buckets are being displayed.
 
-![HTML Tag: div, CSS Class: alert alert-primary](images/my_buckets.png)
+![](images/my_folders.png)
 
 ## Configure folder
 
@@ -36,7 +36,7 @@ Need a bucket? Contact [NRIDS Optimization](mailto:NRIDS.Optimize@gov.bc.ca) (Na
 
 You can also re-configure an existing folder by clicking the gear-shaped action button next to an existing bucket, which will open the same dialog.
 
-![HTML Tag: div, CSS Class: alert alert-primary](images/configure_bucket.png)
+![](images/configure_folder.png)
 
 ## Configure a subfolder
 
@@ -45,6 +45,8 @@ By default, BCBox does not work with subfolders inside an underlying storage loc
 To add a subfolder, click on the folder-with-plus-sign icon and fill in the fields:
 * **Folder sub-path** - the path to the subfolder being added (if it is nested inside multiple subfolders, each should be separated by a `/`)
 * **Folder display name** - the name to display inside BCBox (t does not need to match the actual folder name)
+
+![](images/add-subfolder.png)
 
 If the added subfolder already contains files, they will not appear until they are brought into BCBox by [syncing](#synchronize-bucket).
 
@@ -69,7 +71,7 @@ Once the user added check/uncheck the "Read", "Update", "Delete", and/or "Manage
 
 To delete the users' permissions, click on the x-person icon. Only user-added permissions can be deleted. When deleting user-defined permissions, each of the permission will be deleted but not the user itself.
 
-![HTML Tag: div, CSS Class: alert alert-primary](images/bucket_permissions.png)
+![](images/folder_permissions.png)
 
 ## Synchronize bucket
 
@@ -89,6 +91,6 @@ Syncing does not happen right away; how long it takes will depend on various fac
 
 To view folder details, click on the "i"-shaped action button next to an existing folder. The bucket details view provides you with a general properties of the folder – folder name, source storage location id and who manages its access.
 
-![HTML Tag: div, CSS Class: alert alert-primary](images/bucket_details.png)
+![](images/folder_details.png)
 
 
