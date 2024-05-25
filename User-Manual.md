@@ -26,3 +26,7 @@ This page collects the topics of the BCBox User Manual. The intended audience is
   - [Permissions](Files#permissions)
   - [Details pane](Files#details-pane)
   - [Full details page including Versioning, Metadata and Tagging](Files##Full-details-Versioning-and-Metadata-and-Tags)
+- [Sharing Files and Folders](Sharing-Files-and-Folders)
+  - [Direct public file link](Sharing-Files-and-Folders#direct-public-file-link)
+  - [Share link](Sharing-Files-and-Folders#share-link)
+  - [Invite link](Sharing-Files-and-Folders#invite-link)

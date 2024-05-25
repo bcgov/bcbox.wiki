@@ -1,0 +1,57 @@
+There are 3 ways to share a file or folder:
+* [Using a **direct public link** (files only)](#direct-public-file-link)
+* [Assigning user permissions, then using a **share link**](#share-link)
+* [Creating an **invite link**](#invite-link)
+
+For share links and invite links, users must have previously logged in to BCBox at least once before they can be assigned permissions.
+
+## Direct public file link
+
+Only files can be directly shared publicly. Users must have the MANAGE permission on the folder or file to do so.
+
+Publicly sharing a file makes it accessible to anyone on the internet, so use this feature at your own risk.
+
+[Considerations when sharing files publicly](Sharing-to-the-Public)
+
+To do so, click on the "public" switch for the file, confirm that you're making it publicly accessible, then click on the corresponding "share" icon to the right.
+
+![](images/confirm-public.png)
+
+This opens a popup where you can copy a link for sharing, or a QR code that be scanned.
+
+![](images/public_link.png)
+
+The "public" switch can also be found inside the file permissions dialog, which can be accessed through the "people" icon.
+
+![](images/file_permissions.png)
+
+## Share link
+
+Share links are for IDIR or BCeID users that have been assigned permissions to a folder or file.
+
+Before sharing the link, you'll first have to assign permissions for the user you want to add:
+* [Setting up folder permissions](My-Folders#folder-permissions)
+* [Setting up file permissions](Files#permissions)
+
+Once permissions have been set, click on the "share" icon for the corresponding file or folder. This opens a popup that displays a link for sharing and a QR code that can be scanned.
+
+![](images/share_link.png)
+
+Any user that has been assigned permissions to the file or folder can use the link, after logging in to BCBox.
+
+## Invite link
+
+An invite link also restricts access to specific IDIR or BCeID users, but you do not need to configure user-specific permissions ahead of time. Instead, each link is configured with a set of permissions, which are then auto-assigned to a user that clicks on the invite link.
+
+To setup an invite link, click on the "share" icon for the corresponding file or folder, then "invite link" in the popup dialog:
+* **Make invite available for** - how long until the invite link expires.
+* **Access options** - permission to assign to the user receiving the link (see [folder permissions](My-Folders#folder-permissions) or [file permissions](Files#permissions) for details).
+* **Restrict to user's email** - only IDIR/BCeID users with the provided email address can use the link. An invite email is also sent to the provided address.
+
+Click on "Generate invite link" to create the invite link. If "restrict to user's email" is enabled, an email notification containing the link is also sent to the provided email address.
+
+The invite link can then be copied, or scanned as a QR code.
+
+![](images/invite_link.png)
+
+Invite links are single-use; they are no longer valid once they have been used by a user. If you want to invite multiple users, you will need to generate an invite link for each.

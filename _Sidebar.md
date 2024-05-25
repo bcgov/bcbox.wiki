@@ -28,4 +28,8 @@
     - [Details pane](Files#details-pane)
     - [Synchronize](Files#synchronize)
     - [Full details Versioning and Metadata and Tags](Files#Full-details-Versioning-and-Metadata-and-Tags)
+  - [Sharing Files and Folders](Sharing-Files-and-Folders)
+    - [Direct public file link](Sharing-Files-and-Folders#direct-public-file-link)
+    - [Share link](Sharing-Files-and-Folders#share-link)
+    - [Invite link](Sharing-Files-and-Folders#invite-link)
 - [Regression Testing](Regression-Testing)

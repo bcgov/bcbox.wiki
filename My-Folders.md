@@ -77,6 +77,12 @@ To delete the users' permissions, click on the x-person icon. Only user-added pe
 
 ![](images/folder_permissions.png)
 
+## Sharing
+
+Folders can be shared with other users.
+
+[Sharing files and folders](Sharing-Files-and-Folders)
+
 ## Synchronize storage location
 
 If changes were made to the storage location externally (for example, with external tools like [GeoDrive](https://apps.nrs.gov.bc.ca/int/confluence/display/GEODRIVE/Manuals+and+Diagrams) , S3 Browser, Cyberduck, etc.), syncing will be required in order to bring those changes over to BCBox.
