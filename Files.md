@@ -18,7 +18,7 @@ Files (sometimes also referred to as *objects*) are the elementary entities stor
 
 ## Navigation
 
-To get to the files in a bucket, click the name of your bucket from My Buckets.  To navigate the page, use the dropdown at the bottom of the list of files to select how many files you want to see on the screen, or the left and right arrows to navigate between pages of files. This is only applicable if many files are being displayed.  You can also expanded nested buckets that may exist if you see a ">" to the left of the bucket name to drill down to and work with a nested bucket.
+To get to the files in a folder, click the name of your folder from My Files.  To navigate the page, use the dropdown at the bottom of the list of files to select how many files you want to see on the screen, or the left and right arrows to navigate between pages of files. This is only applicable if many files are being displayed.  You can also expanded nested folders that may exist if you see a ">" to the left of the folder name to drill down to and work with a nested folder.
 
 ## Upload
 
@@ -70,7 +70,7 @@ To grant access rights to the file click on the file permissions button (which l
 
 To add an user, click on the "Add user" button, search for an IDIR/BCeID user by typing in the user's email address. Select one from dropbox and click "Add".
 
-Once the user is added, check/uncheck the "Read", "Update", "Delete", and/or "Manage" permissions checkboxes to add or remove bucket permissions to the added user.
+Once the user is added, check/uncheck the "Read", "Update", "Delete", and/or "Manage" permissions checkboxes to add or remove folder permissions to the added user.
 
 To delete the users' permissions, click on the "Remove" icon which appears as a person and X. Only user-added permissions can be deleted. When deleting user-defined permissions, each of the permission will be deleted but not the user itself.
 
@@ -86,13 +86,13 @@ You can close the file details pane by clicking the "X" at the top right.
 
 ## Synchronize
 
-Similar to [syncing a bucket](my-buckets#sync-bucket), individual files can also be synced to BCBox whenever changes are made to them.
+Similar to [syncing a folder](My-Folders#synchronize-storage-location), individual files can also be synced to BCBox whenever changes are made to them.
 
 To do so, click on the sync action button ("circular double arrows" icon), and click "submit sync request".
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/sync-file.png)
 
-At this time, syncing is not automatic, so you'll have to manually do so (either by [syncing the bucket](my-buckets#sync-bucket) it's in, or the file itself as described here) whenever a file is updated outside BCBox. This includes changes to its metadata or tags.
+At this time, syncing is not automatic, so you'll have to manually do so (either by [syncing the folder](My-Folders#synchronize-storage-location) it's in, or the file itself as described here) whenever a file is updated outside BCBox. This includes changes to its metadata or tags.
 
 Syncing does not happen right away; how long it takes will depend on various factors such as server load. Once a sync request is processed, all changes will be visible in BCBox.
 
@@ -103,8 +103,7 @@ To access the file details page, first access the file details pane and click th
 The file details page includes file properties:
 
 - **Name** - The filename, including file extension
-- **Bucket** - The bucket the file is contained within (hyperlink)
-- **Bucket ID** - The unique identifier of the bucket.
+- **Folder** - The folder the file is contained within (hyperlink)
 - **Object ID** - The unique identifier of the file.
 - **Created by** - The person who created the file in BCBox.
 - **Creation date** - The date and time of creation in BCBox.
