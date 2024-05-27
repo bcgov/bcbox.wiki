@@ -20,13 +20,18 @@ Files (sometimes also referred to as *objects*) are the elementary entities stor
 
 To get to the files in a folder, click the name of your folder from My Files.  To navigate the page, use the dropdown at the bottom of the list of files to select how many files you want to see on the screen, or the left and right arrows to navigate between pages of files. This is only applicable if many files are being displayed.  You can also expanded nested folders that may exist if you see a ">" to the left of the folder name to drill down to and work with a nested folder.
 
+![HTML Tag: div, CSS Class: alert alert-primary](images/files.png)
+
 ## Upload
 
-To add a new file click on "Upload". A file upload dialog will show up. You can either drag & drop a file from your local system or click on "Choose" to select and upload one or more files. At this point, you have the option of using the pencil icon beside the file in "Pending" status to add metadata and tags to your file before it is uploaded.  Once ready, click on "Start upload". The green status bar will change from "Pending" to "Complete" to confirm the file was successfully saved and now added file should be displayed in the files table.
+To add a new file to the folder, click on "Upload". This will deactivate and grey out the rest of the Files page. You can either drag and drop new files directly in here, or click on "Choose" to select and upload files.  
 
-You can click "Close" to close the file upload dialog. Until you do this, the rest of the Files page is deactivated and greyed-out.  If you are wanting to upload a new version of the same file, see the Versioning section of this Guide.
+To add metadata and tags to the file, click on the "pencil" icon for the corresponding file.
 
-![HTML Tag: div, CSS Class: alert alert-primary](images/files.png)
+Once you're ready, click "Start upload" to upload all of your files. When the upload is complete, the file status will change from "Pending" to "Complete". 
+
+To close the file upload dialog and return to the rest of the Files page, click on the "close" button. Your newly uploaded files can now be found in the files table.
+
 
 ## Download
 
@@ -40,7 +45,7 @@ For multiple file downloads, try updating your browser settings to allow popups 
 
 To delete an individual file, click the garbage can icon to the right of a file. A dialog box will appear asking you to confirm the action. This icon also appears on the [full details page](#full-details-page).
 
-The "Delete" button at the top of the Files page will delete any files selected by checkboxes on the left. Select any checkboxes along the left of the screen to indicate which files you want to download, or the top checkbox to select all files. Click "Delete". A dialog box will appear asking you to confirm the action.
+To delete multiple files at once, select the corresponding checkboxes along the left of the table, then click "Delete". You can also select all files on the current page by clicking on the checkbox at the very top of the table. You'll be asked to confirm before the files are deleted.
 
 ## Sort
 
