@@ -18,28 +18,32 @@ Files (sometimes also referred to as *objects*) are the elementary entities stor
 
 ## Navigation
 
-To get to the files in a folder, click the name of your folder from My Files.  To navigate the page, use the dropdown at the bottom of the list of files to select how many files you want to see on the screen, or the left and right arrows to navigate between pages of files. This is only applicable if many files are being displayed.  You can also expanded nested folders that may exist if you see a ">" to the left of the folder name to drill down to and work with a nested folder.
+To show all files in a folder, click the name of your folder from My Files.
+
+Files inside the folder are displayed in a table. If there are more files than the table can display on a single page, use the arrow keys at the bottom right to change pages. You can also use the dropdown at the bottom right to change the number of files displayed per page.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/files.png)
 
 ## Upload
 
-To add a new file to the folder, click on "Upload". This will deactivate and grey out the rest of the Files page. You can either drag and drop new files directly in here, or click on "Choose" to select and upload files.  
+To add a new file to the folder, click on "Upload". This will deactivate and grey out the rest of the Files page. You can either drag and drop new files directly in here, or click on "Choose" to select and upload files.
 
 To add metadata and tags to the file, click on the "pencil" icon for the corresponding file.
 
-Once you're ready, click "Start upload" to upload all of your files. When the upload is complete, the file status will change from "Pending" to "Complete". 
+Once you're ready, click "Start upload" to upload all of your files. When the upload is complete, the file status will change from "Pending" to "Complete".
 
 To close the file upload dialog and return to the rest of the Files page, click on the "close" button. Your newly uploaded files can now be found in the files table.
+
+If you want to upload a new version of an existing file, [see here](javascript:alert('TODO')). ==TODO==
 
 
 ## Download
 
 To download an individual file, click the down-arrow icon to the right of a file. This icon also appears on the [full details page](#full-details-page).
 
-The "Download" button at the top of the Files page will download any files selected by checkboxes on the left. Select any checkboxes along the left of the screen to indicate which files you want to download, or the top checkbox to select all files. Click "Download".
+You can download multiple files at once by selecting the corresponding checkbox, then clicking the "Download" button at the top. Selecting the checkbox at the top of the table selects all items on the current page.
 
-For multiple file downloads, try updating your browser settings to allow popups - as a browser will (per user settings) block multiple popup opening due to the redirect unless you allow for the site.
+Each file opens in a new window or tab when downloading multiple files. You may need to change your browser settings to allow popups for the current website; this can usually be done in the in-browser prompt that appears when popups are blocked.
 
 ## Delete
 
@@ -49,12 +53,19 @@ To delete multiple files at once, select the corresponding checkboxes along the 
 
 ## Sort
 
-To sort any column alphabetically, click the up/down icon next to the column name. By default, files are listed alphabetically by name. An up arrow indicates sorting alphabetically. If you click again, a down arrow indicates sorting in reverse alphabetical order. If sorting by date, an up arrow indicates oldest-to-newest, and a down arrow indicates newest-to-oldest.
+To sort any column alphabetically, click the up/down icon next to the column name. By default, files are sorted by name.
+
+Clicking on a column name will sort it by ascending order (A-Z, or oldest to newest), as indicated by an "up" arrow. Clicking on it again will sort it in descending order (Z-A, or newest, to oldest), as indicated by a "down" arrow.
 
 ## Search
 
-Enter a search term in the top right search field. The list will be filtered according to the terms of the search.  You can also search by specific metadata or tag that you have applied to your files by choosing from the dropdown lists in the search bar.  The action icon on the far right of the search bar is a refresh button to ensure you have the most recent set of files visible.
+Searching can be done in the search bar above the files table.
 
+To search by file name, enter a search term and click on the "magnifying glass" icon. Files that do not match the search criteria are filtered out of the table.
+
+You can also filter files based on metadata and tags. To do so, click on the corresponding dropdown and select the checkboxes. You can select multiple checkboxes at a time, if desired.
+
+To reset your last search and display all files again, uncheck all metadata and tags (if any), delete anything from the search bar, and click on the "magnifying glass" icon.
 
 ## File sharing
 
@@ -64,22 +75,28 @@ Files can be shared with other users or the public.
 
 ## Permissions
 
-To grant access rights to the file click on the file permissions button (which looks like the outlines of three people). The file permissions dialog will appear and display two features, "Add user" and a permissions table. You can only add permissions to users that have already logged into BCBox in advance.
+To grant access rights to a file, click on the file permissions button (which looks like the outlines of three people) to open the file permissions dialog.
 
-| PermCode | Permission | Description |
-| --- | --- | --- |
-| `READ` | Read | Grants resource read permission. Ignored when in public mode for only files. |
-| `UPDATE` | Update | Grants resource update permission. Allows user to upload a new version and/or edit metadata/tags for the file. |
-| `DELETE` | Delete | Grants resource deletion permission. Allows user to delete files and versions. |
-| `MANAGE` | Manage | Grants resource permission management. Allows the user to add/remove these permissions to other users.  Allows you to set the public toggle. |
+Before users can be added to a file, they must have previously logged in to BCBox with their IDIR or BCeID account.
 
-To add an user, click on the "Add user" button, search for an IDIR/BCeID user by typing in the user's email address. Select one from dropbox and click "Add".
-
-Once the user is added, check/uncheck the "Read", "Update", "Delete", and/or "Manage" permissions checkboxes to add or remove folder permissions to the added user.
-
-To delete the users' permissions, click on the "Remove" icon which appears as a person and X. Only user-added permissions can be deleted. When deleting user-defined permissions, each of the permission will be deleted but not the user itself.
+File permissions are inherited from the folder it is in; there is no need to assign the same permission if the folder already has it. For instance, if a user already has update permissions on the folder, then they will also have update permissions for the file.
 
 ![](images/file_permissions.png)
+
+| PermCode | Permission | Description                                                                                                                                  |
+| -------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `READ`   | Read       | Grants resource read permission. Ignored when in public mode for only files.                                                                 |
+| `UPDATE` | Update     | Grants resource update permission. Allows user to upload a new version and/or edit metadata/tags for the file.                               |
+| `DELETE` | Delete     | Grants resource deletion permission. Allows user to delete files and versions.                                                               |
+| `MANAGE` | Manage     | Grants resource permission management. Allows the user to add/remove these permissions to other users.  Allows you to set the public toggle. |
+
+To add a user, click on the "Add user" button, select their account type, and type in the user's full email address. Select the corresponding one from the dropdown that appears and click "Add".
+
+![](images/user_search.png)
+
+Once the user is added, you can add or remove permissions by checking or unchecking the corresponding permission checkbox. This will automatically update the permissions.
+
+To remove all permissions for a user, click on the "Remove" icon, which appears as a person and X. Only user-added permissions can be deleted.
 
 ## Details pane
 
