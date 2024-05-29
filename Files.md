@@ -18,6 +18,7 @@ Files (sometimes also referred to as *objects*) are the elementary entities stor
 	- [View all details](#view-all-details)
 	- [Versions](#versions)
 	- [Metadata and tags](#tags)
+
 ## Navigation
 
 To show all files in a folder, click the name of your folder from My Files.
@@ -33,6 +34,8 @@ To add a new file to the folder, click on "Upload". This will deactivate and gre
 To add metadata and tags to the file, click on the "pencil" icon for the corresponding file.
 
 Once you're ready, click "Start upload" to upload all of your files. When the upload is complete, the file status will change from "Pending" to "Complete".
+
+![](images/file_upload.png)
 
 To close the file upload dialog and return to the rest of the Files page, click on the "close" button. Your newly uploaded files can now be found in the files table.
 
@@ -118,6 +121,8 @@ Syncing does not happen right away; how long it takes will depend on various fac
 
 To access file details, click the file details action, which looks like the letter "i" within a circle. This opens a file details pane on the right side of the screen.
 
+![](images/file_details_pane.png)
+
 The file details pane displays some basic properties and metadata. If you want to see more information, click the "View all details" button at the bottom-left of the file details pane.
 
 You can close the file details pane by clicking the "X" at the top right.
@@ -126,8 +131,9 @@ You can close the file details pane by clicking the "X" at the top right.
 
 To view all file details, open the [details pane](#details-pane), then click on "View all details" at the bottom of the pane.
 
-The file details page includes file properties:
+![HTML Tag: div, CSS Class: alert alert-primary](images/file_details.png)
 
+The file details page includes the following file properties:
 - **Name** - The filename, including file extension
 - **Folder** - The folder the file is contained within (hyperlink)
 - **Object ID** - The unique identifier of the file.
@@ -137,13 +143,11 @@ The file details page includes file properties:
 
 It also lists who manages access to the file, as well as the metadata and tags associated with it.
 
-The following actions can be done on the Files page, in addition to this "file details" page:
+The following actions can be done on the Files page, but can also be found here:
 * [Share](#file-sharing)
 * [Download](#download)
 * [Permissions](#permissions)
 * [Delete](#delete)
-
-![HTML Tag: div, CSS Class: alert alert-primary](images/file_details.png)
 
 ### Versions
 
@@ -161,8 +165,12 @@ To upload a new version, click on "Upload new version", and select the file you 
 
 ### Metadata and tags
 
-Metadata and tags can be edited through the corresponding "edit" button. If versioning is enabled, each version can have its own metadata and tags.
+Metadata and tags can be edited through the corresponding "edit" button. This opens a dialog window where you can edit them.
 
-If versioning is enabled, additions or changes to metadata will automatically create a new version of your file after you accept a warning. 
+To add a tag, click on "Add row", then enter a key and value. To remove a tag, click on the red "minus" icon to the right. Existing tags can be directly edited.
+
+![](images/edit_tags.png)
+
+If versioning is enabled, each version can have its own metadata and tags. Also, additions or changes to metadata will automatically create a new version of your file after you accept a warning. 
 
 Changes to tags do not generate a new version.
