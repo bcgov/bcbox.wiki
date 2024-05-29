@@ -10,12 +10,14 @@ Files (sometimes also referred to as *objects*) are the elementary entities stor
 - [Delete](#delete)
 - [Sort](#sort)
 - [Search](#search)
-- [Share and Public toggling](#Share-and-Public-toggling)
+- [File sharing](#file sharing)
 - [Permissions](#permissions)
-- [Details pane](#details-pane)
 - [Synchronize](#synchronize)
-- [Full details Versioning and Metadata and Tags](#Full-details-Versioning-and-Metadata-and-Tags)
-
+- [File details](#file-details)
+	- [Details pane](#details-pane)
+	- [View all details](#view-all-details)
+	- [Versions](#versions)
+	- [Metadata and tags](#tags)
 ## Navigation
 
 To show all files in a folder, click the name of your folder from My Files.
@@ -34,12 +36,12 @@ Once you're ready, click "Start upload" to upload all of your files. When the up
 
 To close the file upload dialog and return to the rest of the Files page, click on the "close" button. Your newly uploaded files can now be found in the files table.
 
-If you want to upload a new version of an existing file, [see here](javascript:alert('TODO')). ==TODO==
+If you want to upload a new version of an existing file, [see here](#uploading-a-new-version). This preserves any links to the file that you may have shared.
 
 
 ## Download
 
-To download an individual file, click the down-arrow icon to the right of a file. This icon also appears on the [full details page](#full-details-page).
+To download an individual file, click the down-arrow icon to the right of a file. This icon also appears on the [full details page](#view-all-details).
 
 You can download multiple files at once by selecting the corresponding checkbox, then clicking the "Download" button at the top. Selecting the checkbox at the top of the table selects all items on the current page.
 
@@ -98,14 +100,6 @@ Once the user is added, you can add or remove permissions by checking or uncheck
 
 To remove all permissions for a user, click on the "Remove" icon, which appears as a person and X. Only user-added permissions can be deleted.
 
-## Details pane
-
-To access file details, click the file details action, which looks like the letter "i" within a circle. This opens a file details pane on the right side of the screen.
-
-The file details pane displays some basic properties and metadata. If you want to see more information, click the "View all details" button at the bottom-left of the file details pane.
-
-You can close the file details pane by clicking the "X" at the top right.
-
 ## Synchronize
 
 Similar to [syncing a folder](My-Folders#synchronize-storage-location), individual files can also be synced to BCBox whenever changes are made to them.
@@ -118,9 +112,19 @@ At this time, syncing is not automatic, so you'll have to manually do so (either
 
 Syncing does not happen right away; how long it takes will depend on various factors such as server load. Once a sync request is processed, all changes will be visible in BCBox.
 
-## Full details Versioning and Metadata and Tags
+## File details
 
-To access the file details page, first access the file details pane and click the "View all details" button at the bottom-left.
+### Details pane
+
+To access file details, click the file details action, which looks like the letter "i" within a circle. This opens a file details pane on the right side of the screen.
+
+The file details pane displays some basic properties and metadata. If you want to see more information, click the "View all details" button at the bottom-left of the file details pane.
+
+You can close the file details pane by clicking the "X" at the top right.
+
+### View all details
+
+To view all file details, open the [details pane](#details-pane), then click on "View all details" at the bottom of the pane.
 
 The file details page includes file properties:
 
@@ -131,17 +135,34 @@ The file details page includes file properties:
 - **Creation date** - The date and time of creation in BCBox.
 - **Updated date** - The date and time the file was last updated in BCBox.
 
-The file details page also includes all permissions information and metadata and tags associated with the file.
+It also lists who manages access to the file, as well as the metadata and tags associated with it.
 
-Five actions can be accessed from the file details page:
-* [Share](#share)
+The following actions can be done on the Files page, in addition to this "file details" page:
+* [Share](#file-sharing)
 * [Download](#download)
 * [Permissions](#permissions)
 * [Delete](#delete)
-* You can also upload a new version of an existing file and manage those versions through this screen.   Use the "Upload new version" button or click on the link of a specific version to act on that version.
-
-Use the "Edit metadata" or "Edit tags" buttons to add or update metadata or tag key/value pairs to categorize your file or one of its versions.  Additions or changes to metadata will automatically create a new version of your file after you accept a warning.  Tags do not generate a new version.
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/file_details.png)
 
+### Versions
 
+BCBox supports file versioning if the underlying storage source has versioning enabled. If you're not sure if this is the case, contact your storage service provider.
+
+To download a version aside from the latest one, click on the corresponding "down arrow" button.
+
+To view the metadata and tags for an individual version, click on a version under the "Versions" table. To delete a version, click on the corresponding red "trash can" button
+
+#### Uploading a new version
+
+Instead of uploading a new file, you can also upload a new version of an existing file on BCBox. This allows you to preserve any links to the file you may have shared, and have an easily viewable file history.
+
+To upload a new version, click on "Upload new version", and select the file you want to upload. Enter any metadata and tags as desired, click "save", and confirm.
+
+### Metadata and tags
+
+Metadata and tags can be edited through the corresponding "edit" button. If versioning is enabled, each version can have its own metadata and tags.
+
+If versioning is enabled, additions or changes to metadata will automatically create a new version of your file after you accept a warning. 
+
+Changes to tags do not generate a new version.
