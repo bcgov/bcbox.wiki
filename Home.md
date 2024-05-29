@@ -10,7 +10,7 @@ A web-based application for storing and sharing files using [Common Object Manag
   - [Product Roadmap](Product-Roadmap)
 - [User Manual](User-Manual)
   - [Log in or out](Log-in-or-out)
-  - [My Folders](My-Folders)
+  - [My Files](My-Files)
   - [Files](Files)
 - [Regression testing](regression-testing)
 
