@@ -1,4 +1,4 @@
-# My Folders
+# My Files
 
 This page outlines the features of My Folders. Folders can either be S3 object storage containers, or subfolders that live within these containers.
 
@@ -46,9 +46,7 @@ To add a subfolder, click on the folder-with-plus-sign icon and fill in the fiel
 * **Folder sub-path** - the name of the subfolder being added
 * **Folder display name** - the name to display inside BCBox (it does not need to match the actual folder name)
 
-Subfolders cannot be nested further than the current folder. You can add the subfolder `some/folder/` under `some/`, but not `some/folder/deeper`. 
-
-If you want to add a folder that's more deeply nested, you'll either have to create a separate folder for every level (in the above example, a subfolder for `some/folder/` before you can add `/some/folder/deeper` underneath this "middle" subfolder), or add a new storage location source that points directly to `some/folder/deeper`. 
+To add a folder that's nested in another, click on the "add folder" button for the parent folder, enter its sub-path, and click "save". For example, if you want to add `some/folder/path`, click on "add subfolder" for `some`, and enter `folder/path` as the sub-path.
 
 ![](images/add-subfolder.png)
 
