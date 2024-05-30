@@ -44,7 +44,7 @@ If you want to upload a new version of an existing file, [see here](#uploading-a
 
 ## Download
 
-To download an individual file, click the down-arrow icon to the right of a file. This icon also appears on the [full details page](#view-all-details).
+To download an individual file, click the down-arrow icon to the right of a file. This icon also appears on the [file details page](#view-all-details).
 
 You can download multiple files at once by selecting the corresponding checkbox, then clicking the "Download" button at the top. Selecting the checkbox at the top of the table selects all items on the current page.
 
@@ -52,7 +52,7 @@ Each file opens in a new window or tab when downloading multiple files. You may 
 
 ## Delete
 
-To delete an individual file, click the garbage can icon to the right of a file. A dialog box will appear asking you to confirm the action. This icon also appears on the [full details page](#full-details-page).
+To delete an individual file, click the garbage can icon to the right of a file. A dialog box will appear asking you to confirm the action. This icon also appears on the [file details page](#view-all-details).
 
 To delete multiple files at once, select the corresponding checkboxes along the left of the table, then click "Delete". You can also select all files on the current page by clicking on the checkbox at the very top of the table. You'll be asked to confirm before the files are deleted.
 
@@ -82,7 +82,8 @@ Files can be shared with other users or the public.
 
 To grant access rights to a file, click on the file permissions button (which looks like the outlines of three people) to open the file permissions dialog.
 
-Before users can be added to a file, they must have previously logged in to BCBox with their IDIR or BCeID account.
+Before users can be added to a file, they must have previously logged in to BCBox with their IDIR or BCeID account. 
+If the person is not found in the system, you also have the option of sending them an [invite](Sharing-Files-and-Folders#invite-link) to the file.
 
 File permissions are inherited from the folder it is in; there is no need to assign the same permission if the folder already has it. For instance, if a user already has update permissions on the folder, then they will also have update permissions for the file.
 
@@ -92,12 +93,12 @@ Toggling the "Public" switch will make the file [publicly viewable](Sharing-File
 
 | PermCode | Permission | Description                                                                                                                                  |
 | -------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| `READ`   | Read       | Grants resource read permission. Ignored when in public mode for only files.                                                                 |
+| `READ`   | Read       | Grants resource read permission. (this permission is ignored when file is set to `public`).                                                                 |
 | `UPDATE` | Update     | Grants resource update permission. Allows user to upload a new version and/or edit metadata/tags for the file.                               |
-| `DELETE` | Delete     | Grants resource deletion permission. Allows user to delete files and versions.                                                               |
+| `DELETE` | Delete     | Grants resource deletion permission. Allows user to delete the file and versions.                                                               |
 | `MANAGE` | Manage     | Grants resource permission management. Allows the user to add/remove these permissions to other users.  Allows you to set the public toggle. |
 
-To add a user, click on the "Add user" button, select their account type, and type in the user's full email address. Select the corresponding one from the dropdown that appears and click "Add".
+To add a user, click on the "Add user" button, select their account type, and type in the user's full email address. Select the corresponding user from the dropdown that appears and click "Add".
 
 ![](images/user_search.png)
 
