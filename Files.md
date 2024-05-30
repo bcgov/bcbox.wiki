@@ -108,13 +108,13 @@ To remove all permissions for a user, click on the "Remove" icon, which appears 
 
 ## Synchronize
 
-Similar to [syncing a folder](My-Folders#synchronize-storage-location), individual files can also be synced to BCBox whenever changes are made to them.
+Similar to [syncing a folder](My-Files#synchronize-storage-location), individual files can also be synced to BCBox whenever changes are made to them.
 
 To do so, click on the sync action button ("circular double arrows" icon), and click "submit sync request".
 
 ![HTML Tag: div, CSS Class: alert alert-primary](images/sync-file.png)
 
-At this time, syncing is not automatic, so you'll have to manually do so (either by [syncing the folder](My-Folders#synchronize-storage-location) it's in, or the file itself as described here) whenever a file is updated outside BCBox. This includes changes to its metadata or tags.
+At this time, syncing is not automatic, so you'll have to manually do so (either by [syncing the folder](My-Files#synchronize-storage-location) it's in, or the file itself as described here) whenever a file is updated outside BCBox. This includes changes to its metadata or tags.
 
 Syncing does not happen right away; how long it takes will depend on various factors such as server load. Once a sync request is processed, all changes will be visible in BCBox.
 
