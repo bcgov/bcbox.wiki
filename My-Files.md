@@ -5,8 +5,8 @@ This page outlines the features of My Folders. Folders can either be S3 object s
 ## Table of Contents
 
 - [Navigation](#navigation)
-- [Configure folder](#add-a-storage-location)
-- [Configure a subfolder](#configure-a-subfolder)
+- [Add a Storage Location](#add-a-storage-location)
+- [Add a subfolder](#configure-a-subfolder)
 - [Folder permissions](#folder-permissions)
 - [Synchronize storage location](#synchronize-storage-location)
 - [Folder details](#folder-details)
