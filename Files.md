@@ -10,14 +10,14 @@ Files (sometimes also referred to as *objects*) are the elementary entities stor
 - [Delete](#delete)
 - [Sort](#sort)
 - [Search](#search)
-- [File sharing](#file sharing)
+- [File sharing](#file-sharing)
 - [Permissions](#permissions)
 - [Synchronize](#synchronize)
 - [File details](#file-details)
 	- [Details pane](#details-pane)
 	- [View all details](#view-all-details)
 	- [Versions](#versions)
-	- [Metadata and tags](#tags)
+	- [Metadata and tags](#metadata-and-tags)
 
 ## Navigation
 
@@ -87,7 +87,7 @@ If the person is not found in the system, you also have the option of sending th
 
 File permissions are inherited from the folder it is in; there is no need to assign the same permission if the folder already has it. For instance, if a user already has update permissions on the folder, then they will also have update permissions for the file.
 
-Toggling the "Public" switch will make the file [publicly viewable](Sharing-Files-and-Folders#share-link).
+Toggling the "Public" switch will make the file [publicly viewable](Sharing-Files-and-Folders#direct-public-file-link).
 
 ![](images/file_permissions.png)
 
