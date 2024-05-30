@@ -5,7 +5,7 @@ This page outlines the features of My Folders. Folders can either be S3 object s
 ## Table of Contents
 
 - [Navigation](#navigation)
-- [Configure folder](#configure-folder)
+- [Configure folder](#add-a-storage-location)
 - [Configure a subfolder](#configure-a-subfolder)
 - [Folder permissions](#folder-permissions)
 - [Synchronize storage location](#synchronize-storage-location)
@@ -13,15 +13,15 @@ This page outlines the features of My Folders. Folders can either be S3 object s
 
 ## Navigation
 
-Once logged in, the initial screen will be displayed, which shows the button “My Folders” on the top navigation bar.
+Once logged in, the initial screen will be displayed, which shows the button “My Files” on the top navigation bar.
 
-Clicking on "My Folders" will bring up a page displaying existing folders and the option to configure a new folder.  (Should you encounter an error on this screen, it is a browser issue...simply click the Home tab and then the My Buckets tab to fix it OR use your browser's refresh button)
+Clicking on "My Files" will bring up a page displaying existing folders and the option to 'Add a new storage location'.
 
-To navigate the page, use the dropdown at the bottom of the list of buckets to select how many buckets you want to see on the screen, or the left and right arrows to navigate between pages of buckets. This is only applicable if many buckets are being displayed.
+To navigate the page, use the dropdown at the bottom of the list of folders to select how many folders you want to see in the list, or the left and right arrows to navigate between pages of the list. This is only applicable if many folders are being displayed.
 
 ![](images/my_folders.png)
 
-## Configure folder
+## Add a Storage Location
 
 To setup a new storage location source (also known as a "bucket" in S3), click on "Add a new storage location service". Once the button has been clicked, the dialog will be displayed, requiring you to fill in the bucket configuration information. 
 
@@ -32,7 +32,7 @@ Need a bucket? Contact [NRIDS Optimization](mailto:NRIDS.Optimize@gov.bc.ca) (Na
 - **Endpoint (mandatory)** - the URL of the object storage server.
 - **Access key identifier / User account (mandatory)** - user/account identifier or username.
 - **Secret access key (mandatory)** - a password used to access the bucket.
-- **Bucket sub-path (optional)** - an optional path prefix within a bucket (the path will be created if it doesn't already exist).
+- **Path (optional)** - an optional path prefix within a bucket (the path will be created if it doesn't already exist).
 
 You can also re-configure an existing folder by clicking the gear-shaped action button next to an existing bucket, which will open the same dialog.
 
@@ -40,19 +40,17 @@ You can also re-configure an existing folder by clicking the gear-shaped action 
 
 ## Configure a subfolder
 
-By default, BCBox does not work with subfolders inside an underlying storage location. They must be first added to BCBox.
+If you want to work with a folder structure, each subfolder needs to be manually added in BCBox.
 
 To add a subfolder, click on the folder-with-plus-sign icon and fill in the fields:
-* **Folder sub-path** - the name of the subfolder being added
-* **Folder display name** - the name to display inside BCBox (it does not need to match the actual folder name)
-
-To add a folder that's nested in another, click on the "add folder" button for the parent folder, enter its sub-path, and click "save". For example, if you want to add `some/folder/path`, click on "add subfolder" for `some`, and enter `folder/path` as the sub-path.
+* **Path** - the relative path to the folder you want to create (or 'map' if already existing in your object storage bucket)
+* **Folder display name** - the name to display in BCBox (it does not need to match the actual folder name)
 
 ![](images/add-subfolder.png)
 
-If the added subfolder already contains files, they will not appear until they are brought into BCBox by [syncing](#synchronize-storage-location).
+If you are mapping a folder that already contains files in your object storage, they will not appear until they are [synced](#synchronize-storage-location).
 
-Subfolder permissions are not inherited from their parent; they are managed separately. This allows you to customize access to different parts of a storage location.
+Folder permissions are not inherited from their parent; they are managed separately. This allows you to customize access to different parts of a storage location.
 
 
 ## Folder permissions
@@ -67,7 +65,7 @@ The permission model contains 5 discrete permission codes. Each of the codes rep
 | `DELETE` | Delete     | Grants resource deletion permission. Allows user to delete files and versions.                                                            |
 | `MANAGE` | Manage     | Grants resource permission management. Allows the user to add/remove these permissions to other users.                                    |
 
-The Bucket Permissions dialog (found by clicking the "people" action icon) allows the bucket administrator to manage bucket permissions - add or remove additional users/viewers to the bucket. To add an user click on the "Add user" button, search for an IDIR/BCeID user by typing in the user's email address. Select one from dropbox and click "Add".
+The Folder Permissions dialog (found by clicking the "people" action icon) allows a user to manage permissions for other users - add or remove additional users/viewers to the folder. To add an user, click on the "Add user" button, search for an IDIR/BCeID user by typing in the user's email address. Select one from dropbox and click "Add".
 
 Once the user added check/uncheck the "Read", "Update", "Delete", and/or "Manage" permissions checkboxes to add or remove bucket permissions to the added user.
 
@@ -77,7 +75,7 @@ To delete the users' permissions, click on the x-person icon. Only user-added pe
 
 ## Sharing
 
-Folders can be shared with other users.
+Folders (and individual files) can also be 'shared'.
 
 [Sharing files and folders](Sharing-Files-and-Folders)
 
