@@ -45,7 +45,7 @@ An invite link also restricts access to specific IDIR or BCeID users, but you do
 
 To setup an invite link, click on the "share" icon for the corresponding file or folder, then "invite link" in the popup dialog:
 * **Make invite available for** - how long until the invite link expires.
-* **Access options** - permission to assign to the user receiving the link (see [folder permissions](My-Folders#folder-permissions) or [file permissions](Files#permissions) for details).
+* **Access options** - permission to assign to the user receiving the link (see [folder permissions](My-Files#folder-permissions) or [file permissions](Files#permissions) for details).
 * **Restrict to user's email**
   * If enabled, invite links will only be valid for users signing in to BCBox with an IDIR/BCeID account linked to the specified email address. The invite link will also be emailed to that user.
   * If this option is not enabled, the invite link will be displayed below the form and can be given to any user but they are also required to sign-in to BCBox.
