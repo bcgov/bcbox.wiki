@@ -8,7 +8,7 @@ For share links and invite links, users must have previously logged in to BCBox 
 ## Direct public file link
 
 Files marked as `public` in BCBox can be shared using a direct URL to the file.
-To do so, click on the "public" switch for the file, confirm that you're making it publicly accessible, then click on the corresponding "share" icon to the right. The MANAGE permission is required to make a file `public`.
+To do so, click on the "public" switch for the file, confirm that you're making it publicly accessible. (Note: the MANAGE permission is required to make a file `public`.)
 
 Publicly sharing a file makes it accessible to anyone on the internet, so use this feature at your own risk.
 The url will not change, making this is a good option for links published on a website.
@@ -16,7 +16,7 @@ The url will not change, making this is a good option for links published on a w
 
 ![](images/confirm-public.png)
 
-This opens a popup where you can copy a link for sharing, or a QR code that be scanned.
+Next, click on the corresponding "share" icon to the right. This opens a popup where you can copy a link for sharing, or a QR code that be scanned.
 
 ![](images/public_link.png)
 
