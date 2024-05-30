@@ -6,7 +6,7 @@ This page outlines the features of My Folders. Folders can either be S3 object s
 
 - [Navigation](#navigation)
 - [Add a Storage Location](#add-a-storage-location)
-- [Add a subfolder](#configure-a-subfolder)
+- [Add a subfolder](#add-a-subfolder)
 - [Folder permissions](#folder-permissions)
 - [Synchronize storage location](#synchronize-storage-location)
 - [Folder details](#folder-details)
@@ -38,7 +38,7 @@ You can also re-configure an existing folder by clicking the gear-shaped action 
 
 ![](images/configure_folder.png)
 
-## Configure a subfolder
+## Add a subfolder
 
 If you want to work with a folder structure, each subfolder needs to be manually added in BCBox.
 
