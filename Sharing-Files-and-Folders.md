@@ -48,10 +48,10 @@ To setup an invite link, click on the "share" icon for the corresponding file or
 * **Access options** - permission to assign to the user receiving the link (see [folder permissions](My-Folders#folder-permissions) or [file permissions](Files#permissions) for details).
 * **Restrict to user's email** - only IDIR/BCeID users with the provided email address can use the link. An invite email is also sent to the provided address.
 
-Click on "Generate invite link" to create the invite link. If "restrict to user's email" is enabled, an email notification containing the link is also sent to the provided email address.
+Click on "Generate invite link" to create the invite link. If "restrict to user's email" is enabled, an email notification containing the link is also sent to the provided email address. IDIR and BCeID users that do not have the same registered email will not be able to use the link.
 
 The invite link can then be copied, or scanned as a QR code.
 
-![](images/invite_link.png)
-
 Invite links are single-use; they are no longer valid once they have been used by a user. If you want to invite multiple users, you will need to generate an invite link for each.
+
+![](images/invite_link.png)

@@ -1,6 +1,8 @@
 # User Manual
 
-This page collects the topics of the BCBox User Manual. The intended audience is for any BCBox user using credentials to access and use the BCBox interface, or for anyone interested in learning more about how BCBox works.
+This page collects the topics of the BCBox User Manual. 
+
+The intended audience is for any BCBox user using credentials to access and use the BCBox interface, or for anyone interested in learning more about how BCBox works.
 
 ## Table of Contents
 
@@ -34,3 +36,4 @@ This page collects the topics of the BCBox User Manual. The intended audience is
   - [Direct public file link](Sharing-Files-and-Folders#direct-public-file-link)
   - [Share link](Sharing-Files-and-Folders#share-link)
   - [Invite link](Sharing-Files-and-Folders#invite-link)
+- [Regression Testing](Regression-Testing)

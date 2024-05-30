@@ -86,6 +86,8 @@ Before users can be added to a file, they must have previously logged in to BCBo
 
 File permissions are inherited from the folder it is in; there is no need to assign the same permission if the folder already has it. For instance, if a user already has update permissions on the folder, then they will also have update permissions for the file.
 
+Toggling the "Public" switch will make the file [publicly viewable](Sharing-Files-and-Folders#share-link).
+
 ![](images/file_permissions.png)
 
 | PermCode | Permission | Description                                                                                                                                  |

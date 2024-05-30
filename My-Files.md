@@ -50,7 +50,7 @@ To add a folder that's nested in another, click on the "add folder" button for t
 
 ![](images/add-subfolder.png)
 
-If the added subfolder already contains files, they will not appear until they are brought into BCBox by [syncing](#synchronize-bucket).
+If the added subfolder already contains files, they will not appear until they are brought into BCBox by [syncing](#synchronize-storage-location).
 
 Subfolder permissions are not inherited from their parent; they are managed separately. This allows you to customize access to different parts of a storage location.
 
@@ -83,7 +83,7 @@ Folders can be shared with other users.
 
 ## Synchronize storage location
 
-If changes were made to the storage location externally (for example, with external tools like [GeoDrive](https://apps.nrs.gov.bc.ca/int/confluence/display/GEODRIVE/Manuals+and+Diagrams) , S3 Browser, Cyberduck, etc.), syncing will be required in order to bring those changes over to BCBox.
+If changes were made to the storage location externally (for example, with external tools like [GeoDrive](https://apps.nrs.gov.bc.ca/int/confluence/display/GEODRIVE/Manuals+and+Diagrams), S3 Browser, Cyberduck, etc.), syncing will be required in order to bring those changes over to BCBox.
 
 To do so, click on the sync action button ("circular double arrows" icon), and click "submit sync request".
 
