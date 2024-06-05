@@ -91,12 +91,12 @@ Toggling the "Public" switch will make the file [publicly viewable](Sharing-File
 
 ![](images/file_permissions.png)
 
-| PermCode | Permission | Description                                                                                                                                  |
-| -------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| `READ`   | Read       | Grants resource read permission. (this permission is ignored when file is set to `public`).                                                                 |
-| `UPDATE` | Update     | Grants resource update permission. Allows user to upload a new version and/or edit metadata/tags for the file.                               |
-| `DELETE` | Delete     | Grants resource deletion permission. Allows user to delete the file and versions.                                                               |
-| `MANAGE` | Manage     | Grants resource permission management. Allows the user to add/remove these permissions to other users.  Allows you to set the public toggle. |
+| Permission | Description                                                                                                                                  |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Read       | Allows the user to download the file, read its metadata/tags and see it in search results. (this permission is ignored when file is set to `public`).                                                                 |
+| Update     | Allows user to upload a new version and/or edit metadata/tags for the file.                               |
+| Delete     | Allows user to delete the file and versions.                                                               |
+| Manage     | Grants resource permission management. Allows the user to add/remove these permissions to other users.  Allows you to set the public toggle. |
 
 To add a user, click on the "Add user" button, select their account type, and type in the user's full email address. Select the corresponding user from the dropdown that appears and click "Add".
 
