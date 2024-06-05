@@ -91,7 +91,7 @@ Toggling the "Public" switch will make the file [publicly viewable](Sharing-File
 
 ![](images/file_permissions.png)
 
-<a name="file-permissions" />
+<a name="file-permissions" ></a>
 | Permission | Description                                                                                                                                  |
 | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
 | Read       | Allows the user to download the file, read its metadata/tags and see it in search results. (this permission is ignored when file is set to `public`).                                                                 |
