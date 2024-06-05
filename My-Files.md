@@ -57,13 +57,13 @@ Folder permissions are not inherited from their parent; they are managed separat
 
 The permission model contains 5 discrete permission codes. Each of the codes represents a different set of permissions and actions that are allowed to be performed on the resource, which can be a file or folder. For the most part, the permissions follow general CRUD principles and should be relatively self-explanatory.
 
-| PermCode | Permission | Description                                                                                                                               |
-| -------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| `CREATE` | Upload     | Allows user to upload files into this folder                                         |
-| `READ`   | Read       | Allows user to read all files contained in this folder.                                                                   |
-| `UPDATE` | Update     | Allows user to upload a new version and/or edit metadata/tags for all files in this folder. |
-| `DELETE` | Delete     | Allows user to delete all files and versions in this folder.                                                            |
-| `MANAGE` | Manage     | Allows the user to add/remove these permissions for other users.                                    |
+| Permission | Description                                                                                                                               |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Upload     | Allows user to upload files into this folder                                         |
+| Read       | Allows user to read all files contained in this folder.                                                                   |
+| Update     | Allows user to upload a new version and/or edit metadata/tags for all files in this folder. |
+| Delete     | Allows user to delete all files and versions in this folder.                                                            |
+| Manage     | Allows the user to add/remove these permissions for other users.                                    |
 
 The Folder Permissions dialog (found by clicking the "people" action icon) allows a user to manage permissions for other users - add or remove additional users/viewers to the folder. To add an user, click on the "Add user" button, search for an IDIR/BCeID user by typing in the user's email address. Select one from dropbox and click "Add".
 
