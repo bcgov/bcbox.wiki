@@ -59,11 +59,11 @@ The permission model contains 5 discrete permission codes. Each of the codes rep
 
 | PermCode | Permission | Description                                                                                                                               |
 | -------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| `UPLOAD` | Create     | Grants resource creation permission. Normally only the owner will have this permission assigned.                                          |
-| `READ`   | Read       | Grants resource read permission. Ignored when in public mode for files.                                                                   |
-| `UPDATE` | Update     | Grants resource update permission. Allows user to upload a new version and/or edit metadata/tags for the file, or to edit bucket details. |
-| `DELETE` | Delete     | Grants resource deletion permission. Allows user to delete files and versions.                                                            |
-| `MANAGE` | Manage     | Grants resource permission management. Allows the user to add/remove these permissions to other users.                                    |
+| `CREATE` | Upload     | Allows user to upload files into this folder                                         |
+| `READ`   | Read       | Allows user to read all files contained in this folder.                                                                   |
+| `UPDATE` | Update     | Allows user to upload a new version and/or edit metadata/tags for all files in this folder. |
+| `DELETE` | Delete     | Allows user to delete all files and versions in this folder.                                                            |
+| `MANAGE` | Manage     | Allows the user to add/remove these permissions for other users.                                    |
 
 The Folder Permissions dialog (found by clicking the "people" action icon) allows a user to manage permissions for other users - add or remove additional users/viewers to the folder. To add an user, click on the "Add user" button, search for an IDIR/BCeID user by typing in the user's email address. Select one from dropbox and click "Add".
 
