@@ -89,21 +89,30 @@ From usability research results: prepare options for "hierarchy" of files (for n
 
 ## v0.8.0 - Invite Links improvements; bulk operations
 
-* [ ] Additional accessibility improvements (tabbing)
-* [ ] Add users to a bucket in bulk
-* [ ] Add additional permissions to Magic Invite
-* [ ] Bucket/folder terminology improvements
-* [ ] Improve transition behavior
-* [ ] Emails from Magic Invite
-* [ ] Apply permissions to many files at once - multi-file permissions
-* [ ] Manage/Share files as a bundle better (public) (Public user access to File Details?)
+* [x] Additional accessibility improvements (tabbing)
+* [x] Add users to a bucket in bulk
+* [x] Add additional permissions to Magic Invite
+* [x] Bucket/folder terminology improvements
+* [ ] ~~Improve transition behavior~~
+* [x] Emails from Magic Invite
+* [ ] ~~Apply permissions to many files at once - multi-file permissions~~
+* [ ] ~~Manage/Share files as a bundle better (public) (Public user access to File Details?)~~
+
+## v0.9.0 - Recycle Bin and delete/restore features
+
+* [x] Global recycle bin (where object-storage versioning is supported)
+* [x] Ability to restore previous versions using new `copyVersion` COMS endpoint
+* [x] Ability to hard-delete files
+* [x] Reuse filenames that were previously deleted
+* [x] Modal style improvements
 
 ## TBD - Feature ideas only - subject to further feedback
 
 Higher interest:
 
-* [ ] Reuse filenames that were previously deleted - requires dealing with hard delete
-* [ ] Hard delete; improve deleted file behavior?
+* [ ] Auto-syncing behaviour to populate existing files and folders
+* [ ] Folder permission inheritace
+* [ ] Uploading folders
 
 Unknown interest:
 
