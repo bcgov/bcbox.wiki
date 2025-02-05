@@ -97,9 +97,6 @@ From usability research results: prepare options for "hierarchy" of files (for n
 * [x] Emails from Magic Invite
 * [ ] ~~Apply permissions to many files at once - multi-file permissions~~
 * [ ] ~~Manage/Share files as a bundle better (public) (Public user access to File Details?)~~
-
-## v0.9.0 - Recycle Bin and delete/restore features
-
 * [x] Global recycle bin (where object-storage versioning is supported)
 * [x] Ability to restore previous versions using new `copyVersion` COMS endpoint
 * [x] Ability to hard-delete files
