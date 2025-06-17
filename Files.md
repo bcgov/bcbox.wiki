@@ -82,7 +82,7 @@ Files can be shared with other users or the public.
 
 To grant access rights to a file, click on the file permissions button (which looks like the outlines of three people) to open the file permissions dialog.
 
-Before users can be added to a file, they must have previously logged in to BCBox with their IDIR or BCeID account. 
+Before users can be added to a file, they must have previously logged in to BCBox.
 If the person is not found in the system, you also have the option of sending them an [invite](Sharing-Files-and-Folders#invite-link) to the file.
 
 File permissions are inherited from the folder it is in; there is no need to assign the same permission if the folder already has it. For instance, if a user already has update permissions on the folder, then they will also have update permissions for the file.
@@ -175,6 +175,6 @@ To add a tag, click on "Add row", then enter a key and value. To remove a tag, c
 
 ![](images/edit_tags.png)
 
-If versioning is enabled, each version can have its own metadata and tags. Also, additions or changes to metadata will automatically create a new version of your file after you accept a warning. 
+If versioning is enabled, each version can have its own metadata and tags. Also, additions or changes to metadata will automatically create a new version of your file after you accept a warning.
 
 Changes to tags do not generate a new version.

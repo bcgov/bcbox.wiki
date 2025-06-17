@@ -15,7 +15,7 @@ This page outlines the features of My Folders. Folders can either be S3 object s
 
 Once logged in, the initial screen will be displayed, which shows the button “My Files” on the top navigation bar.
 
-Clicking on "My Files" will bring up a page displaying existing folders and the option to 'Add a new storage location'.
+Clicking on "My Files" will bring up a page displaying existing folders and the option to 'Connect Storage' (for elevated users).
 
 To navigate the page, use the dropdown at the bottom of the list of folders to select how many folders you want to see in the list, or the left and right arrows to navigate between pages of the list. This is only applicable if many folders are being displayed.
 
@@ -23,7 +23,7 @@ To navigate the page, use the dropdown at the bottom of the list of folders to s
 
 ## Add a Storage Location
 
-To setup a new storage location source (also known as a "bucket" in S3), click on "Add a new storage location service". Once the button has been clicked, the dialog will be displayed, requiring you to fill in the bucket configuration information. 
+To setup a new storage location source (also known as a "bucket" in S3), click on "Connect Storage". Once the button has been clicked, the dialog will be displayed, requiring you to fill in the bucket configuration information.
 
 Need a bucket? Contact [NRIDS Optimization](mailto:NRIDS.Optimize@gov.bc.ca) (Natural Resource ministries) or your ministry's service desk.
 
@@ -36,11 +36,13 @@ Need a bucket? Contact [NRIDS Optimization](mailto:NRIDS.Optimize@gov.bc.ca) (Na
 
 You can also re-configure an existing folder by clicking the gear-shaped action button next to an existing bucket, which will open the same dialog.
 
+After connecting the bucket, a sync process is triggered after which, and existing sub-folders and files should be visible.
+
 ![](images/configure_folder.png)
 
 ## Add a subfolder
 
-If you want to work with a folder structure, each subfolder needs to be manually added in BCBox.
+If you want to work with a folder structure, additional subfolders can be manually added in BCBox.
 
 To add a subfolder, click on the folder-with-plus-sign icon and fill in the fields:
 * **Path** - the relative path to the folder you want to create (or 'map' if already existing in your object storage bucket)
@@ -48,10 +50,9 @@ To add a subfolder, click on the folder-with-plus-sign icon and fill in the fiel
 
 ![](images/add-subfolder.png)
 
-If you are mapping a folder that already contains files in your object storage, they will not appear until they are [synced](#synchronize-storage-location).
+If you are mapping a folder that already contains files in your object storage, they may not appear until they are [synced](#synchronize-storage-location).
 
 Folder permissions are not inherited from their parent; they are managed separately. This allows you to customize access to different parts of a storage location.
-
 
 ## Folder permissions
 
@@ -65,7 +66,7 @@ The permission model contains 5 discrete permission codes. Each of the codes rep
 | Delete     | Allows user to delete all files and versions in this folder.                                                            |
 | Manage     | Allows the user to add/remove these permissions for other users.                                    |
 
-The Folder Permissions dialog (found by clicking the "people" action icon) allows a user to manage permissions for other users - add or remove additional users/viewers to the folder. To add an user, click on the "Add user" button, search for an IDIR/BCeID user by typing in the user's email address. Select one from dropbox and click "Add".
+The Folder Permissions dialog (found by clicking the "people" action icon) allows a user to manage permissions for other users - add or remove additional users/viewers to the folder. To add an user, click on the "Add user" button. Non-elevated users (for example: users who authenticate using BCeID or BC Services Card) must be searched using a full email address. Select a matching result from dropbox and click "Add".
 
 Once the user added check/uncheck the "Read", "Update", "Delete", and/or "Manage" permissions checkboxes to add or remove bucket permissions to the added user.
 

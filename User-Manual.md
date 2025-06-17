@@ -1,15 +1,11 @@
 # User Manual
 
-This page collects the topics of the BCBox User Manual. 
+This page collects the topics of the BCBox User Manual.
 
-The intended audience is for any BCBox user using credentials to access and use the BCBox interface, or for anyone interested in learning more about how BCBox works.
+> **Note:** This manual is a work in progress. Features and instructions are subject to change.
 
 ## Table of Contents
 
-- [Log in or out](Log-in-or-out)
-  - [Home](Log-in-or-out#home)
-  - [Log in](Log-in-or-out#log-in)
-  - [Log out](Log-in-or-out#log-out)
 - [My Files](My-Files)
   - [Navigation](My-Files#navigation)
   - [Configure folder](My-Files#configure-folder)
