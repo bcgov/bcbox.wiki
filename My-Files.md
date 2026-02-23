@@ -1,7 +1,3 @@
-# My Files
-
-This page outlines the features of My Folders. Folders can either be S3 object storage containers, or subfolders that live within these containers.
-
 ## Table of Contents
 
 - [Navigation](#navigation)
@@ -36,7 +32,7 @@ Need a bucket? Contact [NRIDS Optimization](mailto:NRIDS.Optimize@gov.bc.ca) (Na
 
 You can also re-configure an existing folder by clicking the gear-shaped action button next to an existing bucket, which will open the same dialog.
 
-After connecting the bucket, a sync process is triggered after which, and existing sub-folders and files should be visible.
+After connecting the bucket, a sync process is triggered after which, and existing sub-folders and files should be visible. > [Learn more about storage syncronisation.](#synchronize-storage-location)
 
 ![](images/configure_folder.png)
 
@@ -51,8 +47,6 @@ To add a subfolder, click on the folder-with-plus-sign icon and fill in the fiel
 ![](images/add-subfolder.png)
 
 If you are mapping a folder that already contains files in your object storage, they may not appear until they are [synced](#synchronize-storage-location).
-
-Folder permissions are not inherited from their parent; they are managed separately. This allows you to customize access to different parts of a storage location.
 
 ## Folder permissions
 
@@ -72,6 +66,14 @@ Once the user added check/uncheck the "Read", "Update", "Delete", and/or "Manage
 
 To delete the users' permissions, click on the x-person icon. Only user-added permissions can be deleted. When deleting user-defined permissions, each of the permission will be deleted but not the user itself.
 
+> [!NOTE]
+> ### Permission Inheritance
+>
+> Changes to folder permission (by un/checking the checkboxes) will 'cascade' and be applied to all files and sub-folders. However, You can go into the permissions settings for sub-folders and uncheck a sub-folder to create an exception to that line of inheritance.
+> Individual files will always inherit any permissions granted on their parent folder.
+>
+> In contrast to the behaviour described above, changes to the **Public** status of a folder will *always* cascade and cannot be overridden for sub-folders or files.
+
 ![](images/folder_permissions.png)
 
 ## Sharing
@@ -82,17 +84,17 @@ Folders (and individual files) can also be 'shared'.
 
 ## Synchronize storage location
 
-If changes were made to the storage location externally (for example, with external tools like [GeoDrive](https://apps.nrs.gov.bc.ca/int/confluence/display/GEODRIVE/Manuals+and+Diagrams), S3 Browser, Cyberduck, etc.), syncing will be required in order to bring those changes over to BCBox.
+If changes were made to the storage location externally (for example, with external tools like [GeoDrive](https://apps.nrs.gov.bc.ca/int/confluence/display/GEODRIVE/Manuals+and+Diagrams), S3 Browser, Cyberduck, etc.), syncing will be required in order to report those changes in the BCBox interface.
 
-To do so, click on the sync action button ("circular double arrows" icon), and click "submit sync request".
+* Syncing is processed as a background 'queued' process. Completion time will depend on the number of files and server load.
+* **Auto-Sync**: Navigating into a folder in BCBox will **automatically** trigger a sync of files directly inside that folder and not sub-folders. This will only be triggered if the folder was last synced more than **24 hours** ago.
+* **Full Manual Sync**: The user can also manually start a *full sync* of **all subfolders and files** below that folder, by clicking the 'Sync' button in the folder view or settings dialog. A full manual sync is avaliable after **30 minutes** the since last sync was requested. 
+* When the user first configures their storage location in BCBox a *full sync* will be autmatically triggered.
+* Syncing a large number of subfolders and files will slow down the shared sync queue and should be done sparingly.
+* Currently, When new files and versions in your storage location are synced into BCBox, they will show the date that they were synced as their creation date rather than the actual date they were created in object storage.
+
 
 ![](images/sync-storage-location.png)
-
-When new files and versions in your storage location are synced into BCBox, they will show the date that they were synced as their creation date rather than the actual date they were created in object storage.
-
-At this time, syncing is not automatic, so you'll have to manually do so every time files are added, updated, or deleted from the storage location outside BCBox.
-
-Syncing does not happen right away; how long it takes will depend on various factors such as server load and the number of files updated. Once a sync request is processed, all changes will be visible in BCBox.
 
 ## Folder details
 

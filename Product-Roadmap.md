@@ -1,10 +1,14 @@
 # Product Roadmap
 
-## v0.9.0 - release date TBD
+## v1.0.0 - Improved Permissions management, better storage syncronisation, BCSC authentication
 
-* [x] Auto-syncing behaviour to populate existing files and folders
-* [x] Folder permission inheritace
+* [x] Public Folders feature
 * [x] BC Services Card login
+* [x] Folder permission inheritace
+* [x] Recursive permission management and sync actions
+* [x] Auto-syncing behaviour to populate existing files and folders
+* [x] Updated user-interface components 
+* [x] Security scanning CI/CD integration
 
 ## v0.8.0 - Invite Links improvements; Recycle Bin, bulk operations
 

@@ -1,7 +1,3 @@
-# User Manual
-
-This page collects the topics of the BCBox User Manual.
-
 > **Note:** This manual is a work in progress. Features and instructions are subject to change.
 
 ## Table of Contents

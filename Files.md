@@ -56,6 +56,10 @@ To delete an individual file, click the garbage can icon to the right of a file.
 
 To delete multiple files at once, select the corresponding checkboxes along the left of the table, then click "Delete". You can also select all files on the current page by clicking on the checkbox at the very top of the table. You'll be asked to confirm before the files are deleted.
 
+If your object storage service has *versioning* enabled, deleting a file will move it to the 'Recycle Bin' where it can be recovered. 
+
+Deleting a folder is a 'recursive' action (applies to all subfolders and files). Deleting a folder will only remove it from BCBox and does not take any action on the actual files in the object storage. This folder will re-appear in BCBox after a later sync, unless you delete the individual files. 
+
 ## Sort
 
 To sort any column alphabetically, click the up/down icon next to the column name. By default, files are sorted by name.
@@ -86,6 +90,7 @@ Before users can be added to a file, they must have previously logged in to BCBo
 If the person is not found in the system, you also have the option of sending them an [invite](Sharing-Files-and-Folders#invite-link) to the file.
 
 File permissions are inherited from the folder it is in; there is no need to assign the same permission if the folder already has it. For instance, if a user already has update permissions on the folder, then they will also have update permissions for the file.
+Permissions inherited from a parent folder will appear as read-only checkboxes.
 
 Toggling the "Public" switch will make the file [publicly viewable](Sharing-Files-and-Folders#direct-public-file-link).
 
@@ -109,15 +114,7 @@ To remove all permissions for a user, click on the "Remove" icon, which appears 
 
 ## Synchronize
 
-Similar to [syncing a folder](My-Files#synchronize-storage-location), individual files can also be synced to BCBox whenever changes are made to them.
-
-To do so, click on the sync action button ("circular double arrows" icon), and click "submit sync request".
-
-![HTML Tag: div, CSS Class: alert alert-primary](images/sync-file.png)
-
-At this time, syncing is not automatic, so you'll have to manually do so (either by [syncing the folder](My-Files#synchronize-storage-location) it's in, or the file itself as described here) whenever a file is updated outside BCBox. This includes changes to its metadata or tags.
-
-Syncing does not happen right away; how long it takes will depend on various factors such as server load. Once a sync request is processed, all changes will be visible in BCBox.
+When you visit the [File details page[(#view-all-details)] for an individual file in BCBox, a request for up-to-date versions, metadata and tags is sent to the object storage server. Syncing a single file will typically be complete in a few seconds but may be queued depending on shared server load. For more information about keeping folders in sync, see: [syncing storage](My-Files#synchronize-storage-location). 
 
 ## File details
 
