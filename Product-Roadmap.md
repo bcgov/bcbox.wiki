@@ -1,10 +1,8 @@
-# Product Roadmap
-
 ## v1.0.0 - Public Folders; Storage Synchronization; BCSC authentication
 
 * [x] Public Folders feature
 * [x] BC Services Card login
-* [x] Folder permission inheritace
+* [x] Folder permission inheritance
 * [x] Recursive permission management and sync actions
 * [x] Auto-syncing behaviour to populate existing files and folders
 * [x] Updated user-interface components 
