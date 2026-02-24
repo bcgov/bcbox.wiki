@@ -16,7 +16,7 @@
 * [x] Add users to a bucket in bulk
 * [x] Add additional permissions to Magic Invite
 * [x] Bucket/folder terminology improvements
-* [ ] ~~Improve transition behavior~~
+* [ ] ~~Improve transition behaviour~~
 * [x] Emails from Magic Invite
 * [ ] ~~Apply permissions to many files at once - multi-file permissions~~
 * [ ] ~~Manage/Share files as a bundle better (public) (Public user access to File Details?)~~
@@ -95,12 +95,12 @@ From usability research results: prepare options for "hierarchy" of files (for n
 
 * [x] OIDC Authentication support
   * [x] IDIR and (nominal) Basic BCeID authentication support
-* [x] Basic Bucket lifecycle support
+* [x] Basic Bucket life cycle support
   * [x] Permission and user management
   * [x] List buckets
   * [x] Add any S3 compatible bucket
   * [x] Edit/configure buckets
-* [x] Basic Object lifecycle support
+* [x] Basic Object life cycle support
   * [x] Permission and user management
   * [x] List objects
   * [x] Multi-object upload support
