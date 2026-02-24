@@ -1,6 +1,6 @@
 # Product Roadmap
 
-## v1.0.0 - Improved Permissions management, better storage syncronisation, BCSC authentication
+## v1.0.0 - Public Folders; Storage Synchronization; BCSC authentication
 
 * [x] Public Folders feature
 * [x] BC Services Card login
