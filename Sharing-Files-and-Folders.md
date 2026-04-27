@@ -1,44 +1,58 @@
-There are different ways to share files in BCBox:
-* Using a [**Public download link**](#public-download-link) to access a single public file only
-* Making an entire folder **public** and using a [**Public folder share**](#public-folder-share) 
+There are different ways to share files and folders in BCBox:
+* Using a [**Public File Download Link**](#public-file-download-link)
+* [**Making a folder public**](#make-a-folder-public)
+* Making a folder [**viewable for all IDIR users**](#make-a-folder-viewable-for-all-idir-users)
 * Creating an expiring, single-use [**Invite**](#invite-link)
 * Assigning user permissions, then using a [**Share link**](#share-link)
 
-## Public Download link
+## Public File Download link
 
-Files marked as `public` in BCBox can be shared using a direct URL to the file.
-To do so, click on the "public" switch for the file and confirm that you're making it publicly accessible. (Note: the MANAGE permission is required to make a file `public`.)
+> [!NOTE]
+> For more details on how to make a file public, [please see this page](File-and-Folder-Permissions.md#toggling-public-permissions).
 
-Publicly sharing a file makes it accessible to anyone on the internet, so use this feature at your own risk.
-The url will not change, making this is a good option for links published on a website. 
-By default, the link will download the latest version of the file. If your storage server has versioning enabled, you can also target specific versions by appending a `?versionId=<coms version ID>` parameter to the URL.
-[Considerations when sharing files publicly](Sharing-to-the-Public)
+Public files in BCBox can be shared using a direct URL, which will stay the same as long as the file is not deleted. This makes it a good option for links published on a website. 
 
-![](images/confirm-public.png)
-
-Next, click on the corresponding "share" icon to the right. This opens a popup where you can copy a link for sharing, or a QR code that be scanned.
+To get a **public file download link**, click on the corresponding "share" icon to the right. This opens a popup where you can copy a link for sharing, or a QR code that can be scanned.
 
 ![](images/public_link.png)
 
-The "public" switch can also be found inside the file permissions dialog, which can be accessed through the "people" icon.
+> [!TIP]
+> By default, a direct public link will download the latest version of the file.
+> 
+> If you are using COMS, and have versioning enabled on the object storage bucket, you can also specify a specific version by appending `?versionId=<COMS version ID>` to the URL.
 
-![](images/file_permissions.png)
+## Make a folder public
 
-
-## Public Folder Share
+> [!NOTE]
+> For more details on how to make a folder public, [please see this page](File-and-Folder-Permissions.md#toggling-public-permissions).
 
 If an entire folder is set as 'public', the 'Public share link' will allow people to a simplified list of all the files in that folder without needing to log-in to BCBox.
 
-> [!NOTE]
-> ### Public Folders
-> * Setting a folder as 'public' will make all the contained subfolders and files publicly available to anyone on the internet.
-> * Exceptions to this 'public' status cannot be overriden for subfolders or files in BCBox (or the COMS api)
-> * After a periodic sync with the storage server, the 'public' flag shown in BCBox will accurtely account for [S3 Bucket Policies and ACL's](https://docs.aws.amazon.com/AmazonS3/latest/userguide/example-bucket-policies.html) applied using external tools such as S3 Browser, CyberDuck.
-
-[Considerations when sharing files publicly](Sharing-to-the-Public)
-
 ![](images/public-folder.png)
 
+> [!IMPORTANT]
+> Making a folder public means all of its subfolders and files are publicly available to anyone on the internet.
+> 
+> If a folder is public, none of its subfolders or files can be private.
+
+To get a **public folder link**, click on the "share" icon. This opens a popup where you can copy a link for sharing, or a QR code that can be scanned.
+
+> [!WARNING]
+> [Please consider the following](Sharing-to-the-Public) before sharing files with the public.
+
+## Make a folder viewable for all IDIR users
+
+> [!NOTE]
+> For more details on how to make a folder accessible to all IDIR users, [please see this page](File-and-Folder-Permissions.md#toggling-idir-permissions).
+
+If an entire folder is set to "IDIR Users", it can be viewed by any IDIR user with a link to that folder.
+
+![](images/idir-folder.png)
+
+> [!IMPORTANT]
+> Just like public folders, if a folder is marked as "IDIR Users", then all of its subfolders and files are also accessible to all IDIR users.
+
+To get a **folder link**, click on the "share" icon. This opens a popup where you can copy a link for sharing, or a QR code that can be scanned.
 
 ## Invite link
 
@@ -65,15 +79,13 @@ Invite links are single-use; they are no longer valid once they have been used b
 
 ## Share link
 
-Share links are for users that have already been assigned permissions to a folder or file.
+A **share link** takes users to the folder's BCBox page, or to the [File Details page](Files#view-all-details) if it's a file.
 
-Before sharing the link, you'll first have to assign permissions for the user you want to add:
-* [Setting up folder permissions](My-Files#folder-permissions)
-* [Setting up file permissions](Files#permissions)
+> [!NOTE]
+> Only users with permissions on the file or folder will be able to use a share link.
+> 
+> [Adding and removing user permissions](file-and-folder-permissions#adding-and-removing-user-permissions)
 
-Once permissions have been set, click on the "share" icon for the corresponding file or folder. This opens a popup that displays a link for sharing and a QR code that can be scanned.
+To get a share link, click on the "share" icon for the corresponding file or folder. This opens a popup that displays a link for sharing and a QR code that can be scanned.
 
 ![](images/share_link.png)
-
-Any user that has been assigned permissions to the file or folder can use the link, after logging in to BCBox.
-They will be taken to the [BCBox File Details page](Files#view-all-details)

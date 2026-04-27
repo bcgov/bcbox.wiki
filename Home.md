@@ -12,6 +12,7 @@ A web-based application for storing and sharing files using [Common Object Manag
   - [My Files](My-Files)
   - [Files](Files)
   - [Sharing Files and Folders](Sharing-Files-and-Folders)
+  - [File and Folder Permissions](file-and-folder-permissions)
 - [Regression testing](regression-testing)
 
 

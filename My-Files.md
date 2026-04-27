@@ -50,31 +50,7 @@ If you are mapping a folder that already contains files in your object storage, 
 
 ## Folder permissions
 
-The permission model contains 5 discrete permission codes. Each of the codes represents a different set of permissions and actions that are allowed to be performed on the folder. For the most part, the permissions follow general CRUD principles and should be relatively self-explanatory.
-
-| Permission | Description                                                                                                                               |
-| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| Upload     | Allows user to upload files into this folder                                         |
-| Read       | Allows user to read all files contained in this folder.                                                                   |
-| Update     | Allows user to upload a new version and/or edit metadata/tags for all files in this folder. |
-| Delete     | Allows user to delete all files and versions in this folder.                                                            |
-| Manage     | Allows the user to add/remove these permissions for other users.                                    |
-
-The Folder Permissions dialog (found by clicking the "people" action icon) allows a user to manage permissions for other users - add or remove additional users/viewers to the folder. To add an user, click on the "Add user" button. Non-elevated users (for example: users who authenticate using BCeID or BC Services Card) must be searched using a full email address. Select a matching result from dropbox and click "Add".
-
-Once the user added check/uncheck the "Read", "Update", "Delete", and/or "Manage" permissions checkboxes to add or remove bucket permissions to the added user.
-
-To delete the users' permissions, click on the x-person icon. Only user-added permissions can be deleted. When deleting user-defined permissions, each of the permission will be deleted but not the user itself.
-
-> [!NOTE]
-> ### Permission Inheritance
->
-> Changes to folder permission (by un/checking the checkboxes) will 'cascade' and be applied to all files and sub-folders. However, You can go into the permissions settings for sub-folders and uncheck a sub-folder to create an exception to that line of inheritance.
-> Individual files will always inherit any permissions granted on their parent folder.
->
-> In contrast to the behaviour described above, changes to the **Public** status of a folder will *always* cascade and cannot be overridden for sub-folders or files.
-
-![](images/folder_permissions.png)
+[File and Folder Permissions](file-and-folder-permissions)
 
 ## Sharing
 
@@ -92,7 +68,6 @@ If changes were made to the storage location externally (for example, with exter
 * When the user first configures their storage location in BCBox a *full sync* will be autmatically triggered.
 * Syncing a large number of subfolders and files will slow down the shared sync queue and should be done sparingly.
 * Currently, When new files and versions in your storage location are synced into BCBox, they will show the date that they were synced as their creation date rather than the actual date they were created in object storage.
-
 
 ![](images/sync-storage-location.png)
 

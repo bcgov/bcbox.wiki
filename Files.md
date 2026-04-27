@@ -78,43 +78,19 @@ To reset your last search and display all files again, uncheck all metadata and 
 
 ## File sharing
 
-Files can be shared with other users or the public.
+Files can be shared with other users, the public, or all IDIR users.
 
 [Sharing files and folders](Sharing-Files-and-Folders)
 
 ## Permissions
 
-To grant access rights to a file, click on the file permissions button (which looks like the outlines of three people) to open the file permissions dialog.
-
-Before users can be added to a file, they must have previously logged in to BCBox.
-If the person is not found in the system, you also have the option of sending them an [invite](Sharing-Files-and-Folders#invite-link) to the file.
-
-File permissions are inherited from the folder it is in; there is no need to assign the same permission if the folder already has it. For instance, if a user already has update permissions on the folder, then they will also have update permissions for the file.
-Permissions inherited from a parent folder will appear as read-only checkboxes.
-
-Toggling the "Public" switch will make the file [publicly viewable](Sharing-Files-and-Folders#direct-public-file-link).
-
-![](images/file_permissions.png)
-
-<a name="file-permissions" ></a>
-| Permission | Description                                                                                                                                  |
-| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Read       | Allows the user to download the file, read its metadata/tags and see it in search results. (this permission is ignored when file is set to `public`).                                                                 |
-| Update     | Allows user to upload a new version and/or edit metadata/tags for the file.                               |
-| Delete     | Allows user to delete the file and versions.                                                               |
-| Manage     | Grants resource permission management. Allows the user to add/remove these permissions to other users.  Allows you to set the public toggle. |
-
-To add a user, click on the "Add user" button, select their account type, and type in the user's full email address. Select the corresponding user from the dropdown that appears and click "Add".
-
-![](images/user_search.png)
-
-Once the user is added, you can add or remove permissions by checking or unchecking the corresponding permission checkbox. This will automatically update the permissions.
-
-To remove all permissions for a user, click on the "Remove" icon, which appears as a person and X. Only user-added permissions can be deleted.
+[File and Folder Permissions](file-and-folder-permissions)
 
 ## Synchronize
 
-When you visit the [File details page[(#view-all-details)] for an individual file in BCBox, a request for up-to-date versions, metadata and tags is sent to the object storage server. Syncing a single file will typically be complete in a few seconds but may be queued depending on shared server load. For more information about keeping folders in sync, see: [syncing storage](My-Files#synchronize-storage-location). 
+When you visit the [File details page](#view-all-details) for an individual file in BCBox, a request for up-to-date versions, metadata and tags is sent to the object storage server. Syncing a single file will typically be complete in a few seconds but may be queued depending on shared server load. 
+
+For more information about keeping folders in sync, see: [syncing storage](My-Files#synchronize-storage-location). 
 
 ## File details
 
