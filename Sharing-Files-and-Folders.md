@@ -8,7 +8,7 @@ There are different ways to share files and folders in BCBox:
 ## Public File Download link
 
 > [!NOTE]
-> For more details on how to make a file public, [please see this page](File-and-Folder-Permissions.md#toggling-public-permissions).
+> For more details on how to make a file public, [please see this page](file-and-folder-permissions#toggling-public-permissions).
 
 Public files in BCBox can be shared using a direct URL, which will stay the same as long as the file is not deleted. This makes it a good option for links published on a website. 
 
@@ -24,7 +24,7 @@ To get a **public file download link**, click on the corresponding "share" icon 
 ## Make a folder public
 
 > [!NOTE]
-> For more details on how to make a folder public, [please see this page](File-and-Folder-Permissions.md#toggling-public-permissions).
+> For more details on how to make a folder public, [please see this page](file-and-folder-permissions#toggling-public-permissions).
 
 If an entire folder is set as 'public', the 'Public share link' will allow people to a simplified list of all the files in that folder without needing to log-in to BCBox.
 
@@ -43,7 +43,7 @@ To get a **public folder link**, click on the "share" icon. This opens a popup w
 ## Make a folder viewable for all IDIR users
 
 > [!NOTE]
-> For more details on how to make a folder accessible to all IDIR users, [please see this page](File-and-Folder-Permissions.md#toggling-idir-permissions).
+> For more details on how to make a folder accessible to all IDIR users, [please see this page](file-and-folder-permissions#toggling-idir-permissions).
 
 If an entire folder is set to "IDIR Users", it can be viewed by any IDIR user with a link to that folder.
 
