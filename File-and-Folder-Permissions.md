@@ -5,8 +5,7 @@ There are 3 types of permissions that apply to files and folders in BCBox:
 * [Public permission](#public-permission)
 * [IDIR user permission](#idir-user-permission)
 
-> [!TIP]
-> These can all be managed in the "File Permissions" or "Folder Permissions" dialog (found by clicking the "people" action icon for the corresponding file or folder).
+These can be managed in the "File Permissions" or "Folder Permissions" dialog (found by clicking the "people" action icon for the corresponding file or folder).
 
 ### User-specific permissions
 
@@ -20,21 +19,16 @@ A user can be assigned the following permissions on files and folders:
 | Delete     | Allows user to delete the file or any of its versions. If this is a folder permission, then this is allowed for all files in the folder.                        |
 | Manage     | Allows the user to add or remove any permissions for other users. It also allows the user to change public and IDIR permissions.                                |
 
-> [!NOTE]
-> The **upload** permission only applies to folders and not files.
+The **upload** permission only applies to folders and not files.
 
 ### Public permission
 
 Files and folders can be made public, which allows anyone on the internet to access it without logging in.
 
+Uploading a file to a public folder will also make it public.
+
 > [!IMPORTANT]
 > If a folder is public, then none of its subfolders or files can be private.
-
-> [!NOTE]
-> ### Existing S3 bucket policies
-> During a sync request, any existing [S3 bucket policies and ACLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/example-bucket-policies.html) that make a file or folder public will be detected and brought into BCBox.
-> 
-> This only applies if you have used external tools to manage the underlying object storage bucket, such as S3 Browser or Cyberduck.
 
 > [!WARNING]
 > [Please consider the following](Sharing-to-the-Public) before sharing files with the public.
@@ -42,7 +36,7 @@ Files and folders can be made public, which allows anyone on the internet to acc
 
 ### IDIR user permission
 
-Files and folders can be made accessible to anyone with an IDIR account, as long as they have a link to the file or folder.
+Files and folders can be viewed by anyone with an IDIR account, as long as they have a link to the file or folder.
 
 > [!IMPORTANT]
 > Just like public folders, if a folder has the "IDIR Users" permission, then all of its subfolders and files are accessible to all IDIR users.
@@ -55,8 +49,7 @@ Permissions can be managed in the "File Permissions" or "Folder Permissions" dia
 
 Files inherit permissions from the folder they are in, so you do not need to assign the same folder permissions to the file. For instance, if a user has update permissions on the folder, then they also have update permissions on the file. 
 
-> [!TIP]
-> Permissions inherited from a parent folder appear as read-only checkboxes.
+For files, if the permission is inherited from a parent folder, it will appear as a greyed-out checkbox.
 
 ### Adding and removing user permissions
 
@@ -92,6 +85,7 @@ To make a folder public, click on the "public" switch for the file and confirm t
 
 ![](images/confirm-public.png)
 
+
 ### Toggling IDIR permissions
 
-To make a folder accessible to IDIR users, click on the "IDIR users" switch, then "confirm"
+To make a folder accessible to IDIR users, click on the "IDIR users" switch, then "confirm".

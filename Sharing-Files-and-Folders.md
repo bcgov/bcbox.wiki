@@ -26,16 +26,13 @@ To get a **public file download link**, click on the corresponding "share" icon 
 > [!NOTE]
 > For more details on how to make a folder public, [please see this page](file-and-folder-permissions#toggling-public-permissions).
 
-If an entire folder is set as 'public', the 'Public share link' will allow people to a simplified list of all the files in that folder without needing to log-in to BCBox.
+Public folders have a **public folder link** that will show a simplified list of all its files without logging in.
+
+Making a folder public also makes all of its subfolders and files publicly available to anyone on the internet. 
 
 ![](images/public-folder.png)
 
-> [!IMPORTANT]
-> Making a folder public means all of its subfolders and files are publicly available to anyone on the internet.
-> 
-> If a folder is public, none of its subfolders or files can be private.
-
-To get a **public folder link**, click on the "share" icon. This opens a popup where you can copy a link for sharing, or a QR code that can be scanned.
+To get a public folder link, click on the "share" icon. This opens a popup where you can copy a link for sharing, or a QR code that can be scanned.
 
 > [!WARNING]
 > [Please consider the following](Sharing-to-the-Public) before sharing files with the public.
@@ -47,10 +44,11 @@ To get a **public folder link**, click on the "share" icon. This opens a popup w
 
 If an entire folder is set to "IDIR Users", it can be viewed by any IDIR user with a link to that folder.
 
-![](images/idir-folder.png)
+(Making a folder public also makes all of its subfolders and files publicly available to anyone on the internet. )
 
-> [!IMPORTANT]
-> Just like public folders, if a folder is marked as "IDIR Users", then all of its subfolders and files are also accessible to all IDIR users.
+If a folder is accessible to all IDIR users, then all of its subfolders and files are also accessible to all IDIR users.
+
+![](images/idir-folder.png)
 
 To get a **folder link**, click on the "share" icon. This opens a popup where you can copy a link for sharing, or a QR code that can be scanned.
 

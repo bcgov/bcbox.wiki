@@ -60,14 +60,23 @@ Folders (and individual files) can also be 'shared'.
 
 ## Synchronize storage location
 
-If changes were made to the storage location externally (for example, with external tools like [GeoDrive](https://apps.nrs.gov.bc.ca/int/confluence/display/GEODRIVE/Manuals+and+Diagrams), S3 Browser, Cyberduck, etc.), syncing will be required in order to report those changes in the BCBox interface.
+If changes were made to the storage location externally (for example, with external tools like [GeoDrive](https://apps.nrs.gov.bc.ca/int/confluence/display/GEODRIVE/Manuals+and+Diagrams), S3 Browser, Cyberduck, etc.), syncing will be required in order to bring those changes into BCBox.
 
-* Syncing is processed as a background 'queued' process. Completion time will depend on the number of files and server load.
-* **Auto-Sync**: Navigating into a folder in BCBox will **automatically** trigger a sync of files directly inside that folder and not sub-folders. This will only be triggered if the folder was last synced more than **24 hours** ago.
-* **Full Manual Sync**: The user can also manually start a *full sync* of **all subfolders and files** below that folder, by clicking the 'Sync' button in the folder view or settings dialog. A full manual sync is avaliable after **30 minutes** the since last sync was requested. 
-* When the user first configures their storage location in BCBox a *full sync* will be autmatically triggered.
-* Syncing a large number of subfolders and files will slow down the shared sync queue and should be done sparingly.
-* Currently, When new files and versions in your storage location are synced into BCBox, they will show the date that they were synced as their creation date rather than the actual date they were created in object storage.
+If a file or folder has any existing [S3 bucket policies and ACLs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/example-bucket-policies.html), they will also be brought into BCBox.
+
+Syncing is processed in a background 'queue' shared across all users. Completion time will depend on the number of files and server load.
+
+Syncing can be triggered in the following ways:
+* **Auto-Sync**: 
+	* Navigating into a folder in BCBox will **automatically** trigger a sync of files directly inside that folder, but not its subfolders. This will only be triggered if the folder was last synced more than **24 hours** ago.
+* **Full Manual Sync**: 
+	* The user can also manually start a *full sync* of **all subfolders and files** below that folder, by clicking the 'Sync' button in the folder view or settings dialog. A full manual sync is available **30 minutes** after the last sync was requested. 
+* **Connecting a new storage location:** 
+	* When the user first configures their storage location in BCBox, a *full sync* will be automatically triggered.
+
+Syncing a folder with many subfolders and files will slow down the sync queue for everyone, and should be done sparingly.
+
+Currently, when new files and versions in your storage location are synced into BCBox, they will show the date that they were synced as their creation date rather than the actual date they were created in object storage.
 
 ![](images/sync-storage-location.png)
 
