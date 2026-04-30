@@ -30,4 +30,5 @@
   - [Make a folder viewable for all IDIR users](Sharing-Files-and-Folders#make-a-folder-viewable-for-all-idir-users)
   - [Invite link](Sharing-Files-and-Folders#invite-link)
   - [Share link](Sharing-Files-and-Folders#share-link)
+- [File and Folder Permissions](file-and-folder-permissions)
 - [Regression Testing](Regression-Testing)
