@@ -54,7 +54,13 @@ To get a **folder link**, click on the "share" icon. This opens a popup where yo
 
 ## Invite link
 
-An invite link restricts access to specific users, but you do not need to configure user-specific permissions ahead of time. Instead, each link is configured with a set of permissions, which are then auto-assigned to a user that clicks on the invite link.
+Instead of adding user permissions after they have logged in to BCBox at least once, you can also send an **invite link** by email.
+
+An invite link is restricted to the email address you specify, and can be configured with the permissions you want to assign to the user. They can also be set to expire within a specific length of time.
+
+Invite links can only be used once.
+
+Once the user clicks on the invite link, they'll be redirected to BCBox. The permissions are assigned once they login to BCBox.
 
 To setup an invite link, click on the "share" icon for the corresponding file or folder, then "invite link" in the popup dialog:
 * **Make invite available for** - how long until the invite link expires.
@@ -63,11 +69,7 @@ To setup an invite link, click on the "share" icon for the corresponding file or
   * If enabled, invite links will only be valid for users signing in to BCBox with an account linked to the specified email address. The invite link will also be emailed to that user.
   * If this option is not enabled, the invite link will be displayed below the form and can be given to any user but they are also required to sign-in to BCBox.
 
-Click on "Generate invite link" to create the invite link.
-If "restrict to user's email" is enabled, an email notification containing the link is emailed to the provided email address. Users that do not have the same registered email will not be able to use the link.
-
-The invite link can then be copied, or scanned as a QR code.
-Invite links are single-use; they are no longer valid once they have been used by a user. 
+Click on "Generate invite link" to create the invite link. The invite link can then be copied, or scanned as a QR code.
 
 > [!NOTE]
 > ### Bulk add/remove
