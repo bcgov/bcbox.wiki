@@ -1,3 +1,14 @@
+## Table of Contents
+
+* [Permission types](#permission-types)
+	* [User-specific permissions](#user-specific-permissions)
+	* [Public permission](#public-permission)
+	* [IDIR user permission](#idir-user-permission)
+* [Adding and removing permissions](#adding-and-removing-permissions)
+	* [Adding and removing user permissions](#adding-and-removing-user-permissions)
+	* [Toggling public permissions](#toggling-public-permissions)
+	* [Toggling IDIR permissions](#toggling-idir-permissions)
+
 ## Permission types
 
 There are 3 types of permissions that apply to files and folders in BCBox:
