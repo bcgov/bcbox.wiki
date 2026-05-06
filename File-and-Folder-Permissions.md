@@ -96,7 +96,7 @@ You can also use the "bulk add/remove" feature to add or remove the same set of 
 
 To use this feature, click on the "Bulk add/remove" tab, next to the "Manage permissions" tab.
 
-![](bulk_add_remove.png)
+![](images/bulk_add_remove.png)
 
 You can change the following settings:
 * **Add or remove permissions**
@@ -125,4 +125,4 @@ To make a folder public, click on the "public" switch for the file and confirm t
 
 To make a folder accessible to IDIR users, click on the "IDIR users" switch, then "confirm".
 
-![](confirm-idir.png)
+![](images/confirm-idir.png)
