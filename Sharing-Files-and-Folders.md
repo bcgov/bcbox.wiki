@@ -54,7 +54,7 @@ To get a **folder link**, click on the "share" icon. This opens a popup where yo
 
 ## Invite link
 
-Instead of adding user permissions after they have logged in to BCBox at least once, you can also send an **invite link** by email.
+Instead of adding user permissions after they have logged in to BCBox at least once, you can also send an email **invite**.
 
 An invite link is restricted to the email address you specify, and can be configured with the permissions you want to assign to the user. They can also be set to expire within a specific length of time.
 
@@ -62,20 +62,26 @@ Invite links can only be used once.
 
 Once the user clicks on the invite link, they'll be redirected to BCBox. The permissions are assigned once they login to BCBox.
 
-To setup an invite link, click on the "share" icon for the corresponding file or folder, then "invite link" in the popup dialog:
-* **Make invite available for** - how long until the invite link expires.
-* **Access options** - permission to assign to the user receiving the link (see [folder permissions](My-Files#folder-permissions) or [file permissions](Files#permissions) for details).
-* **Restrict to user's email**
-  * If enabled, invite links will only be valid for users signing in to BCBox with an account linked to the specified email address. The invite link will also be emailed to that user.
-  * If this option is not enabled, the invite link will be displayed below the form and can be given to any user but they are also required to sign-in to BCBox.
-
-Click on "Generate invite link" to create the invite link. The invite link can then be copied, or scanned as a QR code.
-
-> [!NOTE]
-> ### Bulk add/remove
-> If you want to invite multiple users, you should explore the 'Bulk add/remove' feature in the Permissions settings for a file or folder which includes the option of sending an email invite.
+To setup an invite link, click on the "share" icon for the file or folder, then "file invite" or "folder invite" in the popup.
 
 ![](images/invite_link.png)
+
+You can change the following settings:
+* **Make invite available for**
+	* How long the email invite is valid for, before it expires
+* **Access options**
+	* What [permissions](File-and-Folder-Permissions#user-specific-permissions) to add or remove
+* **Send to**
+	* **Single:** if you are sending an invite to a single user
+	* **Multiple:** if you are sending an invite to 2 or more users
+* **Email:**
+	* Email address of the user(s) you are inviting
+	* If inviting multiple users, emails must be separated by commas (`,`), semicolons (`;`), or line breaks
+* **If a person you are inviting is already using BCBox**
+	* If the user has previously logged into BCBox, they will receive an email with a link to the folder or file
+	* If this option is not selected, they will not receive a notification email, but they can still access the folder or file from the "My Files" page on BCBox
+
+Once you have configured the settings, click "Send invite link" to send the email invite.
 
 ## Share link
 
