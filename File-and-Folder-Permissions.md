@@ -6,7 +6,7 @@
   * [IDIR user permission](#idir-user-permission)
 * [Adding and removing permissions](#adding-and-removing-permissions)
   * [Adding and removing user permissions](#adding-and-removing-user-permissions)
-    * [Bulk add/remove](#bulk-add-remove)
+    * [Bulk add and remove](#bulk-add-and-remove)
   * [Toggling public permissions](#toggling-public-permissions)
   * [Toggling IDIR permissions](#toggling-idir-permissions)
 
@@ -68,7 +68,7 @@ For files, if the permission is inherited from a parent folder, it will appear a
 > [!IMPORTANT]
 > Before users can be added, they must have previously logged in to BCBox at least once.
 >
-> If the user has not logged in to BCBox before, [you can also send an invite](Sharing-Files-and-Folders#invite-link).
+> If the user has not logged in to BCBox before, [you can also send an invite](Sharing-Files-and-Folders#invite).
 
 To add a user, click on the "Add user" button, select their account type, and type in the user's full email address. Select the corresponding user from the dropdown that appears and click "Add".
 
@@ -91,7 +91,7 @@ To remove all permissions for a user, click on the "Remove" icon, which appears 
 > [!NOTE]
 > This only deletes the user's permissions on the file or folder. It does not delete or remove the user from BCBox.
 
-#### Bulk add/remove
+#### Bulk add and remove
 
 You can also use the "bulk add/remove" feature to add or remove the same set of permissions on multiple users all at once.
 
