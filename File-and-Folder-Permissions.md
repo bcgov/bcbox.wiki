@@ -79,9 +79,9 @@ To add a user, click on the "Add user" button, select their account type, and ty
 Once the user is added, you can add or remove permissions by checking or unchecking the corresponding permission checkbox. This will automatically update the permissions.
 
 > [!IMPORTANT]
-> Permission changes made here will **"cascade"**. In other words, they are applied to all subfolders (and any of their subfolders), as well as any files within them.
+> Changes are also applied to all subfolders (and any of their subfolders) and any files in them.
 > 
-> If you want a subfolder to have a different set of user permissions, open the folder permissions dialog for that folder and change the permissions there.
+> If you want a subfolder with different user permissions, open the folder permissions dialog for that folder and change the permissions there.
 > 
 > You cannot override public and IDIR user permissions on subfolders.
 
@@ -89,6 +89,30 @@ To remove all permissions for a user, click on the "Remove" icon, which appears 
 
 > [!NOTE] 
 > This only deletes the user's permissions on the file or folder. It does not delete or remove the user from BCBox.
+
+#### Bulk add/remove
+
+You can also use the "bulk add/remove" feature to add or remove the same set of permissions on multiple users all at once.
+
+To use this feature, click on the "Bulk add/remove" tab, next to the "Manage permissions" tab.
+
+![](bulk_add_remove.png)
+
+You can change the following settings:
+* **Add or remove permissions**
+	* Whether to add or remove the permissions for the specified users
+* **Access options**
+	* What [permissions](#user-specific-permissions) to add or remove
+* **If users with specified email(s) are not found?**
+	* **Ignore:** do nothing if the user has not previously logged into BCBox
+	* **Send email invite(s):** send an invite to users that have not previously logged into BCBox
+* **Make invite available for**
+	* If an email invite is sent, it will expire after the chosen length of time
+* **Enter email(s) separated by commas or semicolons**
+	* Enter the email(s) of the users that you want to apply the permissions to
+	* Emails must be separated by commas (`,`), semicolons (`;`), or line breaks
+
+Once you have configured the settings and list of users, click "Submit" to apply  changes.
 
 ### Toggling public permissions
 
@@ -100,3 +124,5 @@ To make a folder public, click on the "public" switch for the file and confirm t
 ### Toggling IDIR permissions
 
 To make a folder accessible to IDIR users, click on the "IDIR users" switch, then "confirm".
+
+![](confirm-idir.png)
