@@ -5,8 +5,10 @@
 * [x] Folder permission inheritance
 * [x] Recursive permission management and sync actions
 * [x] Auto-syncing behaviour to populate existing files and folders
-* [x] Updated user-interface components 
+* [x] Updated user-interface components
 * [x] Security scanning CI/CD integration
+* [ ] Share files with all IDIR users
+* [ ] IDIR MFA support
 
 ## v0.8.0 - Invite Links improvements; Recycle Bin, bulk operations
 
