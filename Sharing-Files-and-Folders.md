@@ -2,7 +2,7 @@ There are different ways to share files and folders in BCBox:
 * Using a [**Public File Download Link**](#public-file-download-link)
 * [**Making a folder public**](#make-a-folder-public)
 * Making a folder [**viewable for all IDIR users**](#make-a-folder-viewable-for-all-idir-users)
-* Creating an expiring, single-use [**Invite**](#invite-link)
+* Creating an expiring, single-use [**Invite**](#invite)
 * Assigning user permissions, then using a [**Share link**](#share-link)
 
 ## Public File Download link
@@ -52,7 +52,7 @@ If a folder is accessible to all IDIR users, then all of its subfolders and file
 
 To get a **folder link**, click on the "share" icon. This opens a popup where you can copy a link for sharing, or a QR code that can be scanned.
 
-## Invite link
+## Invite
 
 Instead of adding user permissions after they have logged in to BCBox at least once, you can also send an email **invite**.
 
