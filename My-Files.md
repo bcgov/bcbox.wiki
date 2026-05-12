@@ -41,12 +41,12 @@ After connecting the bucket, a sync process is triggered after which, and existi
 If you want to work with a folder structure, additional subfolders can be manually added in BCBox.
 
 To add a subfolder, click on the folder-with-plus-sign icon and fill in the fields:
-* **Path** - the relative path to the folder you want to create (or 'map' if already existing in your object storage bucket)
+* **Path** - the relative path to the folder you want to add
 * **Folder display name** - the name to display in BCBox (it does not need to match the actual folder name)
 
 ![](images/add-subfolder.png)
 
-If you are mapping a folder that already contains files in your object storage, they may not appear until they are [synced](#synchronize-storage-location).
+You can also add folders or paths that already exist in your object storage to BCBox. If the folder has existing files, you will need to [sync the folder](#synchronize-storage-location) before the files appear in BCBox.
 
 ## Folder permissions
 
