@@ -8,7 +8,7 @@
 * [x] Updated user-interface components
 * [x] Security scanning CI/CD integration
 * [x] Share folders/files with all IDIR users
-* [ ] IDIR MFA support
+* [x] IDIR MFA support
 
 ## v0.8.0 - Invite Links improvements; Recycle Bin, bulk operations
 
